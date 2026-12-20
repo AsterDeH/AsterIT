@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ethiopia Smart Taxi | AsterIT</title>
+    <meta name="description" content="A local Ethiopia Smart Taxi MVP for GPS trips, fares, payments, receipts and driver reports." />
+    <link rel="stylesheet" href="styles.css?v=77" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open menu</span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="services.html">Services</a><a href="training.html">Online IT Courses</a><a href="resources.html">Resource Center</a><a href="portfolio.html">Our Work</a><a href="about.html">About</a><a href="book.html">Book Consultation</a></nav>
+        <div class="header-actions"><button class="language-toggle" type="button" aria-label="Switch language"><span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span></button><a class="button button-small button-dark header-cta" href="ethiopia-smart-taxi.html">Open Taxi MVP ↗</a></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-dark">
+        <div class="container hero-layout" style="min-height:430px">
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> ETHIOPIA SMART TAXI</p>
+            <h1><span data-en>GPS taximeter for <em>real Ethiopia trips.</em></span><em data-am>ለኢትዮጵያ ታክሲ ጉዞዎች የGPS ታክሲ ሜትር።</em></h1>
+            <p class="hero-description">A practical local MVP for trip measurement, ETB fares, payments, receipts and driver reports.</p>
+            <div class="hero-actions"><a class="button button-primary" href="ethiopia-smart-taxi.html">Open Taxi MVP <span>↗</span></a><a class="text-link text-link-light" href="book-quote.html">Discuss development <span>↗</span></a></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="work section-pad">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span> MVP AVAILABLE LOCALLY</p><h2>From trip start to <span>daily earnings.</span></h2></div><p class="section-lead">Built for a simple phone workflow, clear amounts and local-first operation.</p></div>
+          <div class="service-grid">
+            <article class="service-card"><div class="service-card-top"><span class="service-icon">GPS</span><span class="card-number">01</span></div><h3>Trip measurement</h3><p>Start and stop trips, measure GPS distance, track time and waiting, and apply a fixed agreed fare.</p></article>
+            <article class="service-card"><div class="service-card-top"><span class="service-icon">ETB</span><span class="card-number">02</span></div><h3>Local fare engine</h3><p>Configure the start fare, price per kilometre and waiting rate for the applicable local taxi tariff.</p></article>
+            <article class="service-card"><div class="service-card-top"><span class="service-icon">PAY</span><span class="card-number">03</span></div><h3>Payments and receipts</h3><p>Record cash or digital payments, references, unpaid trips and printable receipts on the phone.</p></article>
+            <article class="service-card"><div class="service-card-top"><span class="service-icon">AM</span><span class="card-number">04</span></div><h3>Bilingual interface</h3><p>The working prototype includes consistent Amharic and English labels, with room for additional languages.</p></article>
+          </div>
+          <div class="resource-actions-inline"><a class="button button-dark" href="ethiopia-smart-taxi.html">Launch the MVP <span>↗</span></a><a class="text-link" href="ethiopia-smart-taxi.html#payments">Pay and download ready app <span>↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="metrics section-pad section-soft">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span> ROADMAP</p><h2>Practical phases. <span>One connected system.</span></h2></div></div>
+          <div class="metrics-grid">
+            <article class="metric-card"><strong>1</strong><span>Android-ready taxi meter and offline history</span></article>
+            <article class="metric-card"><strong>2</strong><span>Payments, receipts and daily reports</span></article>
+            <article class="metric-card"><strong>3</strong><span>Secure backend and fleet administration</span></article>
+            <article class="metric-card"><strong>4</strong><span>Maps, providers and additional languages</span></article>
+          </div>
+          <p class="portfolio-note">This MVP is a local product prototype. Ethiopian regulatory approval and any fare used for actual charging must be confirmed before real-world use.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a><p>Thoughtful technology.<br />Real progress.</p></div></div><div class="container footer-bottom"><span>© <span id="year"></span> AsterIT</span><span>Thoughtful technology. Real progress.</span></div></footer>
+    <script src="language.js?v=76" defer></script>
+    <script>
+      document.querySelector("#year").textContent=new Date().getFullYear();
+      const menu=document.querySelector(".menu-toggle"),nav=document.querySelector(".primary-nav");
+      menu?.addEventListener("click",()=>{const open=menu.getAttribute("aria-expanded")==="true";menu.setAttribute("aria-expanded",String(!open));nav.classList.toggle("is-open",!open)});
+    </script>
+  </body>
+</html>

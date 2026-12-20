@@ -1,0 +1,91 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Course Registration | AsterIT</title>
+    <link rel="stylesheet" href="styles.css?v=75" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open menu</span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="services.html">Services</a><a href="training.html" aria-current="page">Online IT Courses</a><a href="resources.html">Resource Center</a><a href="portfolio.html">Our Work</a><a href="about.html">About</a><a href="book.html">Book Consultation</a></nav>
+        <div class="header-actions"><button class="language-toggle" type="button" aria-label="Switch language"><span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span></button></div>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero">
+        <div class="container"><p class="eyebrow"><span class="eyebrow-dot"></span> COURSE REGISTRATION</p><h1>Register course interest</h1><p class="lead">Select a course and send your preferred format, timing and learning goals. AsterIT confirms availability and delivery details directly.</p></div>
+      </section>
+      <section class="section-pad section-soft">
+        <div class="container contact-layout">
+          <aside class="contact-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> NEXT STEP</p>
+            <h2>Learn with purpose.</h2>
+            <p class="contact-description">A course registration is not a confirmed seat or payment. Availability, schedule and format are agreed before registration is complete.</p>
+          </aside>
+          <form class="contact-form" id="course-form" novalidate>
+            <div class="form-heading"><h3>Register interest</h3><p>Fields marked * are required.</p></div>
+            <div class="form-row">
+              <div class="form-field"><label for="name">Full name *</label><input id="name" name="name" autocomplete="name" required minlength="2" /></div>
+              <div class="form-field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required /></div>
+            </div>
+            <div class="form-row">
+              <div class="form-field"><label for="organization">Organization</label><input id="organization" name="organization" autocomplete="organization" /></div>
+              <div class="form-field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" /></div>
+            </div>
+            <div class="form-field">
+              <label for="course">Selected course *</label>
+              <select id="course" name="course" required>
+                <option value="">Choose a course</option>
+                <optgroup label="Microsoft 365 Training"><option>Microsoft 365 Essentials</option><option>Microsoft Teams Essentials</option><option>Microsoft Outlook Essentials</option><option>Microsoft Intune Essentials</option></optgroup>
+                <optgroup label="AI &amp; Copilot Training"><option>AI Fundamentals</option><option>Copilot Essentials</option><option>Prompt Engineering</option></optgroup>
+                <optgroup label="IT Support &amp; Cybersecurity"><option>IT Support Fundamentals</option><option>Cybersecurity Awareness</option></optgroup>
+                <optgroup label="Digital Productivity"><option>Digital Productivity</option></optgroup>
+              </select>
+            </div>
+            <div class="form-row">
+              <div class="form-field"><label for="format">Preferred format *</label><select id="format" name="format" required><option value="">Choose format</option><option>Online individual</option><option>Online team</option><option>On-site team</option><option>Not sure yet</option></select></div>
+              <div class="form-field"><label for="time">Preferred time</label><input id="time" name="time" type="text" placeholder="Example: March, weekday evenings" /></div>
+            </div>
+            <div class="form-field"><label for="message">Learning goals or questions</label><textarea id="message" name="message" rows="5"></textarea></div>
+            <label class="consent"><input type="checkbox" name="consent" required /> I agree that AsterIT may use this information to respond to my request.</label>
+            <button class="button button-dark form-submit" type="submit">Send registration interest <span>↗</span></button>
+            <p class="form-privacy">Submitting opens a prepared email draft. AsterIT confirms availability, schedule and next steps before registration is complete.</p>
+            <div class="form-result" id="form-result" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a><p>Thoughtful technology.<br />Real progress.</p></div></div><div class="container footer-bottom"><span>© <span id="year"></span> AsterIT</span><span>Thoughtful technology. Real progress.</span></div></footer>
+    <script src="language.js?v=75" defer></script>
+    <script>
+      document.querySelector("#year").textContent=new Date().getFullYear();
+      const form=document.querySelector("#course-form");
+      const result=document.querySelector("#form-result");
+      const params=new URLSearchParams(location.search);
+      const selected=params.get("course");
+      if(selected){
+        const select=document.querySelector("#course");
+        const match=[...select.options].find(option=>option.value.toLowerCase()===selected.toLowerCase());
+        if(match)select.value=match.value;
+      }
+      form.addEventListener("submit",(event)=>{
+        event.preventDefault();
+        if(!form.checkValidity()){form.reportValidity();return;}
+        const data=new FormData(form);
+        const registration={id:"COURSE-"+Date.now(),createdAt:new Date().toISOString(),name:data.get("name"),email:data.get("email"),organization:data.get("organization")||"",phone:data.get("phone")||"",course:data.get("course"),format:data.get("format"),time:data.get("time")||"",message:data.get("message")||""};
+        let registrations=[];try{registrations=JSON.parse(localStorage.getItem("asterit-course-interest")||"[]")}catch{registrations=[]}
+        registrations.unshift(registration);localStorage.setItem("asterit-course-interest",JSON.stringify(registrations));
+        const body=["Name: "+registration.name,"Email: "+registration.email,"Organization: "+(registration.organization||"-"),"Phone: "+(registration.phone||"-"),"Course: "+registration.course,"Preferred format: "+registration.format,"Preferred time: "+(registration.time||"-"),"","Learning goals: "+(registration.message||"-")].join("\\n");
+        location.href="mailto:aster.demeke@outlook.com?subject="+encodeURIComponent("AsterIT course registration interest")+"&body="+encodeURIComponent(body);
+        result.textContent="The course interest was saved locally and an email draft opened.";
+        result.hidden=false;
+      });
+      const menu=document.querySelector(".menu-toggle"),nav=document.querySelector(".primary-nav");
+      menu.addEventListener("click",()=>{const open=menu.getAttribute("aria-expanded")==="true";menu.setAttribute("aria-expanded",String(!open));nav.classList.toggle("is-open",!open)});
+    </script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+ASTERIT — CYBERSECURITY AWARENESS CHECKLIST
+
+[ ] Use unique passwords and a password manager
+[ ] Enable multi-factor authentication
+[ ] Verify unexpected links and attachments
+[ ] Keep systems and browsers updated
+[ ] Back up important information
+[ ] Report suspicious activity quickly
+[ ] Protect devices when working remotely
+
+አማርኛ
+[ ] ልዩ የይለፍ ቃሎችን እና የይለፍ ቃል አስተዳዳሪ ይጠቀሙ
+[ ] ባለብዙ ደረጃ ማረጋገጫን ያንቁ
+[ ] ያልተጠበቁ ሊንኮችን እና አባሪዎችን ያረጋግጡ
+[ ] ስርዓቶችን እና ብራውዘሮችን ወቅታዊ ያድርጉ
+[ ] አስፈላጊ መረጃን ምትኬ ያድርጉ
+[ ] አጠራጣሪ እንቅስቃሴን በፍጥነት ያሳውቁ
+[ ] ከርቀት ሲሰሩ መሣሪያዎችን ይጠብቁ

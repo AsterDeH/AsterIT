@@ -1,0 +1,655 @@
+﻿<!doctype html>
+<html lang="am">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ገበያ Cash Register System | የማውረድ እና የፈቃድ ገጽ</title>
+    <meta
+      name="description"
+      content="የ30 ቀን ገበያ Cash Register System ሙከራ ወይም የተረጋገጠ የWindows ፈቃድ ያውርዱ."
+    />
+    <link rel="stylesheet" href="styles.css?v=100" />
+    <style>
+      :root {
+        --gebeya-green: #197c6e;
+        --gebeya-green-dark: #234b36;
+        --gebeya-light: #ddefe1;
+        --gebeya-bg: #f5faf6;
+      }
+      .gebeya-hero {
+        background:
+          radial-gradient(circle at 85% 20%, rgba(25, 124, 110, 0.14), transparent 28%),
+          linear-gradient(135deg, #f7fbf8 0%, #edf7f1 100%);
+        padding: 72px 0 58px;
+        border-bottom: 1px solid #dde7e2;
+      }
+      .gebeya-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1.12fr) minmax(320px, 0.88fr);
+        gap: 48px;
+        align-items: center;
+      }
+      .gebeya-logo {
+        max-width: 520px;
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 18px 0 22px;
+      }
+      .gebeya-hero h1 {
+        max-width: 720px;
+        margin: 0 0 16px;
+        font-size: clamp(42px, 6vw, 72px);
+        line-height: 0.98;
+        letter-spacing: -0.04em;
+      }
+      .gebeya-hero-copy {
+        max-width: 680px;
+        color: #4e675f;
+        font-size: 18px;
+        line-height: 1.7;
+      }
+      .gebeya-badges {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 22px;
+      }
+      .gebeya-badge {
+        border: 1px solid #bfd5cc;
+        background: rgba(255, 255, 255, 0.82);
+        border-radius: 999px;
+        padding: 9px 13px;
+        color: var(--gebeya-green-dark);
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .gebeya-hero-card {
+        background: #fff;
+        border: 1px solid #d6e4de;
+        border-radius: 24px;
+        padding: 28px;
+        box-shadow: 0 24px 70px rgba(35, 75, 54, 0.12);
+      }
+      .gebeya-hero-card h2 {
+        margin: 0 0 8px;
+        font-size: 28px;
+      }
+      .gebeya-hero-card p {
+        color: #66786f;
+        line-height: 1.65;
+      }
+      .gebeya-download-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 22px;
+        margin-top: -8px;
+      }
+      .gebeya-download-card,
+      .gebeya-guide-card,
+      .gebeya-feature-card {
+        background: #fff;
+        border: 1px solid #d6e4de;
+        border-radius: 18px;
+        padding: 24px;
+        box-shadow: 0 12px 35px rgba(35, 75, 54, 0.08);
+      }
+      .gebeya-download-card.evaluation {
+        border-top: 5px solid #367a56;
+      }
+      .gebeya-download-card.licensed {
+        border-top: 5px solid #197c6e;
+      }
+      .gebeya-card-kicker {
+        color: var(--gebeya-green);
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .gebeya-download-card h2 {
+        margin: 8px 0 8px;
+        font-size: 28px;
+      }
+      .gebeya-download-card p {
+        min-height: 54px;
+        color: #66786f;
+        line-height: 1.55;
+      }
+      .gebeya-download-card ul,
+      .gebeya-guide-card ul,
+      .gebeya-feature-card ul {
+        margin: 16px 0 20px;
+        padding: 0;
+        list-style: none;
+      }
+      .gebeya-download-card li,
+      .gebeya-guide-card li,
+      .gebeya-feature-card li {
+        margin: 8px 0;
+        color: #234b36;
+      }
+      .gebeya-download-card li::before,
+      .gebeya-guide-card li::before,
+      .gebeya-feature-card li::before {
+        content: "✓";
+        display: inline-grid;
+        place-items: center;
+        width: 20px;
+        height: 20px;
+        margin-right: 8px;
+        border-radius: 50%;
+        background: var(--gebeya-light);
+        color: var(--gebeya-green);
+        font-weight: 900;
+      }
+      .gebeya-button-wide {
+        width: 100%;
+        justify-content: center;
+      }
+      .gebeya-license-form {
+        display: grid;
+        gap: 10px;
+        margin-top: 14px;
+      }
+      .gebeya-license-form label {
+        display: grid;
+        gap: 6px;
+        color: #234b36;
+        font-size: 13px;
+        font-weight: 700;
+      }
+      .gebeya-license-form input {
+        width: 100%;
+        border: 1px solid #bfd5cc;
+        border-radius: 8px;
+        padding: 11px 12px;
+        font: inherit;
+        background: #fff;
+      }
+      .gebeya-license-status {
+        display: none;
+        margin-top: 12px;
+        border-radius: 10px;
+        background: #eef7f2;
+        color: #234b36;
+        padding: 12px;
+        line-height: 1.55;
+      }
+      .gebeya-license-status.error {
+        background: #fff1f0;
+        color: #9a2d25;
+      }
+      .gebeya-steps {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+      }
+      .gebeya-guide-card {
+        position: relative;
+      }
+      .gebeya-step {
+        width: 38px;
+        height: 38px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        background: var(--gebeya-green);
+        color: #fff;
+        font-weight: 900;
+        margin-bottom: 14px;
+      }
+      .gebeya-guide-card h3 {
+        margin: 0 0 8px;
+      }
+      .gebeya-guide-card p {
+        color: #66786f;
+        line-height: 1.55;
+      }
+      .gebeya-feature-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+      .gebeya-feature-card h3 {
+        margin: 0 0 8px;
+      }
+      .gebeya-feature-card p {
+        color: #66786f;
+        line-height: 1.55;
+      }
+      .gebeya-cta {
+        background: var(--gebeya-green-dark);
+        color: #fff;
+        border-radius: 20px;
+        padding: 34px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+      .gebeya-cta p {
+        max-width: 620px;
+        color: #ddefe1;
+        line-height: 1.6;
+      }
+      @media (max-width: 980px) {
+        .gebeya-layout,
+        .gebeya-download-grid,
+        .gebeya-feature-grid {
+          grid-template-columns: 1fr;
+        }
+        .gebeya-steps {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 600px) {
+        .gebeya-hero {
+          padding-top: 42px;
+        }
+        .gebeya-steps {
+          grid-template-columns: 1fr;
+        }
+        .gebeya-cta {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+      }
+    </style>
+    <script src="language.js?v=100" defer></script>
+</head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>aster<span class="brand-light">IT</span></span>
+        </a>
+        <nav class="primary-nav" aria-label="Main navigation">
+          <a href="services.html">አገልግሎቶች</a>
+          <a href="training.html">ስልጠናዎች</a>
+          <a href="resources.html">ሀብቶች</a>
+          <a href="portfolio.html">ስራዎቻችን</a>
+          <a href="gebeya-smart-shop.html" aria-current="page">ገበያ CRS</a>
+          <a href="about.html">ስለኛ</a>
+        </nav>
+        <div class="header-actions">
+          <a class="button button-small button-dark" href="gebeya-smart-shop.html" aria-current="page">ገበያ CRS</a>
+          <a class="button button-small button-dark" href="book-quote.html">ዋጋ ይጠይቁ</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="gebeya-hero">
+        <div class="container gebeya-layout">
+          <div>
+            <p class="eyebrow" id="gebeya-eyebrow"><span class="eyebrow-dot"></span> ገበያ SMART SHOP ETHIOPIA</p>
+            <img
+              class="gebeya-logo"
+              src="assets/gebeya-smart-shop-logo.png"
+              alt="ገበያ Cash Register System"
+            />
+            <h1 id="gebeya-h1">አንድ የገበያ ስርዓት።<br />ዘጠኝ ቋንቋዎች።</h1>
+            <p class="gebeya-hero-copy" id="gebeya-hero-copy">
+              የ30 ቀን ሙሉ የሙከራ ስሪት ይጀምሩ፣ ወይም ክፍያው ከተረጋገጠ በኋላ የWindows
+              ሙሉ ፈቃድ አድርጉ። ለኢትዮጵያ ችርቻሮ መደብሮች፣ ከመስመር ውጭ ሥራ እና ግልጽ የቀን ሂሳብ ተዘጋጅቷል።
+            </p>
+            <div class="gebeya-badges">
+              <span class="gebeya-badge">Windows</span>
+              <span class="gebeya-badge">ከመስመር ውጭ ዝግጁ</span>
+              <span class="gebeya-badge">9 ቋንቋዎች</span>
+              <span class="gebeya-badge">አካባቢያዊ መረጃ</span>
+            </div>
+          </div>
+          <aside class="gebeya-hero-card">
+            <p class="gebeya-card-kicker" id="gebeya-choice-kicker">ስሪት ይምረጡ</p>
+            <h2 id="gebeya-choice-title">ሙከራ ወይም ፈቃድ</h2>
+            <p id="gebeya-choice-copy">
+              ሁሉንም መደበኛ ባህሪያት በ30 ቀን ይሞክሩ። መረጃዎን ሳያጡ ወደ ፈቃድ ስሪት ይቀይሩ።
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="work section-pad">
+        <div class="container">
+          <div class="gebeya-download-grid">
+            <article class="gebeya-download-card evaluation">
+              <p class="gebeya-card-kicker" id="eval-kicker">ነጻ የ30 ቀን ሙከራ</p>
+              <h2 id="eval-title">ዛሬ ይጀምሩ</h2>
+              <p id="eval-copy">የWindows መጫኛውን በቀጥታ ያውርዱ። የሙከራ ጊዜ ክፍያ አይጠይቅም።</p>
+              <ul>
+                <li id="eval-feature-1">ሁሉም መደበኛ ባህሪያት ተካተዋል</li>
+                <li id="eval-feature-2">ሁሉም 9 ቋንቋዎች ይገኛሉ</li>
+                <li id="eval-feature-3">ትክክለኛ የ30 ቀን ፈቃድ ጊዜ</li>
+                <li id="eval-feature-4">ጊዜው ካለፈ በኋላ ያለው መረጃ ሊነበብ ይችላል</li>
+              </ul>
+              <a
+                class="button button-primary gebeya-button-wide"
+                href="downloads/Gebeya-Smart-Shop-Evaluation-Setup.zip?v=124"
+                download="Gebeya-Smart-Shop-Evaluation-Setup.zip"
+              >
+                <span id="eval-button-text">የሙከራ ZIP ያውርዱ</span>
+              </a>
+            </article>
+
+            <article class="gebeya-download-card licensed">
+              <p class="gebeya-card-kicker" id="licensed-kicker">የፈቃድ የWindows ስሪት</p>
+              <h2 id="licensed-title">ከማረጋገጫ በኋላ ያውርዱ</h2>
+              <p id="licensed-copy">የግዢ ዝርዝርዎን ያስገቡ እና ክፍያው ከተረጋገጠ በኋላ የፈቃድ መጫኛው ይለቀቃል።</p>
+              <a class="button button-primary gebeya-button-wide" href="book-quote.html?service=Licensed%20Gebeya%20Cash%20Register%20System">
+                <span id="licensed-submit-text">የፈቃድ ጥያቄ ይጠይቁ</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+                <p class="eyebrow" id="guide-eyebrow"><span class="eyebrow-dot"></span> የመጫኛ መመሪያ</p>
+              <h2 id="guide-title">በአራት ቀላል ደረጃዎች ጀምር።</h2>
+            </div>
+          </div>
+          <div class="gebeya-steps">
+            <article class="gebeya-guide-card">
+              <span class="gebeya-step">1</span>
+              <h3 id="step1-title">ስሪት ይምረጡ</h3>
+              <p id="step1-copy">ነጻ የ30 ቀን ሙከራን ወይም የተከፈለበት ፈቃድ መጫኛን ይምረጡ።</p>
+            </article>
+            <article class="gebeya-guide-card">
+              <span class="gebeya-step">2</span>
+              <h3 id="step2-title">ቋንቋ ይምረጡ</h3>
+              <p id="step2-copy">እንግሊዝኛ፣ ስዊድንኛ፣ አማርኛ፣ ኦሮምኛ፣ ትግርኛ፣ ሶማሊኛ፣ ስዋሂሊ፣ አረብኛ ወይም ፈረንሳይኛ ይምረጡ።</p>
+            </article>
+            <article class="gebeya-guide-card">
+              <span class="gebeya-step">3</span>
+              <h3 id="step3-title">ጫን እና ጀምር</h3>
+              <p id="step3-copy">መጫኛውን ያሂዱ፣ የመጫኛ ፎልደርን ይምረጡ እና ገበያ Cash Register Systemን ይክፈቱ።</p>
+            </article>
+            <article class="gebeya-guide-card">
+              <span class="gebeya-step">4</span>
+              <h3 id="step4-title">ፈቃድ አግብር ወይም ሙከራን ተጠቀሙ</h3>
+              <p id="step4-copy">ሙከራ ከተነቃ በኋላ ይጀምራል። የፈቃድ ተጠቃሚዎች የተፈረመ ፈቃድ ፋይል ያስገባሉ ወይም ያረጋግጣሉ።</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad section-soft">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow" id="deployment-eyebrow"><span class="eyebrow-dot"></span> የአጠቃቀም አይነት</p>
+              <h2 id="deployment-title">አሁን Standalone።<br /><span>ሰርቨር ስሪት ለቀጣይ ስራ በመዘጋጀት ላይ።</span></h2>
+            </div>
+            <p class="section-lead" id="deployment-lead">አሁን ያለው የWindows ስሪት በአንድ ኮምፒዩተር ላይ የሚገነባ Standalone መጫኛ ነው።</p>
+          </div>
+          <div class="gebeya-feature-grid">
+            <article class="gebeya-feature-card">
+              <h3 id="deployment-client-title">አሁን የሚደገፈው</h3>
+              <p id="deployment-client-copy">አንድ የWindows ተጠቃሚ መሳሪያ፣ አንድ አካባቢያዊ ውሂብ እና አንድ ተጠቃሚ በማንኛውም ጊዜ ይሰራል።</p>
+            </article>
+            <article class="gebeya-feature-card">
+              <h3 id="deployment-install-title">እንዴት ይጫናል</h3>
+              <p id="deployment-install-copy">ZIP/Setupን ያውርዱ፣ የWindows መጫኛውን ያሂዱ፣ ቋንቋውን ይምረጡ፣ መደብርዎን ያዘጋጁ እና ገበያን ይክፈቱ።</p>
+            </article>
+            <article class="gebeya-feature-card">
+              <h3 id="deployment-server-title">የሰርቨር ስሪት</h3>
+              <p id="deployment-server-copy">ብዙ ኮምፒዩተሮች በአንድ መረጃ በአንድ ጊዜ እንዲሰሩ የሚያስችል ሰርቨር ስሪት ለቀጣይ ስሪቶች በመዘጋጀት ላይ ነው።</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="work section-pad">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+                <p class="eyebrow" id="features-eyebrow"><span class="eyebrow-dot"></span> ባህሪያት</p>
+              <h2 id="features-title">ለእውነተኛ የመደብር ሥራ የተሰራ።</h2>
+            </div>
+          </div>
+          <div class="gebeya-feature-grid">
+            <article class="gebeya-feature-card">
+              <h3 id="feature1-title">ፈጣን የሽያጭ ምዝገባ</h3>
+              <p id="feature1-copy">በጥሬ፣ ካርድ እና የተከፋፈለ ክፍያ የሽያጭ ሥራ ከባርኮድ እና ኪቦርድ ድጋፍ ጋር።</p>
+            </article>
+            <article class="gebeya-feature-card">
+              <h3 id="feature2-title">ክምችት እና ግዢ</h3>
+              <p id="feature2-copy">ክምችት፣ አቅራቢዎች፣ የግዢ ትዕዛዞች፣ ወደ ስርዓት ማስገባት እና የእንደገና ትዕዛዝ ማንቂያዎች።</p>
+            </article>
+            <article class="gebeya-feature-card">
+              <h3 id="feature3-title">ደንበኞች እና ብድር</h3>
+              <p id="feature3-copy">የደንበኛ መገለጫዎች፣ ቀሪ ሂሳቦች፣ የደንበኛ ቡድኖች እና የግዢ ታሪክ።</p>
+            </article>
+            <article class="gebeya-feature-card">
+              <h3 id="feature4-title">ሪፖርቶች እና መጠባበቂያ</h3>
+              <p id="feature4-copy">የቀን ሽያጭ፣ ፋይናንስ፣ ክምችት፣ ደረሰኝ ማተም እና የአካባቢ መጠባበቂያ።</p>
+            </article>
+            <article class="gebeya-feature-card">
+              <h3 id="feature5-title">Gebeya አስተዳደር</h3>
+              <p id="feature5-copy">አካባቢያዊ ትንበያ፣ ያልተለመዱ የግብይት ማንቂያዎች፣ የክምችት መመሪያ እና የደንበኛ ትንታኔዎች።</p>
+            </article>
+            <article class="gebeya-feature-card">
+              <h3 id="feature6-title">በ9 ቋንቋዎች በይነገጽ</h3>
+              <p id="feature6-copy">እንግሊዝኛ፣ ስዊድንኛ፣ አማርኛ፣ ኦሮምኛ፣ ትግርኛ፣ ሶማሊኛ፣ ስዋሂሊ፣ አረብኛ እና ፈረንሳይኛ።</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad">
+        <div class="container">
+          <div class="gebeya-cta">
+            <div>
+              <p class="eyebrow" id="cta-eyebrow"><span class="eyebrow-dot"></span> ድጋፍ እና ስልጠና</p>
+              <h2 id="cta-title">የማስፈጸሚያ ዕቅድ ይፈልጋሉ?</h2>
+              <p id="cta-copy">AsterIT መሳሪያዎችን ለማዘጋጀት፣ ሰራተኞችን ለማሰልጠን እና መደብርዎን ለተረጋገጠ ጅምር ለማዘጋጀት ሊረዳ ይችላል።</p>
+            </div>
+            <a class="button button-light" id="cta-button" href="book-quote.html">የተግባር ድጋፍ ይጠይቁ</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <a class="brand brand-footer" href="index.html">
+            <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span>aster<span class="brand-light">IT</span></span>
+          </a>
+          <p id="footer-marketing">ጠንቃቃ ቴክኖሎጂ።<br />እውን እድገት።</p>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="year"></span> AsterIT</span>
+        <span id="footer-bottom">ጠንቃቃ ቴክኖሎጂ። እውን እድገት።</span>
+      </div>
+    </footer>
+
+    <script>
+      document.querySelector("#year").textContent = new Date().getFullYear();
+
+
+      const gebeyaI18n = {
+        en: {
+          "gebeya-eyebrow": "ገበያ CASH REGISTER SYSTEM",
+          "gebeya-h1": "One shop system.<br />Nine languages.",
+          "gebeya-hero-copy": "Start with 30 days of the full evaluation, or activate the licensed Windows version after verified payment. Built for Ethiopian retail, offline operation and clear daily accounting.",
+          "gebeya-choice-kicker": "Choose a version",
+          "gebeya-choice-title": "Evaluation or Licensed",
+          "gebeya-choice-copy": "Test every normal feature for 30 days. Upgrade to the licensed version without reinstalling or losing business data.",
+          "eval-kicker": "Free 30-day evaluation",
+          "eval-title": "Start today",
+          "eval-copy": "Download the Windows setup directly. No payment is required for the evaluation period.",
+          "eval-feature-1": "All normal features included",
+          "eval-feature-2": "All 9 languages available",
+          "eval-feature-3": "Exact 30-day license period",
+          "eval-feature-4": "Existing data remains readable after expiry",
+          "eval-button-text": "Download Evaluation ZIP",
+          "licensed-kicker": "Licensed Windows version",
+          "licensed-title": "Download after confirmation",
+          "licensed-copy": "Submit the purchase details and wait for verified payment confirmation before the licensed setup is released.",
+          "licensed-name-label": "Name / shop name",
+          "licensed-email-label": "Email",
+          "licensed-phone-label": "Phone",
+          "licensed-count-label": "License count",
+          "licensed-reference-label": "Payment reference",
+          "licensed-submit-text": "Confirm licensed request",
+          "guide-eyebrow": "INSTALLATION GUIDE",
+          "guide-title": "Get running in four simple steps.",
+          "step1-title": "Choose version",
+          "step1-copy": "Use the free 30-day Evaluation or the paid Licensed package.",
+          "step2-title": "Select language",
+          "step2-copy": "Choose English, Swedish, Amharic, Oromo, Tigrinya, Somali, Swahili, Arabic or French.",
+          "step3-title": "Install and start",
+          "step3-copy": "Run the setup, choose the installation folder and open Cash Register System.",
+          "step4-title": "Activate or use trial",
+          "step4-copy": "Evaluation starts after activation. Licensed users enter or verify a signed license file.",
+          "deployment-eyebrow": "DEPLOYMENT MODEL",
+          "deployment-title": "Standalone today.<br /><span>Server version planned for the future.</span>",
+          "deployment-lead": "The current Windows release is installed on one computer and uses a local database.",
+          "deployment-client-title": "Current support",
+          "deployment-client-copy": "One Windows workstation, one local database and one active terminal per installation.",
+          "deployment-install-title": "How to install",
+          "deployment-install-copy": "Download the ZIP or setup, run the installer, choose the language, configure the shop and open Gebeya.",
+          "deployment-server-title": "Server version",
+          "deployment-server-copy": "A future server edition will allow several computers to work from the same database at the same time.",
+          "features-eyebrow": "FEATURES",
+          "features-title": "Built for the real shop workflow.",
+          "feature1-title": "Fast POS",
+          "feature1-copy": "Cash, card and split-payment workflows with barcode and keyboard support.",
+          "feature2-title": "Inventory and purchasing",
+          "feature2-copy": "Stock levels, suppliers, purchase orders, imports and reorder alerts.",
+          "feature3-title": "Customers and credit",
+          "feature3-copy": "Customer profiles, balances, groups and purchase history.",
+          "feature4-title": "Reports and backup",
+          "feature4-copy": "Daily sales, finance, inventory, printed receipts and protected local backups.",
+          "feature5-title": "Gebeya Intelligence",
+          "feature5-copy": "Local forecasts, unusual transaction alerts, stock guidance and customer insights.",
+          "feature6-title": "9-language interface",
+          "feature6-copy": "English, Swedish, Amharic, Oromo, Tigrinya, Somali, Swahili, Arabic and French.",
+          "cta-eyebrow": "SUPPORT AND TRAINING",
+          "cta-title": "Need a rollout plan?",
+          "cta-copy": "AsterIT can help prepare devices, train staff and configure the shop workflow for a safe launch.",
+          "cta-button": "Request implementation support"
+          ,"footer-marketing": "Thoughtful technology.<br />Real progress."
+          ,"footer-bottom": "Thoughtful technology. Real progress."
+        },
+        am: {
+          "gebeya-eyebrow": "ገበያ CASH REGISTER SYSTEM",
+          "gebeya-h1": "አንድ የገበያ ስርዓት።<br />ዘጠኝ ቋንቋዎች።",
+          "gebeya-hero-copy": "የ30 ቀን ሙሉ የሙከራ ስሪት ይጀምሩ፣ ወይም ክፍያው ከተረጋገጠ በኋላ የWindows ሙሉ ፈቃድ አድርጉ።",
+          "gebeya-choice-kicker": "ስሪት ይምረጡ",
+          "gebeya-choice-title": "ሙከራ ወይም ፈቃድ",
+          "gebeya-choice-copy": "ሁሉንም መደበኛ ባህሪያት በ30 ቀን ይሞክሩ። መረጃዎን ሳያጡ ወደ ፈቃድ ስሪት ይቀይሩ።",
+          "eval-kicker": "ነጻ የ30 ቀን ሙከራ",
+          "eval-title": "ዛሬ ይጀምሩ",
+          "eval-copy": "የWindows መጫኛውን በቀጥታ ያውርዱ። የሙከራ ጊዜ ክፍያ አይጠይቅም።",
+          "eval-feature-1": "ሁሉም መደበኛ ባህሪያት ተካተዋል",
+          "eval-feature-2": "ሁሉም 9 ቋንቋዎች ይገኛሉ",
+          "eval-feature-3": "ትክክለኛ የ30 ቀን ፈቃድ ጊዜ",
+          "eval-feature-4": "ጊዜው ካለፈ በኋላ ያለው መረጃ ሊነበብ ይችላል",
+          "eval-button-text": "የሙከራ ZIP ያውርዱ",
+          "licensed-kicker": "የፈቃድ የWindows ስሪት",
+          "licensed-title": "ከማረጋገጫ በኋላ ያውርዱ",
+          "licensed-copy": "የግዢ ዝርዝርዎን ያስገቡ እና ክፍያው ከተረጋገጠ በኋላ የፈቃድ መጫኛው ይለቀቃል።",
+          "licensed-name-label": "ስም / የመደብር ስም",
+          "licensed-email-label": "ኢሜይል",
+          "licensed-phone-label": "ስልክ",
+          "licensed-count-label": "የፈቃድ ብዛት",
+          "licensed-reference-label": "የክፍያ ማጣቀሻ",
+          "licensed-submit-text": "የፈቃድ ጥያቄ ያረጋግጡ",
+          "guide-eyebrow": "የመጫኛ መመሪያ",
+          "guide-title": "በአራት ቀላል ደረጃዎች ጀምር።",
+          "step1-title": "ስሪት ይምረጡ",
+          "step1-copy": "ነጻ የ30 ቀን ሙከራን ወይም የተከፈለበት ፈቃድ መጫኛን ይምረጡ።",
+          "step2-title": "ቋንቋ ይምረጡ",
+          "step2-copy": "እንግሊዝኛ፣ ስዊድንኛ፣ አማርኛ፣ ኦሮምኛ፣ ትግርኛ፣ ሶማሊኛ፣ ስዋሂሊ፣ አረብኛ ወይም ፈረንሳይኛ ይምረጡ።",
+          "step3-title": "ጫን እና ጀምር",
+          "step3-copy": "መጫኛውን ያሂዱ፣ የመጫኛ ፎልደርን ይምረጡ እና ገበያ Cash Register Systemን ይክፈቱ።",
+          "step4-title": "ፈቃድ አግብር ወይም ሙከራን ተጠቀሙ",
+          "step4-copy": "ሙከራ ከተነቃ በኋላ ይጀምራል። የፈቃድ ተጠቃሚዎች የተፈረመ ፈቃድ ፋይል ያስገባሉ ወይም ያረጋግጣሉ።",
+          "deployment-eyebrow": "የአጠቃቀም አይነት",
+          "deployment-title": "አሁን Standalone።<br /><span>ሰርቨር ስሪት ለቀጣይ ስራ በመዘጋጀት ላይ።</span>",
+          "deployment-lead": "አሁን ያለው የWindows ስሪት በአንድ ኮምፒዩተር ላይ የሚገነባ Standalone መጫኛ ነው።",
+          "deployment-client-title": "አሁን የሚደገፈው",
+          "deployment-client-copy": "አንድ የWindows ተጠቃሚ መሳሪያ፣ አንድ አካባቢያዊ ውሂብ እና አንድ ተጠቃሚ በማንኛውም ጊዜ ይሰራል።",
+          "deployment-install-title": "እንዴት ይጫናል",
+          "deployment-install-copy": "ZIP/Setupን ያውርዱ፣ የWindows መጫኛውን ያሂዱ፣ ቋንቋውን ይምረጡ፣ መደብርዎን ያዘጋጁ እና ገበያን ይክፈቱ።",
+          "deployment-server-title": "የሰርቨር ስሪት",
+          "deployment-server-copy": "ብዙ ኮምፒዩተሮች በአንድ መረጃ በአንድ ጊዜ እንዲሰሩ የሚያስችል ሰርቨር ስሪት ለቀጣይ ስሪቶች በመዘጋጀት ላይ ነው።",
+          "features-eyebrow": "ባህሪያት",
+          "features-title": "ለእውነተኛ የመደብር ሥራ የተሰራ።",
+          "feature1-title": "ፈጣን የሽያጭ ምዝገባ",
+          "feature1-copy": "በጥሬ፣ ካርድ እና የተከፋፈለ ክፍያ የሽያጭ ሥራ ከባርኮድ እና ኪቦርድ ድጋፍ ጋር።",
+          "feature2-title": "ክምችት እና ግዢ",
+          "feature2-copy": "ክምችት፣ አቅራቢዎች፣ የግዢ ትዕዛዞች፣ ወደ ስርዓት ማስገባት እና የእንደገና ትዕዛዝ ማንቂያዎች።",
+          "feature3-title": "ደንበኞች እና ብድር",
+          "feature3-copy": "የደንበኛ መገለጫዎች፣ ቀሪ ሂሳቦች፣ የደንበኛ ቡድኖች እና የግዢ ታሪክ።",
+          "feature4-title": "ሪፖርቶች እና መጠባበቂያ",
+          "feature4-copy": "የቀን ሽያጭ፣ ፋይናንስ፣ ክምችት፣ ደረሰኝ ማተም እና የአካባቢ መጠባበቂያ።",
+          "feature5-title": "Gebeya አስተዳደር",
+          "feature5-copy": "አካባቢዊ ትንበያ፣ ያልተለመዱ የግብይት ማንቂያዎች፣ የክምችት መመሪያ እና የደንበኛ ትንታኔዎች።",
+          "feature6-title": "በ9 ቋንቋዎች በይነገጽ",
+          "feature6-copy": "እንግሊዝኛ፣ ስዊድንኛ፣ አማርኛ፣ ኦሮምኛ፣ ትግርኛ፣ ሶማሊኛ፣ ስዋሂሊ፣ አረብኛ እና ፈረንሳይኛ።",
+          "cta-eyebrow": "ድጋፍ እና ስልጠና",
+          "cta-title": "የማስፈጸሚያ ዕቅድ ይፈልጋሉ?",
+          "cta-copy": "AsterIT መሳሪያዎችን ለማዘጋጀት፣ ሰራተኞችን ለማሰልጠን እና መደብርዎን ለተረጋገጠ ጅምር ሊረዳ ይችላል።",
+          "cta-button": "የተግባር ድጋፍ ይጠይቁ"
+          ,"footer-marketing": "ጠንቃቃ ቴክኖሎጂ።<br />እውን እድገት።"
+          ,"footer-bottom": "ጠንቃቃ ቴክኖሎጂ። እውን እድገት።"
+        }
+      };
+
+      function setGebeyaLanguage(amharic) {
+        const strings = amharic ? gebeyaI18n.am : gebeyaI18n.en;
+        Object.entries(strings).forEach(([id, text]) => {
+          const element = document.getElementById(id);
+          if (!element) return;
+          if (id === "gebeya-h1" || id === "deployment-title") element.innerHTML = text;
+          else element.textContent = text;
+        });
+        const navLabels = amharic
+          ? ["አገልግሎቶች", "የኦንላይን IT ኮርሶች", "ሀብቶች", "ስራዎቻችን", "ገበያ CRS", "ስለ እኛ", "ምክክር ይያዙ"]
+          : ["Services", "Online IT Courses", "Resources", "Our Work", "ገበያ CRS", "About", "Book Consultation"];
+        const navLinks = document.querySelectorAll(".primary-nav a");
+        navLinks.forEach((link, index) => {
+          if (index < navLabels.length) link.textContent = navLabels[index];
+        });
+        const quoteLinks = document.querySelectorAll('a[href="book-quote.html"]');
+        quoteLinks.forEach((link) => {
+          if (link.classList.contains("button")) {
+            link.textContent = amharic ? "ዋጋ ይጠይቁ" : "Request a quote";
+          }
+        });
+        document.documentElement.lang = amharic ? "am" : "en";
+        localStorage.setItem("asterit-language", amharic ? "am" : "en");
+        document.querySelectorAll(".language-toggle").forEach((button) => {
+          button.querySelector(".language-current").textContent = amharic ? "አማ" : "EN";
+          button.querySelector(".language-next").textContent = amharic ? "EN" : "አማ";
+        });
+      }
+
+      function refreshGebeyaLanguage() {
+        setGebeyaLanguage(
+          (localStorage.getItem("asterit-language") || "en") === "am"
+        );
+      }
+
+      refreshGebeyaLanguage();
+      document.querySelectorAll(".language-toggle").forEach((button) => {
+        button.addEventListener("click", () => {
+          setTimeout(refreshGebeyaLanguage, 0);
+        });
+      });
+      window.addEventListener("load", refreshGebeyaLanguage);
+    </script>
+  </body>
+</html>
+

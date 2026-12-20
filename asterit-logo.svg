@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="44" viewBox="0 0 180 44" role="img" aria-label="AsterIT">
+  <g fill="#173c38">
+    <rect x="0" y="4" width="8" height="36" rx="4"/>
+    <rect x="11" y="4" width="8" height="36" rx="4"/>
+    <rect x="22" y="4" width="8" height="36" rx="4"/>
+  </g>
+  <circle cx="15" cy="22" r="4" fill="#78ddc4"/>
+  <text x="38" y="31" font-family="Manrope,Arial,sans-serif" font-size="28" font-weight="700" fill="#173c38">aster<tspan fill="#78a897">IT</tspan></text>
+</svg>

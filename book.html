@@ -1,0 +1,74 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Book Consultation | AsterIT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=75" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open menu</span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="services.html">Services</a><a href="training.html">Online IT Courses</a><a href="resources.html">Resource Center</a><a href="portfolio.html">Our Work</a><a href="about.html">About</a><a href="book.html" aria-current="page">Book Consultation</a></nav>
+        <div class="header-actions"><button class="language-toggle" type="button" aria-label="Switch language"><span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span></button></div>
+      </div>
+    </header>
+    <main>
+      <section class="hero section-dark">
+        <div class="container hero-layout" style="min-height:430px">
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> DIRECT CONTACT</p>
+            <h1>Let’s discuss <em>your next step.</em></h1>
+            <p class="hero-description">Tell us what you want to achieve. We review the request and prepare a clear next step.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#contact-form">Start a conversation <span>↓</span></a><a class="text-link text-link-light" href="tel:+490739068487">Call AsterIT <span>↗</span></a></div>
+          </div>
+        </div>
+      </section>
+      <section class="section-pad section-soft">
+        <div class="container contact-layout">
+          <aside class="contact-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> CONTACT DETAILS</p>
+            <h2>Start a conversation.</h2>
+            <p class="contact-description">Choose the form, or contact AsterIT directly.</p>
+            <div class="contact-direct">
+              <p><strong>Email:</strong><br /><a href="mailto:aster.demeke@outlook.com">aster.demeke@outlook.com</a></p>
+              <p><strong>Phone:</strong><br /><a href="tel:+490739068487">+49 073 906 8487</a></p>
+              <p><strong>WhatsApp:</strong><br /><a href="https://wa.me/490739068487" target="_blank" rel="noopener noreferrer">+49 073 906 8487</a></p>
+            </div>
+            <div class="form-next"><h3>What happens next?</h3><ol><li>We review your request.</li><li>We contact you by email.</li><li>We discuss your goals.</li><li>We prepare a tailored proposal.</li></ol></div>
+          </aside>
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-heading"><h3>Start a conversation</h3><p>Fields marked * are required.</p></div>
+            <div class="form-row">
+              <div class="form-field"><label for="name">Full name *</label><input id="name" name="name" type="text" autocomplete="name" required minlength="2" /></div>
+              <div class="form-field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required /></div>
+            </div>
+            <div class="form-row">
+              <div class="form-field"><label for="organization">Organization</label><input id="organization" name="organization" type="text" autocomplete="organization" /></div>
+              <div class="form-field"><label for="phone">Phone (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel" /></div>
+            </div>
+            <div class="form-field"><label for="service">Service *</label><select id="service" name="service" required><option value="">Choose a service</option><option>Microsoft 365 Solutions</option><option>AI &amp; Automation</option><option>Web Design &amp; Development</option><option>Graphic Design &amp; Branding</option><option>IT Support</option><option>Online IT Courses &amp; Training</option><option>Something else</option></select></div>
+            <div class="form-field"><label for="message">Tell us about your needs *</label><textarea id="message" name="message" rows="5" required minlength="10"></textarea></div>
+            <label class="consent"><input type="checkbox" name="consent" required /> I agree that AsterIT may use this information to respond to my request.</label>
+            <button class="button button-dark form-submit" type="submit">Send request <span aria-hidden="true">↗</span></button>
+            <p class="form-privacy">Submitting opens a prepared email draft in your email application. You review and press Send.</p>
+            <div class="form-result" id="form-result" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a><p>Thoughtful technology.<br />Real progress.</p></div><div class="footer-nav"><div><p class="footer-label">EXPLORE</p><a href="services.html">Services</a><a href="training.html">Online IT Courses &amp; Training</a><a href="resources.html">Resource Center</a></div><div><p class="footer-label">CONTACT</p><a href="mailto:aster.demeke@outlook.com">aster.demeke@outlook.com</a><a href="tel:+490739068487">+49 073 906 8487</a><a href="https://wa.me/490739068487" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div></div><div class="container footer-bottom"><span>© <span id="year"></span> AsterIT</span><span>Thoughtful technology. Real progress.</span></div></footer>
+    <script src="language.js?v=75" defer></script><script src="detail-page.js?v=55" defer></script>
+    <script>
+      document.querySelector("#year").textContent=new Date().getFullYear();
+      const form=document.querySelector("#contact-form"),result=document.querySelector("#form-result");
+      form.addEventListener("submit",(event)=>{event.preventDefault();if(!form.checkValidity()){form.reportValidity();return;}const data=new FormData(form);const subject="AsterIT consultation request";const body=["Name: "+data.get("name"),"Email: "+data.get("email"),"Organization: "+(data.get("organization")||"-"),"Phone: "+(data.get("phone")||"-"),"Service: "+data.get("service"),"",data.get("message")].join("\\n");const link=document.createElement("a");link.href=`mailto:aster.demeke@outlook.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;link.click();result.textContent="Your email draft is ready. Review it and press Send.";result.hidden=false;});
+      const menu=document.querySelector(".menu-toggle"),nav=document.querySelector(".primary-nav");menu.addEventListener("click",()=>{const open=menu.getAttribute("aria-expanded")==="true";menu.setAttribute("aria-expanded",String(!open));nav.classList.toggle("is-open",!open)});
+    </script>
+  </body>
+</html>

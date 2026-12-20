@@ -1,0 +1,103 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KlipsBuilder | AsterIT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=75" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open menu</span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="services.html">Services</a><a href="training.html">Online IT Courses</a><a href="resources.html">Resource Center</a><a href="portfolio.html">Our Work</a><a href="about.html">About</a><a href="book.html">Book Consultation</a></nav>
+        <div class="header-actions"><button class="language-toggle" type="button" aria-label="Switch language"><span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span></button><button class="button button-small button-dark" id="header-account" type="button">Sign in</button></div>
+      </div>
+    </header>
+
+    <main>
+      <section id="auth-view" class="klips-auth section-pad section-soft">
+        <div class="container klips-auth-layout">
+          <div class="klips-auth-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> KLIPSBUILDER</p>
+            <h1>Create clear social <em>video stories.</em></h1>
+            <p>Plan scripts, scenes and storyboard frames in one practical workspace. This local version saves projects on this device and requires no external AI account.</p>
+            <div class="klips-feature-list"><span>✓ Script planning</span><span>✓ Scene storyboard</span><span>✓ Local project saving</span><span>✓ Export ready</span></div>
+          </div>
+          <div class="klips-auth-card">
+            <div class="klips-auth-tabs"><button type="button" class="is-active" data-auth-tab="login">Sign in</button><button type="button" data-auth-tab="register">Create account</button></div>
+            <form id="login-form" class="klips-form">
+              <div class="form-field"><label for="login-email">Email</label><input id="login-email" type="email" autocomplete="email" required /></div>
+              <div class="form-field"><label for="login-password">Password</label><input id="login-password" type="password" autocomplete="current-password" minlength="6" required /></div>
+              <button class="button button-dark" type="submit">Sign in <span>↗</span></button>
+            </form>
+            <form id="register-form" class="klips-form" hidden>
+              <div class="form-field"><label for="register-name">Name</label><input id="register-name" type="text" autocomplete="name" required /></div>
+              <div class="form-field"><label for="register-email">Email</label><input id="register-email" type="email" autocomplete="email" required /></div>
+              <div class="form-field"><label for="register-password">Password</label><input id="register-password" type="password" autocomplete="new-password" minlength="6" required /></div>
+              <button class="button button-dark" type="submit">Create account <span>↗</span></button>
+            </form>
+            <p id="auth-message" class="form-result" role="status" hidden></p>
+            <button type="button" class="button button-dark" id="continue-free">Continue with 5 free creations</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="app-view" class="klips-app section-pad" hidden>
+        <div class="container">
+          <div class="klips-app-header">
+            <div><p class="eyebrow"><span class="eyebrow-dot"></span> KLIPSBUILDER</p><h1>Video workspace</h1></div>
+            <div class="klips-user-actions"><span id="free-creations">5 free creations</span><span id="account-name"></span><button type="button" class="button" id="logout-button">Sign out</button></div>
+          </div>
+          <div class="klips-layout">
+            <aside class="klips-sidebar">
+              <div class="klips-sidebar-title"><h2>Projects</h2><button type="button" id="new-project" class="icon-button" aria-label="New project">+</button></div>
+              <div id="project-list" class="project-list"></div>
+            </aside>
+            <section class="klips-editor">
+              <div class="klips-editor-top">
+                <label><span>Project title</span><input id="project-title" type="text" placeholder="Untitled video" /></label>
+                <label><span>Format</span><select id="project-format"><option value="9:16">9:16 Vertical</option><option value="16:9">16:9 Landscape</option><option value="1:1">1:1 Square</option></select></label>
+                <label><span>Style</span><select id="project-style"><option value="professional">Professional</option><option value="friendly">Friendly</option><option value="educational">Educational</option><option value="promotional">Promotional</option></select></label>
+              </div>
+              <div class="klips-workspace">
+                <div class="klips-scenes">
+                  <div class="klips-scenes-header"><h2>Scenes</h2><button type="button" id="add-scene" class="button button-small">Add scene</button></div>
+                  <div id="scene-list" class="scene-list"></div>
+                </div>
+                <div class="klips-preview-panel">
+                  <div class="klips-preview-toolbar"><span>Storyboard preview</span><span id="preview-format">9:16</span></div>
+                  <div id="storyboard-preview" class="storyboard-preview" data-format="9:16">
+                    <span class="preview-brand">asterIT</span>
+                    <div id="preview-media" class="preview-media"></div>
+                    <div class="preview-content"><span id="preview-number">01</span><h3 id="preview-title">Scene title</h3><p id="preview-text">Scene text appears here.</p></div>
+                    <div class="preview-progress"><i></i></div>
+                  </div>
+                </div>
+              </div>
+              <div class="klips-actions">
+                <button type="button" class="button" id="generate-script">Generate local script</button>
+                <button type="button" class="button" id="generate-scenes">Generate scene plan</button>
+                <button type="button" class="button button-dark" id="export-project">Export project</button>
+                <button type="button" class="button" id="export-script">Export script</button>
+              </div>
+            </div>
+          </div>
+          <div class="klips-feature-grid" aria-label="KlipsBuilder features">
+            <article class="klips-feature-card"><span>01</span><h2>Prompt &amp; Script</h2><p>Write a clear message and turn the idea into a short video script.</p></article>
+            <article class="klips-feature-card"><span>02</span><h2>Scene Timeline</h2><p>Plan scenes, duration and visuals in a simple ordered storyboard.</p></article>
+            <article class="klips-feature-card"><span>03</span><h2>Voice &amp; Timing</h2><p>Organize narration, scene pace and on-screen text before export.</p></article>
+            <article class="klips-feature-card"><span>04</span><h2>Export &amp; Share</h2><p>Save the project and download a script or storyboard as structured files.</p></article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a><p>Thoughtful technology.<br />Real progress.</p></div><div class="footer-nav"><div><p class="footer-label">EXPLORE</p><a href="product-klipsbuilder.html">KlipsBuilder</a><a href="resources.html">Resource Center</a><a href="training.html">Online IT Courses &amp; Training</a></div><div><p class="footer-label">CONTACT</p><a href="mailto:aster.demeke@outlook.com">aster.demeke@outlook.com</a><a href="tel:+490739068487">+49 073 906 8487</a></div></div></div><div class="container footer-bottom"><span>© <span id="year"></span> AsterIT</span><span>Thoughtful technology. Real progress.</span></div></footer>
+    <script src="language.js?v=75" defer></script>
+    <script src="klipsbuilder-app.js?v=59" defer></script>
+  </body>
+</html>

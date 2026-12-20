@@ -1,0 +1,71 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Prompt Playground | AsterIT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=75" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open menu</span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="services.html">Services</a><a href="training.html">Online IT Courses</a><a href="resources.html">Resource Center</a><a href="portfolio.html">Our Work</a><a href="about.html">About</a><a href="book.html">Book Consultation</a></nav>
+        <div class="header-actions"><button class="language-toggle" type="button" aria-label="Switch language"><span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span></button><a class="button button-small button-dark header-cta" href="ai-prompt-library.html">Prompt Library ↗</a></div>
+      </div>
+    </header>
+    <main>
+      <section class="hero section-dark">
+        <div class="container hero-layout" style="min-height:430px">
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span><span data-en>AI PRACTICE</span><span data-am>የAI ልምምድ</span></p>
+            <h1><span data-en>Practice prompts.</span><span data-am>ፕሮምፕቶችን ይለማመዱ።</span> <em><span data-en>Improve results.</span><span data-am>ውጤቶችን ያሻሽሉ።</span></em></h1>
+            <p class="hero-description"><span data-en>This first version uses safe local practice rules. External AI models appear clearly but will not be called until an approved API connection is enabled.</span><span data-am>ይህ የመጀመሪያ ሥሪት ደህንነቱ የተጠበቀ የአካባቢ ልምምድ ደንቦችን ይጠቀማል። ውጫዊ AI ሞዴሎች ግልጽ ይታያሉ ነገር ግን የተፈቀደ API ግንኙነት እስኪነቃ ጥሪ አይደረግባቸውም።</span></p>
+            <div class="hero-actions"><a class="button button-primary" href="#playground"><span data-en>Open Playground</span><span data-am>መድረኩን ይክፈቱ</span><span> ↓</span></a><a class="text-link text-link-light" href="ai-prompt-library.html"><span data-en>Browse Library</span><span data-am>ቤተ-መጻሕፍት ይመልከቱ</span><span> ↗</span></a></div>
+          </div>
+        </div>
+      </section>
+      <section class="section-pad" id="playground">
+        <div class="container">
+          <div class="playground-layout">
+            <div class="playground-editor">
+              <div class="playground-toolbar">
+                <label><span data-en>Model</span><span data-am>ሞዴል</span><select id="model-select"><option value="asterit-local">AsterIT Local Practice (enabled)</option><option value="openai" disabled>OpenAI GPT (not connected)</option><option value="gemini" disabled>Google Gemini (not connected)</option><option value="claude" disabled>Anthropic Claude (not connected)</option><option value="copilot" disabled>Microsoft Copilot (opens provider)</option></select></label>
+                <label><span data-en>Exercise</span><span data-am>ልምምድ</span><select id="exercise-select"><option value="">Choose an exercise</option><option value="basic">Basic Prompting</option><option value="role">Role-Based Prompting</option><option value="context">Context Engineering</option><option value="few-shot">Few-Shot Prompting</option><option value="structured">Structured Prompts</option><option value="refine">Prompt Refinement</option><option value="format">Output Formatting</option><option value="evaluate">Prompt Evaluation</option></select></label>
+              </div>
+              <label class="prompt-editor-label"><span data-en>Your prompt</span><span data-am>የእርስዎ ፕሮምፕት</span><textarea id="prompt-input" rows="12" placeholder="Write a clear prompt..."></textarea></label>
+              <div class="playground-actions"><button type="button" class="button button-dark" id="run-prompt"><span data-en>Run Prompt</span><span data-am>ፕሮምፕት ያሂዱ</span></button><button type="button" class="button" id="improve-prompt"><span data-en>Improve My Prompt</span><span data-am>ፕሮምፕቴን ያሻሽሉ</span></button><button type="button" class="button" id="copy-result"><span data-en>Copy Result</span><span data-am>ውጤት ይቅዱ</span></button><button type="button" class="button" id="save-result"><span data-en>Save Result</span><span data-am>ውጤት ያስቀምጡ</span></button></div>
+            </div>
+            <aside class="playground-output">
+              <div class="output-header"><div><p class="eyebrow"><span class="eyebrow-dot"></span><span data-en>MODEL OUTPUT</span><span data-am>የሞዴል ውጤት</span></p><h2><span data-en>AsterIT Local Practice</span><span data-am>AsterIT የአካባቢ ልምምድ</span></h2></div><span class="model-status">Practice mode</span></div>
+              <div id="output-text" class="output-text" aria-live="polite"><span data-en>Write or choose a prompt, then run it to see a structured local practice result.</span><span data-am>ፕሮምፕት ይፃፉ ወይም ይምረጡ፣ ከዚያ የተዋቀረ የአካባቢ ልምምድ ውጤት ለማየት ያሂዱ።</span></div>
+            </aside>
+          </div>
+          <div class="optimization-grid" id="optimization-grid" hidden>
+            <article><p class="eyebrow">ORIGINAL PROMPT</p><textarea id="original-prompt" readonly></textarea></article>
+            <article><p class="eyebrow">IMPROVED PROMPT</p><textarea id="improved-prompt" readonly></textarea><p id="improvement-note"></p></article>
+          </div>
+        </div>
+      </section>
+      <section class="section-pad section-soft">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span><span data-en>PRACTICE EXERCISES</span><span data-am>የልምምድ ስራዎች</span></p><h2><span data-en>Learn by doing.</span><span data-am>በመለማመድ ይማሩ።</span></h2></div></div>
+          <div class="exercise-grid" id="exercise-grid"></div>
+        </div>
+      </section>
+      <section class="section-pad">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span><span data-en>MODEL COMPARISON</span><span data-am>የሞዴል ንፅፅር</span></p><h2><span data-en>Comparison is prepared.</span><span data-am>ንፅፅር ተዘጋጅቷል።</span></h2></div></div>
+          <div class="comparison-state"><strong data-en>No external models connected</strong><strong data-am>ምንም ውጫዊ ሞዴል አልተገናኘም</strong><p data-en>When a permitted API is configured, AsterIT can activate model comparison without exposing API keys.</p><p data-am>የተፈቀደ API ሲዋቀር AsterIT የAPI ቁልፎችን ሳያሳይ የሞዴል ንፅፅርን ማንቃት ይችላል።</p></div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a><p>Thoughtful technology.<br />Real progress.</p></div><div class="footer-nav"><div><p class="footer-label">EXPLORE</p><a href="ai-prompt-library.html">Prompt Library</a><a href="training.html">Online IT Courses &amp; Training</a><a href="resources.html">Resource Center</a></div><div><p class="footer-label">CONTACT</p><a href="mailto:aster.demeke@outlook.com">aster.demeke@outlook.com</a><a href="tel:+490739068487">+49 073 906 8487</a></div></div></div><div class="container footer-bottom"><span>© <span id="year"></span> AsterIT</span><span>Thoughtful technology. Real progress.</span></div></footer>
+    <script src="language.js?v=75" defer></script>
+    <script src="ai-playground.js" defer></script>
+  </body>
+</html>

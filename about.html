@@ -1,0 +1,66 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About AsterIT | AsterIT</title>
+    <link rel="stylesheet" href="styles.css?v=75" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open menu</span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="services.html">Services</a><a href="training.html">Online IT Courses</a><a href="resources.html">Resource Center</a><a href="portfolio.html">Our Work</a><a href="about.html" aria-current="page">About</a><a href="book.html">Book Consultation</a></nav>
+        <div class="header-actions"><button class="language-toggle" type="button" aria-label="Switch language"><span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span></button><a class="button button-small button-dark header-cta" href="book.html">Book Consultation ↗</a></div>
+      </div>
+    </header>
+    <main>
+      <section class="hero section-dark">
+        <div class="container hero-layout" style="min-height:410px">
+          <div class="hero-copy"><p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> ABOUT ASTERIT</p><h1>Technology with purpose.<br /><em>Progress with people.</em></h1><p class="hero-description">AsterIT is an independent digital practice currently being built from Ethiopia, combining practical technology, training and support for real business needs.</p></div>
+        </div>
+      </section>
+      <section class="section-pad">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span> WHO WE ARE</p><h2>An independent practice.<br /><span>Building in public.</span></h2></div><p class="section-lead">AsterIT is in an early development phase. The platform, training materials and digital tools are being developed and clearly labelled as locally available, in development or conceptual.</p></div>
+        </div>
+      </section>
+      <section class="section-pad section-soft">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span> OUR VISION</p><h2>Technology used with <span>confidence and purpose.</span></h2></div><p class="section-lead">Organizations and individuals should be able to understand technology, use it responsibly and apply it to practical goals.</p></div>
+        </div>
+      </section>
+      <section class="section-pad">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span> OUR MISSION</p><h2>Turn complex digital needs into <span>clear, useful action.</span></h2></div><p class="section-lead">AsterIT helps people identify the right service, prepare realistic scope, implement practical solutions and keep support clear as needs change.</p></div>
+        </div>
+      </section>
+      <section class="work section-pad">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span> WHAT WE BUILD</p><h2>Digital services designed for <span>real organizations.</span></h2></div><p class="section-lead">Our work connects strategy, implementation and support instead of leaving each stage to a separate provider.</p></div>
+          <div class="service-grid">
+            <article class="service-card"><div class="service-card-top"><span class="service-icon">365</span><span class="card-number">01</span></div><h3>Microsoft 365</h3><p>Identity, migration, collaboration, security and everyday Microsoft 365 administration.</p></article>
+            <article class="service-card"><div class="service-card-top"><span class="service-icon">AI</span><span class="card-number">02</span></div><h3>AI and automation</h3><p>Practical adoption, prompt design, workflow automation and controlled pilots.</p></article>
+            <article class="service-card"><div class="service-card-top"><span class="service-icon">WEB</span><span class="card-number">03</span></div><h3>Web and software</h3><p>Responsive websites, practical applications and maintainable digital tools.</p></article>
+            <article class="service-card"><div class="service-card-top"><span class="service-icon">SUP</span><span class="card-number">04</span></div><h3>IT support</h3><p>Device, network, Microsoft 365 and application troubleshooting with clear escalation.</p></article>
+          </div>
+        </div>
+      </section>
+      <section class="section-pad section-dark">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> HOW WE WORK</p><h2>From need to <span>working improvement.</span></h2></div></div>
+          <div class="metrics-grid">
+            <article class="metric-card"><strong>01</strong><span>Understand Needs</span></article>
+            <article class="metric-card"><strong>02</strong><span>Plan Solutions</span></article>
+            <article class="metric-card"><strong>03</strong><span>Implement</span></article>
+            <article class="metric-card"><strong>04</strong><span>Support &amp; Improve</span></article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a><p>Thoughtful technology.<br />Real progress.</p></div></div><div class="container footer-bottom"><span>© <span id="year"></span> AsterIT</span><span>Thoughtful technology. Real progress.</span></div></footer>
+    <script src="language.js?v=75" defer></script>
+    <script>document.querySelector("#year").textContent=new Date().getFullYear();const menu=document.querySelector(".menu-toggle"),nav=document.querySelector(".primary-nav");menu.addEventListener("click",()=>{const open=menu.getAttribute("aria-expanded")==="true";menu.setAttribute("aria-expanded",String(!open));nav.classList.toggle("is-open",!open)})</script>
+  </body>
+</html>

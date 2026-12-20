@@ -1,0 +1,22 @@
+{
+  "product": "ገበያ Cash Register System",
+  "status": "evaluation-direct-and-licensed-confirmation",
+  "publicEvaluation": true,
+  "publicPurchase": false,
+  "licensedDownload": "payment-confirmed",
+  "platforms": [
+    {
+      "platform": "android",
+      "file": "downloads/smart-shop-ethiopia-basic.apk",
+      "sha256": "00B1FFB6A8644E2C3C7F6A3F25979E19AE73B675B3A1CECEFCA05A87457CF539",
+      "sizeBytes": 60139684
+    },
+    {
+      "platform": "windows",
+      "edition": "Evaluation",
+      "file": "/gebeya-download/evaluation",
+      "sha256": "8728E1E97DCAEB2A2597E4FB4C9272AC5E141242FE03491342320D55054F2DB8",
+      "sizeBytes": 16618827
+    }
+  ]
+}

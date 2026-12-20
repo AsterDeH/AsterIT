@@ -1,0 +1,10 @@
+{
+  "name": "Ethiopia Smart Taxi",
+  "short_name": "Smart Taxi",
+  "start_url": "./ethiopia-smart-taxi.html",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#102d3a",
+  "lang": "en",
+  "icons": []
+}

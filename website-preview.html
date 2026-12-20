@@ -1,0 +1,85 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Website Preview | AsterIT</title>
+    <link rel="stylesheet" href="styles.css?v=75" />
+    <link rel="stylesheet" href="website-builder.css?v=64" />
+    <script src="language.js?v=100" defer></script>
+</head>
+  <body>
+    <main id="published-site"></main>
+    <script>
+      (function(){
+        const id=new URLSearchParams(location.search).get("id");
+        const root=document.querySelector("#published-site");
+        let projects=[];try{projects=JSON.parse(localStorage.getItem("asterit-website-builder-projects")||"[]")}catch{projects=[]}
+        const project=projects.find(item=>item.id===id)||projects[0];
+        if(!project){
+          root.innerHTML='<section style="padding:80px 24px;text-align:center"><h1>Preview unavailable</h1><p>The project could not be found in this browser.</p><a href="website-builder.html">Open Website Builder</a></section>';
+          return;
+        }
+        document.title=project.seo?.title||project.name;
+        const theme=project.theme||{primary:"#173c38",accent:"#78ddc4",background:"#f4f7f5",text:"#173c38",font:"Manrope",spacing:"comfortable",align:"left",buttonRadius:"6"};
+        const lang=project.language||"en";
+        const nav=project.pages.map(page=>'<a href="#'+(page.slug||"home")+'">'+(page.title||"Page")+'</a>').join("");
+        const sections=project.pages.map(page=>{
+          return '<section id="'+(page.slug||"home")+'">'+page.sections.map(section=>{
+            const content=section.content||{};
+            const localized=content[lang]||content.en||{};
+            const title=localized.title||"";
+            const text=localized.text||"";
+            const mediaSettings=section.imageSettings||{fit:"cover",position:"center",width:"full"};
+            const mediaWidths={full:"100%",wide:"82%",medium:"62%",small:"42%"};
+            let mediaHtml="";
+            if(section.image){
+              mediaHtml+='<div style="width:'+mediaWidths[mediaSettings.width||"full"]+';margin:18px auto"><img src="'+escapeHtml(section.image)+'" alt="'+escapeHtml(project.seo?.altText||"Website image")+'" style="width:100%;height:260px;object-fit:'+ (mediaSettings.fit||"cover")+';object-position:'+ (mediaSettings.position||"center")+';border-radius:10px"></div>';
+            }
+            if(section.video){
+              if(section.video.type==="youtube"){
+                mediaHtml+='<div style="width:'+mediaWidths[section.video.width||"full"]+';aspect-ratio:16/9;margin:18px auto"><iframe src="'+escapeHtml(section.video.src)+'" title="YouTube video" style="width:100%;height:100%;border:0;border-radius:10px" allowfullscreen></iframe></div>';
+              }else if(section.video.src){
+                mediaHtml+='<div style="width:'+mediaWidths[section.video.width||"full"]+';margin:18px auto"><video controls '+(section.video.poster?'poster="'+escapeHtml(section.video.poster)+'"':"")+' style="width:100%;border-radius:10px"><source src="'+escapeHtml(section.video.src)+'"></video></div>';
+              }
+            }
+            if(section.type==="hero"){
+              return '<section class="wb-section wb-hero" style="background:'+theme.background+';color:'+theme.text+'"><div class="wb-hero-inner" style="text-align:'+theme.align+'"><h1>'+escapeHtml(title)+'</h1><p>'+escapeHtml(text)+'</p>'+ (section.button?'<a class="wb-button-section" href="#contact" style="color:'+theme.background+';background:'+ (theme.button||theme.primary)+'">'+escapeHtml(section.button)+'</a>':'')+'</div>'+mediaHtml+'</section>';
+            }
+            if(section.type==="contact"){
+              return '<section class="wb-section" id="contact" style="background:'+theme.background+';color:'+theme.text+'"><div class="wb-contact-grid"><div><h2>'+escapeHtml(title)+'</h2><p>'+escapeHtml(text)+'</p></div><form class="wb-contact-form"><input name="name" placeholder="Name" required><input name="email" type="email" placeholder="Email" required><input name="phone" placeholder="Phone"><textarea name="message" placeholder="Message" required></textarea><button type="submit" class="wb-button-section" style="border:0;color:'+theme.background+';background:'+ (theme.button||theme.primary)+'">Send request</button></form></div>'+mediaHtml+'</section>';
+            }
+            if(section.type==="about"){
+              return '<section class="wb-section"><div class="wb-about"><div>'+ (section.image?'<img src="'+escapeHtml(section.image)+'" alt="'+escapeHtml(project.seo?.altText||"Section image")+'" style="width:100%;height:240px;object-fit:cover;border-radius:10px">':'<div class="wb-about-image"></div>')+'</div><div><h2>'+escapeHtml(title)+'</h2><p>'+escapeHtml(text)+'</p></div></div>'+mediaHtml+'</section>';
+            }
+            if(section.type==="cta"){
+              return '<section class="wb-section" style="background:'+theme.primary+';color:'+theme.background+'"><h2>'+escapeHtml(title)+'</h2><p>'+escapeHtml(text)+'</p>'+mediaHtml+'</section>';
+            }
+            if(section.type==="gallery"){
+              const gallery=section.gallery||[];
+              return '<section class="wb-section"><h2>'+escapeHtml(title)+'</h2><p>'+escapeHtml(text)+'</p><div class="wb-gallery-grid">'+(gallery.length?gallery.map(src=>'<img src="'+escapeHtml(src)+'" alt="'+escapeHtml(project.seo?.altText||"Gallery image")+'" style="width:100%;height:180px;object-fit:cover;border-radius:8px">').join(""):'<div class="wb-gallery-placeholder">No gallery images</div>')+'</div>'+mediaHtml+'</section>';
+            }
+            if(section.type==="products"){
+              const items=localized.items||[];
+              return '<section class="wb-section"><h2>'+escapeHtml(title)+'</h2><p>'+escapeHtml(text)+'</p><div class="wb-grid">'+items.map(item=>'<article class="wb-card"><h3>'+escapeHtml(item)+'</h3><p>'+escapeHtml(section.button||"Request information")+'</p></article>').join("")+'</div>'+mediaHtml+'</section>';
+            }
+            return '<section class="wb-section"><h2>'+escapeHtml(title)+'</h2><p>'+escapeHtml(text)+'</p>'+mediaHtml+'</section>';
+          }).join("")+'</section>';
+        }).join("");
+        root.innerHTML='<nav class="wb-site-nav" style="background:'+theme.background+';color:'+theme.text+'"><strong>'+escapeHtml(project.name)+'</strong><div>'+nav+'</div></nav>'+sections+'<footer class="wb-footer" style="background:'+theme.primary+';color:'+theme.background+'"><span>'+escapeHtml(project.name)+'</span><span>Local preview</span></footer>';
+        root.querySelectorAll(".wb-contact-form").forEach(form=>{
+          form.addEventListener("submit",event=>{
+            event.preventDefault();
+            const data=new FormData(form);
+            const lead={name:data.get("name"),email:data.get("email"),phone:data.get("phone"),message:data.get("message"),websiteId:id,createdAt:new Date().toISOString()};
+            let leads=[];try{leads=JSON.parse(localStorage.getItem("asterit-website-leads")||"[]")}catch{leads=[]}
+            leads.unshift(lead);localStorage.setItem("asterit-website-leads",JSON.stringify(leads));
+            form.innerHTML='<p style="color:#256d5a;font-weight:800">Request saved locally.</p>';
+          });
+        });
+        function escapeHtml(value){return String(value||"").replace(/[&<>"']/g,character=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[character]))}
+      })();
+    </script>
+  </body>
+</html>
+

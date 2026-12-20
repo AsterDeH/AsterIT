@@ -1,0 +1,14 @@
+ASTERIT — IT SUPPORT REQUEST TEMPLATE
+
+Name / ስም:
+Organization / ድርጅት:
+Email / ኢሜይል:
+Device and operating system / መሣሪያ እና ኦፕሬቲንግ ሲስተም:
+Affected service / ችግኙ ያለበት አገልግሎት:
+When the issue started / ችግኙ የጀመረበት ጊዜ:
+Exact error message / ትክክለኛ የስህተት መልዕክት:
+Steps already tried / እስካሁን የተሞከሩ ደረጃዎች:
+Business impact / በንግዱ ላይ ያለው ተጽዕኖ:
+
+Do not include passwords, recovery codes or confidential data.
+የይለፍ ቃሎችን፣ የመልሶ ማግኛ ኮዶችን ወይም ሚስጥራዊ መረጃን አያካትቱ።

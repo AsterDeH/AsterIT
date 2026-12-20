@@ -1,0 +1,16 @@
+ASTERIT — AI STARTER GUIDE
+
+1. Choose one low-risk, repetitive task.
+2. Document the current process and expected outcome.
+3. Remove confidential or personal data from prompts.
+4. Test with a small group and require human review.
+5. Measure time, quality and error rates.
+6. Keep only workflows that create verified value.
+
+አማርኛ
+1. አነስተኛ አደጋ ያለውን አንድ ተደጋጋሚ ስራ ይምረጡ።
+2. የአሁኑን ሂደት እና የሚጠበቀውን ውጤት ይመዝግቡ።
+3. ሚስጥራዊ ወይም የግል መረጃን ከፕሮምፕቶች ያስወግዱ።
+4. በትንሽ ቡድን ይሞክሩ እና የሰው ግምገማ ያስፈልጉ።
+5. ጊዜን፣ ጥራትን እና ስህተቶችን ይለኩ።
+6. የተረጋገጠ እሴት የሚፈጥሩ የስራ ፍሰቶችን ብቻ ይጠብቁ።

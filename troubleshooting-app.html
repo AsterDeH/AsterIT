@@ -1,0 +1,62 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Guided Troubleshooting | AsterIT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=75" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open menu</span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="services.html">Services</a><a href="training.html">Online IT Courses</a><a href="resources.html">Resource Center</a><a href="portfolio.html">Our Work</a><a href="about.html">About</a><a href="book.html">Book Consultation</a></nav>
+        <div class="header-actions"><button class="language-toggle" type="button" aria-label="Switch language"><span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span></button><a class="button button-small button-dark header-cta" href="issue-app.html">Register issue ↗</a></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-dark">
+        <div class="container hero-layout" style="min-height:390px">
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span><span data-en>GUIDED IT SUPPORT</span><span data-am>የተመራ የIT ድጋፍ</span></p>
+            <h1><span data-en>Fix the problem</span><span data-am>ችግሩን ይፈቱ</span> <em><span data-en>step by step.</span><span data-am>በደረጃ በደረጃ።</span></em></h1>
+            <p class="hero-description"><span data-en>Choose Microsoft 365, devices, internet or AsterIT products. Follow guided checks and register a support issue if the problem remains.</span><span data-am>Microsoft 365፣ መሳሪያዎች፣ ኢንተርኔት ወይም የAsterIT ምርቶችን ይምረጡ። የተመራ ምርመራዎችን ይከተሉ እና ችግሩ ካልተፈታ የድጋፍ ጉዳይ ይመዝግቡ።</span></p>
+            <div class="hero-actions"><a class="button button-primary" href="#troubleshooter"><span data-en>Start Guided Troubleshooting</span><span data-am>የተመራ መፍትሔ ይጀምሩ</span><span> ↓</span></a><a class="text-link text-link-light" href="issue-app.html"><span data-en>Register Issue</span><span data-am>ጉዳይ ይመዝግቡ</span><span> ↗</span></a></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad" id="troubleshooter">
+        <div class="container">
+          <div class="troubleshoot-layout">
+            <aside class="troubleshoot-sidebar">
+              <p class="eyebrow"><span class="eyebrow-dot"></span><span data-en>WHAT IS AFFECTED?</span><span data-am>ምን ተጎድቷል?</span></p>
+              <div id="troubleshoot-category-grid" class="troubleshoot-category-grid"></div>
+            </aside>
+            <section class="troubleshoot-panel">
+              <div class="troubleshoot-progress"><span id="troubleshoot-progress-label">Choose a category</span><div><i id="troubleshoot-progress-bar"></i></div></div>
+              <div id="troubleshoot-content" class="troubleshoot-content" aria-live="polite">
+                <div class="troubleshoot-empty">
+                  <span class="troubleshoot-empty-icon">01</span>
+                  <h2 data-en>Start with a category</h2>
+                  <h2 data-am>በምድብ ይጀምሩ</h2>
+                  <p data-en>Choose where the problem occurs. You will then be guided through the most useful checks.</p>
+                  <p data-am>ችግሩ የተፈጠረበትን ቦታ ይምረጡ። ከዚያ በጣም ጠቃሚ የሆኑ ምርመራዎች ይመራሉ።</p>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a><p>Thoughtful technology.<br />Real progress.</p></div><div class="footer-nav"><div><p class="footer-label">EXPLORE</p><a href="portfolio-asterit-mvp.html">AsterPlatform</a><a href="issue-app.html">Issue Management</a><a href="klipsbuilder.html">KlipsBuilder</a></div><div><p class="footer-label">CONTACT</p><a href="mailto:aster.demeke@outlook.com">aster.demeke@outlook.com</a><a href="tel:+490739068487">+49 073 906 8487</a></div></div></div><div class="container footer-bottom"><span>© <span id="year"></span> AsterIT</span><span>Thoughtful technology. Real progress.</span></div></footer>
+    <script src="language.js?v=75" defer></script>
+    <script src="troubleshooting-app.js?v=59"></script>
+  </body>
+</html>

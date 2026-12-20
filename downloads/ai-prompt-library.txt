@@ -1,0 +1,32 @@
+ASTERIT — AI PROMPT LIBRARY
+
+Research prompt
+Use these approved sources: [sources]
+Audience: [audience]
+Decision: [decision]
+Separate facts, assumptions and missing information.
+Show uncertainty and require human review.
+
+Summarizing prompt
+Summarize the following text for [audience].
+Length: [length]
+Format: [format]
+Answer these questions: [questions]
+
+Drafting prompt
+Draft [document type] for [audience].
+Purpose: [purpose]
+Tone: [tone]
+Required sections: [sections]
+Do not invent facts or confidential details.
+
+Analysis prompt
+Evaluate [topic] for [audience].
+List options, tradeoffs, risks and a clear recommendation.
+Identify evidence, assumptions and unresolved uncertainty.
+
+Human review checklist
+[ ] Facts verified
+[ ] Sensitive data removed
+[ ] Source permissions confirmed
+[ ] Recommendation approved by a responsible person

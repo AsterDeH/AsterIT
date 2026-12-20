@@ -1,0 +1,54 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI Prompt Library &amp; Playground | AsterIT</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=75" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Open menu</span><span></span><span></span></button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="services.html">Services</a><a href="training.html">Online IT Courses</a><a href="resources.html">Resource Center</a><a href="portfolio.html">Our Work</a><a href="about.html">About</a><a href="book.html">Book Consultation</a></nav>
+        <div class="header-actions"><button class="language-toggle" type="button" aria-label="Switch language"><span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span></button><a class="button button-small button-dark header-cta" href="ai-playground.html">Open Playground ↗</a></div>
+      </div>
+    </header>
+    <main>
+      <section class="hero section-dark">
+        <div class="container hero-layout" style="min-height:430px">
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span><span data-en>AI PROMPT LIBRARY</span><span data-am>የAI ፕሮምፕት ቤተ-መጻሕፍት</span></p>
+            <h1><span data-en>Learn, copy and improve</span><span data-am>ይማሩ፣ ይቅዱ እና ያሻሽሉ</span> <em><span data-en>better prompts.</span><span data-am>የተሻሉ ፕሮምፕቶችን።</span></em></h1>
+            <p class="hero-description"><span data-en>Explore practical prompt templates for Microsoft 365, business, education, IT, programming, writing, research, design and more.</span><span data-am>ለMicrosoft 365፣ ንግድ፣ ትምህርት፣ IT፣ ፕሮግራም ልማት፣ ጽሁፍ፣ ምርምር፣ ዲዛይን እና ተጨማሪ ዓላማዎች ተግባራዊ ፕሮምፕት ቅጦችን ይገምግሙ።</span></p>
+            <div class="hero-actions"><a class="button button-primary" href="#prompt-library"><span data-en>Explore prompts</span><span data-am>ፕሮምፕቶችን ይመልከቱ</span><span> ↓</span></a><a class="text-link text-link-light" href="ai-playground.html"><span data-en>Open Playground</span><span data-am>የሙከራ መድረክ ይክፈቱ</span><span> ↗</span></a></div>
+          </div>
+        </div>
+      </section>
+      <section class="section-pad" id="prompt-library">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span><span data-en>PROMPT LIBRARY</span><span data-am>የAI ፕሮምፕት ቤተ-መጻሕፍት</span></p><h2><span data-en>Find a prompt.</span><span data-am>ፕሮምፕት ያግኙ።</span><br /><span><span data-en>Make it yours.</span><span data-am>የራስዎ ያድርጉት።</span></span></h2></div><p class="section-lead"><span data-en>Search, filter, edit and test proven prompt patterns.</span><span data-am>የተረጋገጡ ፕሮምፕት ንድፎችን ይፈልጉ፣ ያጣሩ፣ ያርትዑ እና ይሞክሩ።</span></p></div>
+          <div class="prompt-toolbar">
+            <label class="prompt-search"><span data-en>Search prompts</span><span data-am>ፕሮምፕቶችን ይፈልጉ</span><input id="prompt-search" type="search" placeholder="Search title or keyword" /></label>
+            <label><span data-en>Category</span><span data-am>ምድብ</span><select id="category-filter"><option value="all">All categories</option></select></label>
+            <label><span data-en>Difficulty</span><span data-am>ደረጃ</span><select id="difficulty-filter"><option value="all">All levels</option><option value="Beginner">Beginner</option><option value="Intermediate">Intermediate</option><option value="Advanced">Advanced</option></select></label>
+          </div>
+          <div class="prompt-grid" id="prompt-grid"></div>
+        </div>
+      </section>
+      <section class="section-pad section-soft" id="saved-prompts">
+        <div class="container">
+          <div class="section-heading"><div><p class="eyebrow"><span class="eyebrow-dot"></span><span data-en>MY PROMPTS</span><span data-am>የእኔ ፕሮምፕቶች</span></p><h2><span data-en>Saved for later.</span><span data-am>ለቀጣይ የተቀመጡ።</span></h2></div></div>
+          <div class="prompt-grid" id="saved-grid"></div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a><p>Thoughtful technology.<br />Real progress.</p></div><div class="footer-nav"><div><p class="footer-label">EXPLORE</p><a href="services.html">Services</a><a href="training.html">Online IT Courses &amp; Training</a><a href="resources.html">Resource Center</a><a href="ai-prompt-library.html">AI Prompt Library</a></div><div><p class="footer-label">GET STARTED</p><a href="ai-playground.html">Open Playground ↗</a><a href="book.html">Contact ↗</a></div></div></div><div class="container footer-bottom"><span>© <span id="year"></span> AsterIT</span><span>Thoughtful technology. Real progress.</span></div></footer>
+    <script src="language.js?v=75" defer></script>
+    <script src="ai-library.js" defer></script>
+  </body>
+</html>

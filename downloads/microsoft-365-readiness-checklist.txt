@@ -1,0 +1,19 @@
+ASTERIT — MICROSOFT 365 READINESS CHECKLIST
+
+English
+[ ] Identify users, domains and current email provider
+[ ] Inventory files, shared drives and permissions
+[ ] Confirm licensing requirements
+[ ] Plan identity, MFA and administrator roles
+[ ] Define Teams, SharePoint and OneDrive structure
+[ ] Plan migration, testing, communication and training
+[ ] Confirm backup, retention and support responsibilities
+
+አማርኛ
+[ ] ተጠቃሚዎችን፣ ዶሜይኖችን እና የአሁኑን የኢሜይል አቅራቢ ይለዩ
+[ ] ፋይሎችን፣ የጋራ ድራይቮችን እና ፈቃዶችን ይመዝግቡ
+[ ] የፈቃድ ፍላጎቶችን ያረጋግጡ
+[ ] ማንነት፣ MFA እና የአስተዳዳሪ ሚናዎችን ያቅዱ
+[ ] የTeams፣ SharePoint እና OneDrive አወቃቀርን ይግለጹ
+[ ] ማዛወርን፣ ሙከራን፣ ግንኙነትን እና ስልጠናን ያቅዱ
+[ ] የመጠባበቂያ፣ የማቆያ እና የድጋፍ ኃላፊነቶችን ያረጋግጡ

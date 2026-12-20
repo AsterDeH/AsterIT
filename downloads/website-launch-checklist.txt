@@ -1,0 +1,20 @@
+ASTERIT — WEBSITE LAUNCH CHECKLIST
+
+[ ] Confirm business information and contact details
+[ ] Test navigation, forms and confirmation emails
+[ ] Review mobile, tablet and desktop layouts
+[ ] Check keyboard access, contrast and alternative text
+[ ] Add privacy, terms and cookie information where applicable
+[ ] Configure titles, descriptions, canonical URLs, sitemap and robots.txt
+[ ] Configure HTTPS, backups, monitoring and analytics consent
+[ ] Remove unverified claims, fake references and placeholder content
+
+አማርኛ
+[ ] የንግድ መረጃን እና የመገናኛ ዝርዝሮችን ያረጋግጡ
+[ ] አሰሳን፣ ቅጾችን እና የማረጋገጫ ኢሜይሎችን ይሞክሩ
+[ ] የሞባይል፣ ታብሌት እና ዴስክቶፕ አቀማመጦችን ይገምግሙ
+[ ] የቁልፍ ሰሌዳ ተደራሽነትን፣ ንፅፅርን እና አማራጭ ጽሑፍን ይፈትሹ
+[ ] አስፈላጊ ሲሆን የግላዊነት፣ ውሎች እና ኩኪ መረጃ ያክሉ
+[ ] ርዕሶችን፣ መግለጫዎችን፣ canonical URL፣ sitemap እና robots.txt ያዋቅሩ
+[ ] HTTPS፣ ምትኬ፣ ክትትል እና የanalytics ፈቃድ ያዋቅሩ
+[ ] ያልተረጋገጡ አባባሎችን፣ ሐሰተኛ ማጣቀሻዎችን እና ጊዜያዊ ይዘትን ያስወግዱ

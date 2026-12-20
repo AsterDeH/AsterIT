@@ -1,0 +1,499 @@
+:root {
+  --taxi-navy: #102d3a;
+  --taxi-navy-2: #173d4b;
+  --taxi-mint: #54cfaf;
+  --taxi-mint-soft: #daf4ec;
+  --taxi-cream: #f4f7f5;
+  --taxi-red: #e66d62;
+  --taxi-ink: #17242f;
+  --taxi-muted: #6e7d82;
+  --taxi-line: #dfe7e3;
+}
+
+.taxi-page {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--taxi-ink);
+  background: var(--taxi-cream);
+  font-family: "Noto Sans Ethiopic", "DM Sans", system-ui, sans-serif;
+}
+
+.taxi-header {
+  position: sticky;
+  z-index: 20;
+  top: 0;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px clamp(18px, 4vw, 54px);
+  border-bottom: 1px solid rgba(223, 231, 227, .9);
+  background: rgba(255, 255, 255, .96);
+  backdrop-filter: blur(14px);
+}
+
+.taxi-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--taxi-navy);
+  text-decoration: none;
+}
+
+.taxi-brand-mark {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 12px;
+  color: #fff;
+  background: var(--taxi-navy);
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.taxi-brand span:last-child { display: grid; line-height: 1.05; }
+.taxi-brand strong { font-size: 13px; letter-spacing: 1.6px; }
+.taxi-brand b { margin-top: 4px; color: #398f7b; font-size: 10px; letter-spacing: 2.4px; }
+.taxi-header-actions { display: flex; align-items: center; gap: 10px; }
+
+.network-status {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--taxi-muted);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.network-status i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2fb685;
+  box-shadow: 0 0 0 4px rgba(47, 182, 133, .12);
+}
+
+.network-status.is-offline i { background: var(--taxi-red); box-shadow: 0 0 0 4px rgba(230,109,98,.12); }
+
+.taxi-language,
+.taxi-settings,
+.taxi-view-head button,
+.taxi-map-head button,
+.taxi-fixed-fare button,
+.taxi-ended-actions button {
+  min-height: 38px;
+  border: 1px solid var(--taxi-line);
+  border-radius: 7px;
+  color: var(--taxi-navy);
+  background: #fff;
+  font: 800 11px "DM Sans", system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.taxi-language { padding: 0 12px; }
+.taxi-theme {
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--taxi-line);
+  border-radius: 7px;
+  color: var(--taxi-navy);
+  background: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.taxi-shell {
+  min-height: calc(100vh - 77px);
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+}
+
+.taxi-sidebar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px 14px;
+  border-right: 1px solid var(--taxi-line);
+  background: #fff;
+}
+
+.taxi-nav { display: grid; gap: 5px; }
+
+.taxi-nav button {
+  min-height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 10px;
+  color: #718077;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.taxi-nav button span {
+  display: grid;
+  width: 27px;
+  height: 27px;
+  place-items: center;
+  border: 1px solid var(--taxi-line);
+  border-radius: 50%;
+  font-size: 9px;
+}
+
+.taxi-nav button b { font-size: 12px; }
+.taxi-nav button.is-active { color: var(--taxi-navy); background: var(--taxi-mint-soft); }
+.taxi-nav button.is-active span { border-color: #66bda7; background: #fff; }
+.taxi-settings { width: 100%; margin-top: 20px; }
+.taxi-content { min-width: 0; padding: clamp(18px, 3vw, 38px); }
+.taxi-view { max-width: 1240px; margin: 0 auto; }
+
+.taxi-meter-grid {
+  display: grid;
+  grid-template-columns: minmax(360px, .9fr) minmax(420px, 1.1fr);
+  gap: 18px;
+}
+
+.taxi-meter-card,
+.taxi-map-card,
+.taxi-list,
+.payment-summary,
+.report-period-grid,
+.expense-panel {
+  border: 1px solid var(--taxi-line);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 18px 45px rgba(26, 69, 57, .07);
+}
+
+.taxi-meter-card { padding: clamp(18px, 2.5vw, 28px); }
+.taxi-meter-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.taxi-kicker { margin: 0 0 8px; color: #5a9e8c; font-size: 9px; font-weight: 900; letter-spacing: 1.7px; }
+.taxi-meter-top h1 { margin: 0; color: var(--taxi-navy); font: 800 clamp(44px, 6vw, 74px)/1 "Manrope", "Noto Sans Ethiopic", sans-serif; letter-spacing: -4px; }
+.taxi-meter-top h1 span { color: #668077; font-size: 15px; letter-spacing: 0; }
+
+.trip-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 34px;
+  border: 1px solid var(--taxi-line);
+  border-radius: 30px;
+  padding: 0 10px;
+  color: var(--taxi-muted);
+  background: #fff;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.trip-status i { width: 7px; height: 7px; border-radius: 50%; background: #8ba098; }
+.trip-status.is-running i { background: var(--taxi-mint); box-shadow: 0 0 0 4px rgba(84,207,175,.14); }
+.trip-status.is-ended i { background: var(--taxi-red); }
+
+.taxi-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: 24px 0 18px;
+}
+
+.taxi-stat-grid div {
+  min-height: 74px;
+  display: grid;
+  align-content: center;
+  border: 1px solid #edf2ef;
+  border-radius: 8px;
+  padding: 10px;
+  background: #fbfcfb;
+}
+
+.taxi-stat-grid span { color: var(--taxi-muted); font-size: 9px; font-weight: 800; }
+.taxi-stat-grid strong { margin-top: 5px; color: var(--taxi-navy); font: 800 16px "Manrope", "Noto Sans Ethiopic", sans-serif; }
+
+.taxi-route-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.taxi-route-fields label,
+.taxi-fixed-fare,
+.taxi-dialog-card label {
+  color: var(--taxi-muted);
+  font-size: 9px;
+  font-weight: 800;
+}
+
+.taxi-route-fields input,
+.taxi-fixed-fare input,
+.taxi-dialog-card input,
+.taxi-dialog-card select {
+  width: 100%;
+  min-height: 44px;
+  margin-top: 5px;
+  border: 1px solid var(--taxi-line);
+  border-radius: 7px;
+  padding: 0 10px;
+  color: var(--taxi-ink);
+  background: #fff;
+  font: 700 12px "DM Sans", system-ui, sans-serif;
+  box-sizing: border-box;
+}
+
+.taxi-fixed-fare {
+  display: grid;
+  grid-template-columns: 1fr 150px auto;
+  align-items: end;
+  gap: 8px;
+}
+
+.taxi-fixed-fare div { position: relative; }
+.taxi-fixed-fare div span { position: absolute; right: 10px; bottom: 13px; color: var(--taxi-muted); font-size: 9px; }
+.taxi-fixed-fare input { padding-right: 42px; }
+.taxi-fixed-fare button { height: 44px; padding: 0 10px; }
+
+.taxi-meter-actions { display: grid; margin-top: 14px; }
+.taxi-primary,
+.taxi-danger {
+  min-height: 54px;
+  border: 0;
+  border-radius: 8px;
+  color: #fff;
+  background: var(--taxi-navy);
+  font: 900 12px "DM Sans", system-ui, sans-serif;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.taxi-danger { background: var(--taxi-red); }
+.taxi-primary:disabled, .taxi-danger:disabled { opacity: .55; cursor: not-allowed; }
+
+.taxi-ended-actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+  margin-top: 8px;
+}
+
+.taxi-ended-actions button { min-height: 44px; }
+.gps-message { min-height: 18px; margin: 10px 0 0; color: var(--taxi-muted); font-size: 10px; }
+
+.taxi-map-card { min-height: 520px; overflow: hidden; }
+.taxi-map-head { height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; border-bottom: 1px solid var(--taxi-line); }
+.taxi-map-head div { display: grid; gap: 3px; }
+.taxi-map-head span { color: #5a9e8c; font-size: 8px; font-weight: 900; letter-spacing: 1.4px; }
+.taxi-map-head b { color: var(--taxi-muted); font-size: 10px; }
+.taxi-map-head button { height: 36px; padding: 0 9px; }
+
+#route-canvas {
+  width: 100%;
+  height: 390px;
+  display: block;
+  background: #edf4f1;
+}
+
+.taxi-estimate { height: 66px; display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--taxi-line); }
+.taxi-estimate div { display: grid; align-content: center; padding: 0 18px; }
+.taxi-estimate div + div { border-left: 1px solid var(--taxi-line); }
+.taxi-estimate span { color: var(--taxi-muted); font-size: 9px; }
+.taxi-estimate strong { margin-top: 4px; color: var(--taxi-navy); font-size: 13px; }
+
+.taxi-view-head { display: flex; align-items: end; justify-content: space-between; margin-bottom: 16px; }
+.taxi-view-head h1 { margin: 0; color: var(--taxi-navy); font: 800 34px "Manrope", "Noto Sans Ethiopic", sans-serif; }
+.taxi-view-head button { height: 40px; padding: 0 12px; }
+.taxi-view-actions { display:flex; gap:7px; }
+.taxi-download {
+  min-height: 44px;
+  border: 1px solid #54cfaf;
+  border-radius: 7px;
+  color: #102d3a;
+  background: #daf4ec;
+  font: 900 11px "DM Sans", system-ui, sans-serif;
+  letter-spacing: .4px;
+  cursor: pointer;
+}
+.taxi-download[hidden] { display: none; }
+.taxi-list { overflow: hidden; }
+.taxi-list-item { display: grid; grid-template-columns: 74px minmax(0,1fr) auto; gap: 12px; align-items: center; min-height: 86px; padding: 12px 16px; border-bottom: 1px solid #edf2ef; }
+.taxi-list-item:last-child { border-bottom: 0; }
+.taxi-list-icon { display: grid; width: 52px; height: 52px; place-items: center; border-radius: 8px; color: var(--taxi-navy); background: var(--taxi-mint-soft); font-size: 10px; font-weight: 900; }
+.taxi-list-item h3 { margin: 0 0 4px; font-size: 13px; }
+.taxi-list-item p { margin: 0; color: var(--taxi-muted); font-size: 10px; }
+.taxi-list-item strong { color: var(--taxi-navy); font-size: 14px; text-align: right; }
+.taxi-list-item strong span { display: block; margin-top: 5px; color: var(--taxi-muted); font-size: 9px; }
+.taxi-empty { min-height: 180px; display: grid; place-items: center; color: var(--taxi-muted); font-size: 12px; text-align: center; }
+
+.payment-summary,
+.report-period-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  overflow: hidden;
+  margin-bottom: 14px;
+  background: var(--taxi-line);
+}
+
+.payment-summary article,
+.report-period-grid article {
+  min-height: 110px;
+  display: grid;
+  align-content: center;
+  padding: 16px;
+  background: #fff;
+}
+
+.payment-summary span,
+.report-period-grid span { color: var(--taxi-muted); font-size: 10px; font-weight: 800; }
+.payment-summary strong { margin-top: 8px; color: var(--taxi-navy); font-size: 18px; }
+.report-period-grid strong { margin-top: 8px; color: var(--taxi-navy); font-size: 20px; }
+.report-period-grid small { margin-top: 5px; color: var(--taxi-muted); font-size: 9px; }
+
+.expense-panel { padding: 18px; }
+.expense-panel h2 { margin: 0; font-size: 18px; }
+.expense-panel > div:first-child p { margin: 5px 0 12px; color: var(--taxi-muted); font-size: 10px; }
+.expense-list { display: grid; gap: 7px; }
+.expense-row { display: flex; justify-content: space-between; padding: 9px 10px; border: 1px solid #edf2ef; border-radius: 7px; font-size: 11px; }
+.expense-row span { color: var(--taxi-muted); }
+
+.taxi-dialog {
+  position: fixed;
+  z-index: 50;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: rgba(12, 31, 40, .48);
+  backdrop-filter: blur(8px);
+}
+
+.taxi-dialog[hidden] { display: none; }
+.taxi-dialog-card { position: relative; width: min(420px, calc(100vw - 36px)); display: grid; gap: 10px; border-radius: 12px; padding: 24px; background: #fff; box-sizing: border-box; box-shadow: 0 30px 70px rgba(12,31,40,.24); }
+.taxi-dialog-card h2 { margin: 0 0 6px; color: var(--taxi-navy); font: 800 38px "Manrope", "Noto Sans Ethiopic", sans-serif; }
+.taxi-dialog-card .taxi-primary { margin-top: 6px; }
+.taxi-dialog-close { position: absolute; right: 12px; top: 10px; width: 34px; height: 34px; border: 0; border-radius: 50%; color: var(--taxi-navy); background: #edf4f1; font-size: 20px; cursor: pointer; }
+
+.taxi-receipt {
+  max-width: 520px;
+  margin: 30px auto;
+  border: 1px solid #ccd8d3;
+  padding: 28px;
+  background: #fff;
+  color: #17242f;
+}
+
+.taxi-receipt header { display: flex; justify-content: space-between; border-bottom: 2px solid #17242f; padding-bottom: 12px; }
+.taxi-receipt h1 { margin: 0; font-size: 22px; }
+.taxi-receipt dl { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 18px; }
+.taxi-receipt dt { color: #6e7d82; font-size: 11px; }
+.taxi-receipt dd { margin: 0; font-size: 12px; font-weight: 800; }
+.taxi-receipt .receipt-total { border-top: 1px solid #ccd8d3; margin-top: 12px; padding-top: 12px; }
+
+.taxi-page.taxi-theme-dark {
+  --taxi-navy: #dcece6;
+  --taxi-navy-2: #173d4b;
+  --taxi-cream: #0b1d25;
+  --taxi-ink: #edf7f3;
+  --taxi-muted: #a5bbb2;
+  --taxi-line: #29434a;
+  background: #0b1d25;
+}
+
+.taxi-page.taxi-theme-dark .taxi-header,
+.taxi-page.taxi-theme-dark .taxi-sidebar,
+.taxi-page.taxi-theme-dark .taxi-meter-card,
+.taxi-page.taxi-theme-dark .taxi-map-card,
+.taxi-page.taxi-theme-dark .taxi-list,
+.taxi-page.taxi-theme-dark .payment-summary,
+.taxi-page.taxi-theme-dark .report-period-grid,
+.taxi-page.taxi-theme-dark .expense-panel,
+.taxi-page.taxi-theme-dark .taxi-dialog-card {
+  background: #102b35;
+}
+
+.taxi-page.taxi-theme-dark .taxi-language,
+.taxi-page.taxi-theme-dark .taxi-theme,
+.taxi-page.taxi-theme-dark .taxi-settings,
+.taxi-page.taxi-theme-dark .taxi-view-head button,
+.taxi-page.taxi-theme-dark .taxi-map-head button,
+.taxi-page.taxi-theme-dark .taxi-fixed-fare button,
+.taxi-page.taxi-theme-dark .taxi-ended-actions button,
+.taxi-page.taxi-theme-dark .taxi-stat-grid div,
+.taxi-page.taxi-theme-dark .taxi-route-fields input,
+.taxi-page.taxi-theme-dark .taxi-fixed-fare input,
+.taxi-page.taxi-theme-dark .taxi-dialog-card input,
+.taxi-page.taxi-theme-dark .taxi-dialog-card select {
+  color: #edf7f3;
+  background: #153440;
+}
+
+.taxi-page.taxi-theme-dark .taxi-nav button.is-active { background: #1b4a42; }
+.taxi-page.taxi-theme-dark .payment-summary article,
+.taxi-page.taxi-theme-dark .report-period-grid article,
+.taxi-page.taxi-theme-dark .expense-row,
+.taxi-page.taxi-theme-dark .taxi-list-item,
+.taxi-page.taxi-theme-dark .taxi-map-head,
+.taxi-page.taxi-theme-dark .taxi-estimate,
+.taxi-page.taxi-theme-dark .taxi-estimate div + div { background: #102b35; }
+.taxi-page.taxi-theme-dark .taxi-header { background: rgba(11,29,37,.96); }
+
+@media (max-width: 980px) {
+  .taxi-shell { grid-template-columns: 82px minmax(0,1fr); }
+  .taxi-sidebar { padding-inline: 8px; }
+  .taxi-nav button { justify-content: center; }
+  .taxi-nav button b { display: none; }
+  .taxi-settings { overflow: hidden; color: transparent; }
+  .taxi-settings::before { content: "⚙"; color: var(--taxi-navy); }
+  .taxi-meter-grid { grid-template-columns: 1fr; }
+  .taxi-map-card { min-height: 430px; }
+  #route-canvas { height: 300px; }
+}
+
+@media (max-width: 640px) {
+  .taxi-header { min-height: 64px; padding: 8px 12px; }
+  .taxi-brand-mark { width: 38px; height: 38px; }
+  .network-status span { display: none; }
+  .taxi-shell { display: block; }
+  .taxi-sidebar {
+    position: fixed;
+    z-index: 25;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 68px;
+    display: block;
+    border-top: 1px solid var(--taxi-line);
+    border-right: 0;
+    padding: 5px 8px calc(5px + env(safe-area-inset-bottom));
+  }
+  .taxi-nav { grid-template-columns: repeat(4,1fr); gap: 3px; }
+  .taxi-nav button { min-height: 56px; display: grid; justify-items: center; align-content: center; gap: 2px; padding: 3px; text-align: center; }
+  .taxi-nav button span { width: 22px; height: 22px; }
+  .taxi-nav button b { display: block; font-size: 9px; }
+  .taxi-settings { display: none; }
+  .taxi-content { padding: 12px 12px 86px; }
+  .taxi-meter-top h1 { font-size: 48px; letter-spacing: -3px; }
+  .taxi-stat-grid { gap: 5px; }
+  .taxi-stat-grid div { min-height: 66px; padding: 7px; }
+  .taxi-stat-grid strong { font-size: 13px; }
+  .taxi-route-fields { grid-template-columns: 1fr; }
+  .taxi-fixed-fare { grid-template-columns: 1fr 120px; }
+  .taxi-fixed-fare > label { grid-column: 1 / -1; }
+  .taxi-fixed-fare button { grid-column: 1 / -1; }
+  .taxi-ended-actions { grid-template-columns: 1fr; }
+  .taxi-map-card { min-height: 390px; }
+  #route-canvas { height: 260px; }
+  .payment-summary, .report-period-grid { grid-template-columns: 1fr 1fr; }
+  .taxi-list-item { grid-template-columns: 58px minmax(0,1fr) auto; padding-inline: 10px; }
+  .taxi-list-icon { width: 44px; height: 44px; }
+}
+
+@media print {
+  body * { visibility: hidden; }
+  .taxi-receipt, .taxi-receipt * { visibility: visible; }
+  .taxi-receipt { position: absolute; inset: 0; margin: 0; border: 0; }
+}

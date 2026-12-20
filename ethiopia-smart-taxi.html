@@ -1,0 +1,168 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#102d3a" />
+    <title>Ethiopia Smart Taxi | AsterIT</title>
+    <link rel="manifest" href="ethiopia-smart-taxi.webmanifest" />
+    <link rel="stylesheet" href="styles.css?v=77" />
+    <link rel="stylesheet" href="ethiopia-smart-taxi.css?v=3" />
+    <script src="language.js?v=100" defer></script>
+</head>
+  <body class="taxi-page">
+    <header class="taxi-header">
+      <a class="taxi-brand" href="index.html" aria-label="AsterIT home">
+        <span class="taxi-brand-mark">A</span>
+        <span>
+          <strong>ETHIOPIA</strong>
+          <b>SMART TAXI</b>
+        </span>
+      </a>
+      <div class="taxi-header-actions">
+        <span id="network-status" class="network-status"><i></i><span data-i18n="offline-ready">Offline ready</span></span>
+        <button id="theme-toggle" class="taxi-theme" type="button" aria-label="Switch color theme">◐</button>
+        <button id="language-toggle" class="taxi-language" type="button" aria-label="Switch language">EN / አማ</button>
+      </div>
+    </header>
+
+    <main class="taxi-shell">
+      <aside class="taxi-sidebar">
+        <nav class="taxi-nav" aria-label="Smart Taxi navigation">
+          <button type="button" class="is-active" data-view="meter"><span>01</span><b data-i18n="meter">Taximeter</b></button>
+          <button type="button" data-view="trips"><span>02</span><b data-i18n="trips">Trips</b></button>
+          <button type="button" data-view="payments"><span>03</span><b data-i18n="payments">Payments</b></button>
+          <button type="button" data-view="reports"><span>04</span><b data-i18n="reports">Reports</b></button>
+        </nav>
+        <button id="settings-button" class="taxi-settings" type="button" data-i18n="tax-settings">Tax settings</button>
+      </aside>
+
+      <section class="taxi-content">
+        <div id="meter-view" class="taxi-view">
+          <div class="taxi-meter-grid">
+            <section class="taxi-meter-card">
+              <div class="taxi-meter-top">
+                <div>
+                  <p class="taxi-kicker" data-i18n="current-fare">CURRENT FARE</p>
+                  <h1 id="live-fare">0.00 <span>ETB</span></h1>
+                </div>
+                <div id="trip-status" class="trip-status is-ready"><i></i><span data-i18n="ready">Ready</span></div>
+              </div>
+
+              <div class="taxi-stat-grid">
+                <div><span data-i18n="distance">Distance</span><strong id="live-distance">0.0 km</strong></div>
+                <div><span data-i18n="time">Time</span><strong id="live-time">00:00</strong></div>
+                <div><span data-i18n="waiting">Waiting</span><strong id="live-waiting">00:00</strong></div>
+              </div>
+
+              <div class="taxi-route-fields">
+                <label><span data-i18n="start-place">Start place</span><input id="start-place" type="text" placeholder="Addis Ababa" /></label>
+                <label><span data-i18n="destination">Destination</span><input id="destination-place" type="text" placeholder="Destination" /></label>
+              </div>
+
+              <div class="taxi-fixed-fare">
+                <label for="fixed-fare"><span data-i18n="fixed-price">Agreed fixed price</span></label>
+                <div><input id="fixed-fare" type="number" min="0" step="0.01" placeholder="0.00" /><span>ETB</span></div>
+                <button id="clear-fixed-fare" type="button" data-i18n="use-meter">Use meter</button>
+              </div>
+
+              <div class="taxi-meter-actions">
+                <button id="start-trip" class="taxi-primary" type="button" data-i18n="start-trip">START TRIP</button>
+                <button id="stop-trip" class="taxi-danger" type="button" hidden data-i18n="stop-trip">END TRIP</button>
+              </div>
+
+              <div id="ended-actions" class="taxi-ended-actions" hidden>
+                <button id="show-fare" type="button" data-i18n="show-fare">SHOW FARE</button>
+                <button id="record-payment" type="button" data-i18n="record-payment">RECORD PAYMENT</button>
+                <button id="create-receipt" type="button" data-i18n="create-receipt">CREATE RECEIPT</button>
+              </div>
+
+              <p id="gps-message" class="gps-message" role="status" data-i18n="gps-ready">GPS ready. Outdoor location gives the best result.</p>
+            </section>
+
+            <aside class="taxi-map-card">
+              <div class="taxi-map-head">
+                <div><span data-i18n="route-map">ROUTE MAP</span><b id="gps-quality" data-i18n="waiting-gps">Waiting for GPS</b></div>
+                <button id="wait-toggle" type="button" hidden data-i18n="start-wait">Start waiting</button>
+              </div>
+              <canvas id="route-canvas" width="720" height="520" aria-label="Trip route map"></canvas>
+              <div class="taxi-estimate">
+                <div><span data-i18n="estimated-time">Estimated time</span><strong id="estimate-time">-- min</strong></div>
+                <div><span data-i18n="estimated-fare">Estimated fare</span><strong id="estimate-fare">0.00 ETB</strong></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <div id="trips-view" class="taxi-view" hidden>
+          <div class="taxi-view-head"><div><p class="taxi-kicker" data-i18n="trip-history">TRIP HISTORY</p><h1 data-i18n="your-trips">Your trips</h1></div><button id="export-trips" type="button" data-i18n="export">Export</button></div>
+          <div id="trip-list" class="taxi-list"></div>
+        </div>
+
+        <div id="payments-view" class="taxi-view" hidden>
+          <div class="taxi-view-head"><div><p class="taxi-kicker" data-i18n="payments">PAYMENTS</p><h1 data-i18n="payment-overview">Payment overview</h1></div><div class="taxi-view-actions"><button id="payments-download-app" class="taxi-download" type="button" hidden>DOWNLOAD READY APP</button><button id="add-expense" type="button" data-i18n="add-expense">Add expense</button></div></div>
+          <div class="payment-summary">
+            <article><span data-i18n="today-revenue">Today's revenue</span><strong id="today-revenue">0.00 ETB</strong></article>
+            <article><span data-i18n="cash">Cash</span><strong id="cash-total">0.00 ETB</strong></article>
+            <article><span data-i18n="digital">Digital</span><strong id="digital-total">0.00 ETB</strong></article>
+            <article><span data-i18n="unpaid">Unpaid trips</span><strong id="unpaid-total">0</strong></article>
+          </div>
+          <div id="payment-list" class="taxi-list"></div>
+        </div>
+
+        <div id="reports-view" class="taxi-view" hidden>
+          <div class="taxi-view-head"><div><p class="taxi-kicker" data-i18n="reports">REPORTS</p><h1 data-i18n="driver-overview">Driver overview</h1></div></div>
+          <div class="report-period-grid">
+            <article><span data-i18n="today">Today</span><strong id="today-rides">0</strong><small id="today-km">0.0 km</small></article>
+            <article><span data-i18n="week">This week</span><strong id="week-revenue">0.00 ETB</strong><small id="week-rides">0 trips</small></article>
+            <article><span data-i18n="month">This month</span><strong id="month-revenue">0.00 ETB</strong><small id="month-net">Net 0.00 ETB</small></article>
+          </div>
+          <section class="expense-panel">
+            <div><h2 data-i18n="expenses">Expenses</h2><p data-i18n="expense-description">Fuel, parking, service, repairs and other vehicle costs.</p></div>
+            <div id="expense-list" class="expense-list"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <div id="payment-dialog" class="taxi-dialog" role="dialog" aria-modal="true" hidden>
+      <div class="taxi-dialog-card">
+        <button class="taxi-dialog-close" type="button" data-close-dialog aria-label="Close">×</button>
+        <p class="taxi-kicker" data-i18n="payment">PAYMENT</p>
+        <h2 id="payment-fare">0.00 ETB</h2>
+        <label><span data-i18n="payment-method">Payment method</span>
+          <select id="payment-method"><option value="cash" data-i18n="cash">Cash</option><option value="digital" data-i18n="digital">Digital</option></select>
+        </label>
+        <label><span data-i18n="reference">Payment reference</span><input id="payment-reference" type="text" placeholder="Optional" /></label>
+        <button id="save-payment" class="taxi-primary" type="button" data-i18n="save-payment">SAVE PAYMENT</button>
+        <button id="download-ready-app" class="taxi-download" type="button" hidden>DOWNLOAD READY APP</button>
+      </div>
+    </div>
+
+    <div id="expense-dialog" class="taxi-dialog" role="dialog" aria-modal="true" hidden>
+      <div class="taxi-dialog-card">
+        <button class="taxi-dialog-close" type="button" data-close-expense aria-label="Close">×</button>
+        <p class="taxi-kicker" data-i18n="expense">EXPENSE</p>
+        <label><span data-i18n="expense-category">Category</span><select id="expense-category"><option value="fuel" data-i18n="fuel">Fuel</option><option value="parking" data-i18n="parking">Parking</option><option value="service" data-i18n="service">Service</option><option value="repair" data-i18n="repair">Repair</option><option value="other" data-i18n="other">Other</option></select></label>
+        <label><span data-i18n="expense-amount">Amount</span><input id="expense-amount" type="number" min="0" step="0.01" /></label>
+        <label><span data-i18n="expense-note">Note</span><input id="expense-note" type="text" /></label>
+        <button id="save-expense" class="taxi-primary" type="button" data-i18n="save-expense">SAVE EXPENSE</button>
+      </div>
+    </div>
+
+    <div id="settings-dialog" class="taxi-dialog" role="dialog" aria-modal="true" hidden>
+      <div class="taxi-dialog-card">
+        <button class="taxi-dialog-close" type="button" data-close-settings aria-label="Close">×</button>
+        <p class="taxi-kicker" data-i18n="tax-settings">TAX SETTINGS</p>
+        <label><span data-i18n="start-fare">Start fare</span><input id="setting-start-fare" type="number" min="0" step="0.01" /></label>
+        <label><span data-i18n="price-km">Price per km</span><input id="setting-per-km" type="number" min="0" step="0.01" /></label>
+        <label><span data-i18n="waiting-rate">Waiting per minute</span><input id="setting-waiting" type="number" min="0" step="0.01" /></label>
+        <button id="save-settings" class="taxi-primary" type="button" data-i18n="save-settings">SAVE SETTINGS</button>
+      </div>
+    </div>
+
+    <section id="receipt" class="taxi-receipt" hidden></section>
+    <script src="ethiopia-smart-taxi-app.js?v=4" defer></script>
+  </body>
+</html>
+

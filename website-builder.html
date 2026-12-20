@@ -1,0 +1,144 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AsterIT AI Website Builder</title>
+    <link rel="stylesheet" href="styles.css?v=75" />
+    <link rel="stylesheet" href="website-builder.css?v=64" />
+  </head>
+  <body class="wb-body">
+    <header class="wb-app-header">
+      <a class="wb-brand" href="index.html" aria-label="AsterIT home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span>IT</span></span></a>
+      <nav class="wb-app-nav" aria-label="Website Builder navigation">
+        <button type="button" data-wb-nav="gallery" class="is-active">Templates</button>
+        <button type="button" data-wb-nav="projects">My Websites</button>
+      </nav>
+      <div class="wb-header-actions">
+        <button type="button" class="wb-button" id="open-ai-assistant">AI Assistant</button>
+        <button type="button" class="language-toggle" aria-label="Switch language"><span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span></button>
+      </div>
+    </header>
+
+    <main>
+      <section id="wb-gallery-view" class="wb-view">
+        <div class="wb-gallery-hero">
+          <div>
+            <p class="wb-eyebrow">ASTERIT AI WEBSITE BUILDER</p>
+            <h1>Create a professional website <em>without code.</em></h1>
+            <p>Choose a real template, customize it visually and prepare a website that can be reviewed, downloaded or published locally.</p>
+          </div>
+          <button type="button" class="wb-button wb-button-primary" data-wb-scroll-gallery>Explore templates</button>
+        </div>
+
+        <section class="wb-gallery" id="wb-template-gallery">
+          <div class="wb-gallery-toolbar">
+            <div>
+              <p class="wb-eyebrow">TEMPLATE GALLERY</p>
+              <h2>Choose a starting point</h2>
+            </div>
+            <div class="wb-gallery-controls">
+              <label>Industry
+                <select id="wb-template-filter">
+                  <option value="all">All templates</option>
+                  <option value="business">Business</option>
+                  <option value="portfolio">Portfolio</option>
+                  <option value="hospitality">Hospitality</option>
+                  <option value="retail">Fashion & Store</option>
+                  <option value="education">Education</option>
+                  <option value="technology">Technology</option>
+                  <option value="health">Health & Wellness</option>
+                  <option value="realestate">Construction & Real Estate</option>
+                  <option value="community">Nonprofit</option>
+                  <option value="retail-catalog">Online Shop & Catalogue</option>
+                </select>
+              </label>
+              <div class="wb-preview-switch" aria-label="Gallery preview size">
+                <button type="button" class="is-active" data-gallery-device="desktop">Desktop</button>
+                <button type="button" data-gallery-device="mobile">Mobile</button>
+              </div>
+            </div>
+          </div>
+          <div id="wb-template-grid" class="wb-template-grid"></div>
+        </section>
+      </section>
+
+      <section id="wb-projects-view" class="wb-view" hidden>
+        <div class="wb-projects-layout">
+          <aside>
+            <p class="wb-eyebrow">MY WEBSITES</p>
+            <h1>Saved projects</h1>
+            <button type="button" class="wb-button wb-button-primary" id="wb-new-from-gallery">Create website</button>
+          </aside>
+          <div id="wb-project-list" class="wb-project-list"></div>
+        </div>
+      </section>
+
+      <section id="wb-editor-view" class="wb-view wb-editor-view" hidden>
+        <div class="wb-editor-topbar">
+          <div class="wb-editor-title">
+            <button type="button" class="wb-icon-button" id="wb-back-projects" aria-label="Back to projects">←</button>
+            <input id="wb-project-name" aria-label="Project name" value="Untitled website" />
+            <span id="wb-save-status">Saved locally</span>
+          </div>
+          <div class="wb-editor-actions">
+            <button type="button" class="wb-icon-button" id="wb-undo" title="Undo">↶</button>
+            <button type="button" class="wb-icon-button" id="wb-redo" title="Redo">↷</button>
+            <button type="button" class="wb-button" id="wb-save">Save</button>
+            <button type="button" class="wb-button" id="wb-preview">Preview</button>
+            <button type="button" class="wb-button wb-button-primary" id="wb-publish">Publish</button>
+          </div>
+        </div>
+
+        <div class="wb-editor-grid">
+          <aside class="wb-left-panel">
+            <div class="wb-panel-tabs" id="wb-left-tabs">
+              <button type="button" class="is-active" data-wb-left-tab="pages">Pages</button>
+              <button type="button" data-wb-left-tab="sections">Sections</button>
+              <button type="button" data-wb-left-tab="elements">Elements</button>
+              <button type="button" data-wb-left-tab="images">Images</button>
+              <button type="button" data-wb-left-tab="media">Media</button>
+              <button type="button" data-wb-left-tab="templates">Templates</button>
+            </div>
+            <div id="wb-left-content" class="wb-left-content"></div>
+          </aside>
+
+          <div class="wb-workspace">
+            <div class="wb-workspace-toolbar">
+              <div class="wb-device-switch">
+                <button type="button" class="is-active" data-editor-device="desktop">Desktop</button>
+                <button type="button" data-editor-device="tablet">Tablet</button>
+                <button type="button" data-editor-device="mobile">Mobile</button>
+              </div>
+              <div>
+                <button type="button" class="wb-language-switch is-active" data-wb-edit-language="en">EN</button>
+                <button type="button" class="wb-language-switch" data-wb-edit-language="am">AM</button>
+              </div>
+            </div>
+            <div class="wb-site-frame" data-editor-device="desktop" id="wb-site-frame"></div>
+          </div>
+
+          <aside class="wb-right-panel">
+            <div class="wb-panel-tabs wb-right-tabs">
+              <button type="button" class="is-active" data-wb-right-tab="text">Text</button>
+              <button type="button" data-wb-right-tab="style">Style</button>
+              <button type="button" data-wb-right-tab="seo">SEO</button>
+            </div>
+            <div id="wb-right-content" class="wb-right-content"></div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <div id="wb-modal" class="wb-modal" hidden>
+      <div class="wb-modal-backdrop" data-wb-close-modal></div>
+      <section class="wb-modal-card" role="dialog" aria-modal="true" aria-labelledby="wb-modal-title">
+        <button type="button" class="wb-modal-close" data-wb-close-modal aria-label="Close">×</button>
+        <div id="wb-modal-content"></div>
+      </section>
+    </div>
+
+    <script src="language.js?v=75" defer></script>
+    <script src="website-builder-app.js?v=59"></script>
+  </body>
+</html>
