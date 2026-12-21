@@ -630,6 +630,14 @@
     document.querySelectorAll("[data-am]").forEach((element) => {
       element.style.display = amharic ? "" : "none";
     });
+    document.querySelectorAll("[data-smartshop-logo]").forEach((element) => {
+      const originalLanguage =
+        document.documentElement.lang === "am" ||
+        document.documentElement.lang === "ti";
+      element.src = originalLanguage
+        ? "assets/smart-shop-original-logo.png"
+        : "assets/smart-shop-market-logo.png";
+    });
     normalizePrimaryNavigation();
     collectTextNodes(document.body).forEach((node) => {
       if (!originalText.has(node)) originalText.set(node, node.nodeValue);
