@@ -1071,7 +1071,20 @@
       document.querySelectorAll("*").forEach((element) => {
         if (element.children.length) return;
         const text = element.textContent.trim();
-        if (directAmharic[text]) element.textContent = directAmharic[text];
+        if (directAmharic[text]) {
+          element.textContent = directAmharic[text];
+        } else {
+          let candidate = element.textContent;
+          const sorted = Object.entries(directAmharic)
+            .filter(([key]) => key.length >= 4)
+            .sort((a, b) => b[0].length - a[0].length);
+          for (const [english, amharicText] of sorted) {
+            if (candidate.includes(english)) {
+              candidate = candidate.split(english).join(amharicText);
+            }
+          }
+          if (candidate !== element.textContent) element.textContent = candidate;
+        }
       });
     }
     document.querySelectorAll("[data-i18n]").forEach((element) => {
