@@ -1308,16 +1308,3 @@ textarea { font-size:13px; }
   font-size: 13px !important;
   font-weight: 400 !important;
 }
-.primary-nav a,
-.navlinks a,
-.header-actions,
-.header-actions a,
-.header-actions button,
-.language-toggle,
-.button-small,
-.btn-small,
-.header-cta {
-  font-family: var(--font-body) !important;
-  font-size: 13px !important;
-  font-weight: 400 !important;
-}
