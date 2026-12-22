@@ -32,15 +32,16 @@ body.light{
 html{scroll-behavior:smooth}
 body{font-family:var(--body);background:var(--bg);color:var(--ink);min-height:100vh;transition:background var(--tr),color var(--tr);-webkit-text-size-adjust:100%}
 .top-controls{position:fixed;top:.75rem;right:.75rem;z-index:1000;display:flex;align-items:center;gap:.5rem;}
-.asterit-header{position:fixed;top:0;left:0;right:0;z-index:998;height:64px;display:flex;align-items:center;padding:0 12.5rem 0 1.25rem;border-bottom:1px solid var(--border);background:rgba(13,27,42,.96);backdrop-filter:blur(14px);transition:background var(--tr)}
-body.light .asterit-header{background:rgba(240,245,251,.96)}
-.asterit-brand{display:inline-flex;align-items:center;gap:.55rem;color:var(--ink);font-family:var(--heading);font-size:1rem;font-weight:800;text-decoration:none}
-.asterit-brand-mark{width:28px;height:28px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px;padding:5px;border-radius:8px;background:rgba(20,184,166,.14)}
-.asterit-brand-mark i{display:block;border-radius:3px;background:var(--teal)}
-.asterit-brand-mark i:nth-child(2){background:var(--blue)}
-.asterit-nav{display:flex;align-items:center;gap:.2rem;margin-left:auto}
-.asterit-nav a{padding:.55rem .65rem;border-radius:7px;color:var(--ink2);font-size:.72rem;font-weight:700;text-decoration:none;white-space:nowrap}
-.asterit-nav a:hover,.asterit-nav a.is-active{background:var(--bg3);color:var(--ink)}
+.asterit-header{position:fixed;top:0;left:0;right:0;z-index:998;height:76px;display:flex;align-items:center;padding:0 300px 0 24px;border-bottom:1px solid #E4E9EC;background:rgba(255,255,255,.97);box-shadow:0 2px 16px rgba(16,28,44,.04);backdrop-filter:blur(14px);transition:background var(--tr)}
+body.light .asterit-header{background:rgba(255,255,255,.97)}
+.asterit-brand{display:inline-flex;align-items:center;text-decoration:none;flex-shrink:0}
+.asterit-brand img{display:block;width:180px;height:44px;object-fit:contain}
+.asterit-nav{display:flex;align-items:center;gap:14px;margin-left:auto}
+.asterit-nav a{position:relative;padding:.55rem 0;border-radius:0;color:#586575;font-size:12px;font-weight:700;text-decoration:none;white-space:nowrap}
+.asterit-nav a::after{position:absolute;content:"";height:2px;left:0;right:100%;bottom:-7px;background:#167A69;transition:right .2s ease}
+.asterit-nav a:hover,.asterit-nav a.is-active{color:#101C2C}
+.asterit-nav a:hover::after,.asterit-nav a.is-active::after{right:0}
+.header-book{display:inline-flex;align-items:center;justify-content:center;min-height:40px;margin-left:22px;padding:0 16px;border-radius:5px;background:#101C2C;color:#fff;font-size:12px;font-weight:800;text-decoration:none;white-space:nowrap}
 .asterit-footer{border-top:1px solid var(--border);background:var(--bg2);padding:1.25rem 1rem;text-align:center;color:var(--ink2);font-size:.72rem}
 .asterit-footer a{color:var(--ink);font-weight:700;text-decoration:none}
 .amharic-view{max-width:1100px;margin:0 auto;padding:2rem 1rem 4rem}
@@ -164,7 +165,9 @@ body.light .sticky-nav{background:rgba(255,255,255,.96)!important}
   .top-controls{top:.6rem;right:.6rem;gap:.4rem}
   .theme-toggle{width:2.1rem;height:2.1rem;font-size:.85rem}
   .hero{padding:7rem .85rem 1.75rem}
-  .asterit-header{padding-right:7.5rem}
+  .asterit-header{height:68px;padding:0 7.5rem 0 16px}
+  .asterit-brand img{width:150px;height:36px}
+  .header-book{display:none}
   .asterit-nav a{display:none}
   .hero h1{font-size:clamp(1.45rem,5vw,2rem)}
   .hero-sub{font-size:.85rem}
@@ -268,15 +271,18 @@ window.showSwishQR = function(elId, url, number) {
 <body>
 <header class="asterit-header">
   <a class="asterit-brand" href="index.html" aria-label="AsterIT homepage">
-    <span class="asterit-brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-    <span>asterIT</span>
+    <img src="asterit-logo.png" alt="AsterIT">
   </a>
   <nav class="asterit-nav" aria-label="AsterIT navigation">
     <a href="services.html">Services</a>
     <a class="is-active" href="service-it-support.html">IT Support</a>
     <a href="training.html">Training</a>
     <a href="resources.html">Resources</a>
+    <a href="portfolio.html">Our Work</a>
+    <a href="gebeya-smart-shop.html">ገበያ CRS</a>
+    <a href="about.html">About</a>
   </nav>
+  <a class="header-book" href="book.html">Book Consultation ↗</a>
 </header>
 <!-- TOP CONTROLS -->
 <div class="top-controls">
