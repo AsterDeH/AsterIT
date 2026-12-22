@@ -24,7 +24,7 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 86px; }
-body { margin: 0; font-size: 16px; line-height: 1.65; }
+body { margin: 0; font-size: 18px; line-height: 1.65; }
 body, button, input, select, textarea { font-family: var(--font-body); }
 button, a { -webkit-tap-highlight-color: transparent; }
 button { color: inherit; }
@@ -1313,7 +1313,7 @@ textarea { font-size:13px; }
 body p,
 body li,
 body dd {
-  font-size: 16px !important;
+  font-size: 18px !important;
   line-height: 1.65 !important;
 }
 
@@ -1323,5 +1323,5 @@ h3,
 h4,
 h5,
 h6 {
-  zoom: 1.0666667;
+  zoom: 1.2;
 }
