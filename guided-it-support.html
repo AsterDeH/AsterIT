@@ -694,6 +694,146 @@ const i18n = {
 };
 let currentLang = 'en';
 
+const contentTranslations = {
+  subcat: {
+    "Anslutning och installation": {"en":"Connection and installation","fr":"Connexion et installation","am":"ግንኙነት እና መጫን"},
+    "Batteri och laddning": {"en":"Battery and charging","fr":"Batterie et recharge","am":"ባትሪ እና መሙላት"},
+    "Bild och skärm": {"en":"Display and screen","fr":"Affichage et écran","am":"ምስል እና ማያ"},
+    "Drivrutiner och enheter": {"en":"Drivers and devices","fr":"Pilotes et appareils","am":"አድራሻዎች እና መሳሪያዎች"},
+    "Inloggning och MFA": {"en":"Sign-in and MFA","fr":"Connexion et MFA","am":"መግቢያ እና MFA"},
+    "Internet och webbläsare": {"en":"Internet and browser","fr":"Internet et navigateur","am":"ኢንተርኔት እና አሳሽ"},
+    "Kamera och videomöten": {"en":"Camera and video meetings","fr":"Caméra et visioconférences","am":"ካሜራ እና ቪዲዮ ስብሰባ"},
+    "Ljud och mikrofon": {"en":"Sound and microphone","fr":"Son et microphone","am":"ድምጽ እና ማይክሮፎን"},
+    "Microsoft Teams": {"en":"Microsoft Teams","fr":"Microsoft Teams","am":"Microsoft Teams"},
+    "Nätverkskonfiguration": {"en":"Network configuration","fr":"Configuration réseau","am":"አውታረ መረብ ቅንብር"},
+    "OneDrive": {"en":"OneDrive","fr":"OneDrive","am":"OneDrive"},
+    "Outlook och e-post": {"en":"Outlook and email","fr":"Outlook et messagerie","am":"Outlook እና ኢሜይል"},
+    "Skrivardrivrutiner": {"en":"Printer drivers","fr":"Pilotes d'imprimante","am":"የአታሚ አድራሻዎች"},
+    "Start och prestanda": {"en":"Startup and performance","fr":"Démarrage et performances","am":"ማስጀመር እና አፈጻጸም"},
+    "Säkerhet och behörigheter": {"en":"Security and permissions","fr":"Sécurité et autorisations","am":"ደህንነት እና ፍቃዶች"},
+    "Säkerhet och konto": {"en":"Security and account","fr":"Sécurité et compte","am":"ደህንነት እና መለያ"},
+    "Uppdateringar och inställningar": {"en":"Updates and settings","fr":"Mises à jour et paramètres","am":"ዝማኔዎች እና ቅንብሮች"},
+    "Utskriftskvalitet": {"en":"Print quality","fr":"Qualité d'impression","am":"የህትመት ጥራት"},
+    "Wifi-anslutning": {"en":"Wi-Fi connection","fr":"Connexion Wi-Fi","am":"የWi-Fi ግንኙነት"}
+  },
+  problem: {
+    "Aktivitetsfältet fungerar inte":{"en":"Taskbar does not work","fr":"La barre des tâches ne fonctionne pas","am":"የሥራ አሞሌው አይሰራም"},
+    "Batteriet laddas inte":{"en":"Battery does not charge","fr":"La batterie ne charge pas","am":"ባትሪው አይሞላም"},
+    "Batteriet tar slut snabbt":{"en":"Battery drains quickly","fr":"La batterie se vide rapidement","am":"ባትሪው በፍጥነት ይሟጠራል"},
+    "Bluetooth fungerar inte":{"en":"Bluetooth does not work","fr":"Le Bluetooth ne fonctionne pas","am":"Bluetooth አይሰራም"},
+    "Blåskärm (BSOD)":{"en":"Blue screen (BSOD)","fr":"Écran bleu (BSOD)","am":"ሰማያዊ ስክሪን (BSOD)"},
+    "Datorn blir mycket varm":{"en":"Computer becomes very hot","fr":"L'ordinateur devient très chaud","am":"ኮምፒዩተሩ እጅግ ይሞቃል"},
+    "Datorn fryser/hänger sig":{"en":"Computer freezes","fr":"L'ordinateur se bloque","am":"ኮምፒዩተሩ ይቆማል"},
+    "Datorn startar inte":{"en":"Computer does not start","fr":"L'ordinateur ne démarre pas","am":"ኮምፒዩተሩ አይጀምርም"},
+    "Datorn startar långsamt":{"en":"Computer starts slowly","fr":"L'ordinateur démarre lentement","am":"ኮምፒዩተሩ በዝግታ ይጀምራል"},
+    "Datorn stänger av sig":{"en":"Computer shuts down by itself","fr":"L'ordinateur s'éteint tout seul","am":"ኮምፒዩተሩ በራሱ ይጠፋል"},
+    "Datorn är långsam":{"en":"Computer is slow","fr":"L'ordinateur est lent","am":"ኮምፒዩተሩ ዝግታ ነው"},
+    "Drivrutin saknas eller fungerar inte":{"en":"Driver missing or not working","fr":"Pilote absent ou défaillant","am":"አድራሻ የለም ወይም አይሰራም"},
+    "Dålig utskriftskvalitet":{"en":"Poor print quality","fr":"Mauvaise qualité d'impression","am":"የህትመት ጥራት ደካማ ነው"},
+    "Extern skärm fungerar inte":{"en":"External monitor does not work","fr":"L'écran externe ne fonctionne pas","am":"ውጫዊ ማያ አይሰራም"},
+    "Fel färger skrivs ut":{"en":"Wrong colors print","fr":"Mauvaises couleurs à l'impression","am":"ትክክል ያልሆኑ ቀለሞች ይታተሙ"},
+    "Filer saknas i OneDrive":{"en":"Files missing in OneDrive","fr":"Fichiers manquants dans OneDrive","am":"ፋይሎች በOneDrive ውስጥ የሉም"},
+    "Glömt lösenord":{"en":"Forgotten password","fr":"Mot de passe oublié","am":"የይለፍ ቃል ረስቻለሁ"},
+    "Ingen bild på skärmen":{"en":"No picture on the screen","fr":"Aucune image à l'écran","am":"ማያ ላይ ምስል የለም"},
+    "Inget ljud":{"en":"No sound","fr":"Pas de son","am":"ድምጽ የለም"},
+    "IP-adresskonflikter":{"en":"IP address conflicts","fr":"Conflits d'adresse IP","am":"የIP አድራሻ ግጭት"},
+    "Kamera fungerar inte i Teams":{"en":"Camera does not work in Teams","fr":"La caméra ne fonctionne pas dans Teams","am":"ካሜራ በTeams አይሰራም"},
+    "Kan inte ansluta till Wifi":{"en":"Cannot connect to Wi-Fi","fr":"Impossible de se connecter au Wi-Fi","am":"ከWi-Fi ጋር መገናኘት አይቻልም"},
+    "Kan inte installera program":{"en":"Cannot install applications","fr":"Impossible d'installer des applications","am":"ፕሮግራም መጫን አይቻልም"},
+    "Kan inte logga in":{"en":"Cannot sign in","fr":"Impossible de se connecter","am":"መግባት አይቻልም"},
+    "Kan inte logga in på Office 365":{"en":"Cannot sign in to Office 365","fr":"Impossible de se connecter à Office 365","am":"በOffice 365 መግባት አይቻልም"},
+    "Kan inte nå delade mappar":{"en":"Cannot access shared folders","fr":"Impossible d'accéder aux dossiers partagés","am":"የተጋሩ ፎልደሮችን መድረስ አይቻልም"},
+    "Kan inte skicka eller ta emot e-post":{"en":"Cannot send or receive email","fr":"Impossible d'envoyer ou recevoir des e-mails","am":"ኢሜይል መላክ ወይም መቀበል አይቻልም"},
+    "Kan inte skriva ut":{"en":"Cannot print","fr":"Impossible d'imprimer","am":"ማተም አይቻልም"},
+    "Ljusstyrkan fungerar inte":{"en":"Brightness control does not work","fr":"Le réglage de luminosité ne fonctionne pas","am":"የብርሃን መቆጣጠሪያ አይሰራም"},
+    "MFA-kod fungerar inte":{"en":"MFA code does not work","fr":"Le code MFA ne fonctionne pas","am":"የMFA ኮድ አይሰራም"},
+    "Mikrofon fungerar inte":{"en":"Microphone does not work","fr":"Le microphone ne fonctionne pas","am":"ማይክሮፎን አይሰራም"},
+    "Mikrofon fungerar inte i Teams":{"en":"Microphone does not work in Teams","fr":"Le microphone ne fonctionne pas dans Teams","am":"በTeams ላይ ማይክሮፎን አይሰራም"},
+    "Nätverkskort fungerar inte":{"en":"Network adapter does not work","fr":"La carte réseau ne fonctionne pas","am":"አውታረ መረብ ካርድ አይሰራም"},
+    "Nätverksskrivare fungerar inte":{"en":"Network printer does not work","fr":"L'imprimante réseau ne fonctionne pas","am":"አውታረ መረብ አታሚ አይሰራም"},
+    "OneDrive synkroniserar inte":{"en":"OneDrive does not sync","fr":"OneDrive ne se synchronise pas","am":"OneDrive አይስማማም"},
+    "Outlook kraschar":{"en":"Outlook crashes","fr":"Outlook plante","am":"Outlook ይሰናከላል"},
+    "Outlook startar inte":{"en":"Outlook does not start","fr":"Outlook ne démarre pas","am":"Outlook አይጀምርም"},
+    "Papper fastnar":{"en":"Paper jam","fr":"Bourrage papier","am":"ወረቀት ይጠማጠማል"},
+    "Problem med flera skärmar":{"en":"Multiple monitor problems","fr":"Problèmes avec plusieurs écrans","am":"የበርካታ ማያዎች ችግር"},
+    "Problem med kamera i Teams":{"en":"Camera problems in Teams","fr":"Problèmes de caméra dans Teams","am":"በTeams ውስጥ የካሜራ ችግር"},
+    "Skrivardrivrutin saknas":{"en":"Printer driver missing","fr":"Pilote d'imprimante absent","am":"የአታሚ አድራሻ የለም"},
+    "Skrivaren hittas inte":{"en":"Printer not found","fr":"Imprimante introuvable","am":"አታሚው አይታይም"},
+    "Skrivaren offline":{"en":"Printer offline","fr":"Imprimante hors ligne","am":"አታሚው ከመስመር ውጭ ነው"},
+    "Skärmen flimrar":{"en":"Screen flickers","fr":"L'écran scintille","am":"ማያው ይነዝራል"},
+    "Start-menyn fungerar inte":{"en":"Start menu does not work","fr":"Le menu Démarrer ne fonctionne pas","am":"የመጀመሪያ ምናሌ አይሰራም"},
+    "Svart skärm":{"en":"Black screen","fr":"Écran noir","am":"ጥቁር ማያ"},
+    "Teams startar inte":{"en":"Teams does not start","fr":"Teams ne démarre pas","am":"Teams አይጀምርም"},
+    "UAC-prompt visas hela tiden":{"en":"UAC prompt appears constantly","fr":"Invite UAC affichée constamment","am":"የUAC ጥያቄ በማንኛውም ጊዜ ይታያል"},
+    "USB-enhet känns inte igen":{"en":"USB device not recognized","fr":"Périphérique USB non reconnu","am":"የUSB መሳሪያ አይታወቅም"},
+    "Utskriftskön fastnar":{"en":"Print queue stuck","fr":"File d'attente d'impression bloquée","am":"የህትመት ወረፋ ይቆማል"},
+    "VPN fungerar inte":{"en":"VPN does not work","fr":"Le VPN ne fonctionne pas","am":"VPN አይሰራም"},
+    "Webbkameran fungerar inte":{"en":"Web camera does not work","fr":"La caméra Web ne fonctionne pas","am":"የድር ካሜራ አይሰራም"},
+    "Webbläsaren kraschar":{"en":"Browser crashes","fr":"Le navigateur plante","am":"አሳሹ ይሰናከላል"},
+    "Webbsidor laddas inte":{"en":"Web pages do not load","fr":"Les pages Web ne se chargent pas","am":"ድረ ገጾች አይከፈቱም"},
+    "Wifi kopplar från och till":{"en":"Wi-Fi disconnects repeatedly","fr":"Le Wi-Fi se déconnecte souvent","am":"Wi-Fi በተደጋጋሚ ይቋረጣል"},
+    "Wifi är långsamt":{"en":"Wi-Fi is slow","fr":"Le Wi-Fi est lent","am":"Wi-Fi ዝግታ ነው"},
+    "Windows Defender blockerar program":{"en":"Windows Defender blocks programs","fr":"Windows Defender bloque des programmes","am":"Windows Defender ፕሮግራም ያግዳል"},
+    "Windows startar inte":{"en":"Windows does not start","fr":"Windows ne démarre pas","am":"Windows አይጀምርም"},
+    "Windows Update fungerar inte":{"en":"Windows Update does not work","fr":"Windows Update ne fonctionne pas","am":"Windows Update አይሰራም"}
+  }
+};
+
+function translateGuidedContent(lang) {
+  const navTranslations = {
+    am: ["አገልግሎቶች","የIT ድጋፍ","ስልጠናዎች","ግብዓቶች","ስራዎቻችን","ገበያ CRS","ስለኛ"],
+    sv: ["Tjänster","IT-support","Utbildning","Resurser","Vårt arbete","ገበያ CRS","Om oss"],
+    fr: ["Services","Support IT","Formation","Ressources","Notre travail","ገበያ CRS","À propos"],
+    en: ["Services","IT Support","Training","Resources","Our Work","ገበያ CRS","About"]
+  };
+  document.querySelectorAll('.asterit-nav a').forEach((el, index) => {
+    if (!el.dataset.originalText) el.dataset.originalText = el.textContent.trim();
+    el.textContent = navTranslations[lang]?.[index] || el.dataset.originalText;
+  });
+
+  const headerBook = document.querySelector('.header-book');
+  if (headerBook) {
+    if (!headerBook.dataset.originalText) headerBook.dataset.originalText = headerBook.textContent.trim();
+    const headerBookText = {am:"ምክክር ይያዙ",sv:"Boka konsultation",fr:"Réserver une consultation",en:"Book Consultation"};
+    headerBook.textContent = headerBookText[lang] + ' ↗';
+  }
+
+  document.querySelectorAll('.subcat-name').forEach((el) => {
+    if (!el.dataset.originalText) el.dataset.originalText = el.textContent.trim();
+    const translated = contentTranslations.subcat[el.dataset.originalText];
+    el.textContent = translated ? (translated[lang] || el.dataset.originalText) : el.dataset.originalText;
+  });
+
+  document.querySelectorAll('.problem-title').forEach((el) => {
+    if (!el.dataset.originalText) el.dataset.originalText = el.textContent.trim();
+    const translated = contentTranslations.problem[el.dataset.originalText];
+    el.textContent = translated ? (translated[lang] || el.dataset.originalText) : el.dataset.originalText;
+  });
+
+  document.querySelectorAll('.subcat-count, .cat-badge').forEach((el) => {
+    if (!el.dataset.originalText) el.dataset.originalText = el.textContent.trim();
+    if (lang === 'am') {
+      el.textContent = el.dataset.originalText
+        .replace(/problem(er)?/gi, 'ችግሮች')
+        .replace(/kategorier/gi, 'ምድቦች')
+        .replace(/underkategorier/gi, 'ንዑስ ምድቦች');
+    } else {
+      el.textContent = el.dataset.originalText;
+    }
+  });
+
+  const footer = document.querySelector('.asterit-footer');
+  if (footer) {
+    if (!footer.dataset.originalText) footer.dataset.originalText = 'AsterIT · Thoughtful technology. Real progress.';
+    footer.innerHTML = lang === 'am'
+      ? '<a href="index.html">AsterIT</a> · ጠቃሚ ቴክኖሎጂ። ተጨባጭ እድገት።'
+      : '<a href="index.html">AsterIT</a> · Thoughtful technology. Real progress.';
+  }
+
+  document.documentElement.lang = lang;
+  if (typeof safeSet === "function") safeSet('asterit-language', lang);
+}
+
 function setLang(lang) {
   currentLang = lang;
   document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
@@ -715,23 +855,7 @@ function setLang(lang) {
   document.querySelectorAll('.solutions-label').forEach(el => {
     el.innerHTML = '<i class="fas fa-lightbulb"></i> ' + t.solLabel;
   });
-  const main=document.querySelector('main');
-  let amharicView=document.getElementById('amharic-view');
-  if(lang==='am'){
-    if(!amharicView){
-      amharicView=document.createElement('section');
-      amharicView.id='amharic-view';
-      amharicView.className='amharic-view';
-      amharicView.innerHTML='<h2>የተመራ የIT ድጋፍ</h2><p>ችግሩ ያለበትን ክፍል ይምረጡ። ቀጣይ ደረጃዎችን በአማርኛ ይከተሉ።</p><div class="amharic-grid"><a class="amharic-card" href="issue-app.html"><strong>ላፕቶፕ</strong><span>ማስጀመር፣ አፈጻጸም፣ የገጽ ማያ እና ድምጽ ችግሮች</span></a><a class="amharic-card" href="issue-app.html"><strong>ዴስክቶፕ</strong><span>አፈጻጸም፣ ቁርጠማ፣ የሃርድዌር እና የውጫዊ መሳሪያ ችግሮች</span></a><a class="amharic-card" href="issue-app.html"><strong>Microsoft 365</strong><span>መግቢያ፣ ኢሜይል፣ Teams፣ OneDrive እና SharePoint</span></a><a class="amharic-card" href="issue-app.html"><strong>Windows 11</strong><span>ዝማኔ፣ የስርዓት ማስጀመር እና ማስተዳደር</span></a><a class="amharic-card" href="issue-app.html"><strong>አውታረመረብና WiFi</strong><span>ግንኙነት፣ ኢንተርኔት፣ ሮተር እና ስህተት መፍትሄ</span></a><a class="amharic-card" href="issue-app.html"><strong>አታሚ</strong><span>ግንኙነት፣ እትም፣ ተንቀሳቃሽ እና የአታሚ መለያ ችግሮች</span></a></div>';
-      const footer=document.querySelector('.asterit-footer');
-      if(footer)footer.before(amharicView);else document.body.appendChild(amharicView);
-    }
-    amharicView.hidden=false;
-    if(main)main.style.display='none';
-  }else{
-    if(amharicView)amharicView.hidden=true;
-    if(main)main.style.display='';
-  }
+  translateGuidedContent(lang);
   document.documentElement.lang = lang;
   if(typeof safeSet==="function")safeSet('asterit-language',lang);
 }
