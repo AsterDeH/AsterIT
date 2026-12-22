@@ -1286,3 +1286,17 @@ textarea { font-size:13px; }
   .footer-nav a { font-size:11px; }
   .issue-stats{grid-template-columns:1fr 1fr}.issue-layout{display:block}.issue-board{margin-top:12px}.issue-form-row{grid-template-columns:1fr}.issue-board-toolbar{display:grid}.issue-actions{flex-wrap:wrap}.issue-filters{grid-template-columns:1fr}.issue-row{grid-template-columns:62px minmax(100px,1fr) 62px}.issue-status{display:none}.issue-detail{right:8px;bottom:8px;width:calc(100% - 16px)}.issue-detail-grid{display:block}.troubleshoot-category-grid{grid-template-columns:repeat(2,1fr)}.troubleshoot-progress{grid-template-columns:1fr}.troubleshoot-options{grid-template-columns:1fr}.troubleshoot-actions{display:grid}.troubleshoot-actions .button{width:100%}
 }
+
+/* Unified AsterIT main header typography */
+.primary-nav a,
+.navlinks a,
+.header-actions,
+.header-actions a,
+.header-actions button,
+.language-toggle,
+.button-small,
+.btn-small {
+  font-family: var(--font-body);
+  font-size: 11px !important;
+  font-weight: 400 !important;
+}
