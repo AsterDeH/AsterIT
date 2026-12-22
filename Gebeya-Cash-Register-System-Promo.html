@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ገበያ Cash Register System - reklampresentation</title>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #102d3a; font-family: Segoe UI, Arial, sans-serif; color: #173d35; }
+    main { width: min(1120px, calc(100% - 32px)); margin: 24px auto; }
+    .player { overflow: hidden; border-radius: 14px; background: #fff; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+    video { display: block; width: 100%; height: auto; background: #102d3a; }
+    .languages { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+    .language-card { overflow: hidden; border-radius: 14px; background: #fff; box-shadow: 0 12px 35px rgba(0,0,0,.16); }
+    .language-card h2 { margin: 0; padding: 14px 16px 8px; color: #173d35; font-size: 18px; }
+    .language-card video { display: block; width: 100%; height: auto; background: #102d3a; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; padding: 14px; background: #fff; }
+    .links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .primary { background: #167a69; color: #fff; }
+    .secondary { border: 1px solid #167a69; color: #167a69; background: #fff; }
+    @media (max-width: 900px) { .languages { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="languages">
+      <section class="language-card">
+        <h2>Svenska</h2>
+        <video controls poster="Gebeya-Cash-Register-System-Promo-SV-Preview.jpg">
+          <source src="Gebeya-Cash-Register-System-Promo-SV.mp4" type="video/mp4">
+        </video>
+      </section>
+      <section class="language-card">
+        <h2>English</h2>
+        <video controls poster="Gebeya-Cash-Register-System-Promo-EN-Preview.jpg">
+          <source src="Gebeya-Cash-Register-System-Promo-EN.mp4" type="video/mp4">
+        </video>
+      </section>
+      <section class="language-card">
+        <h2>አማርኛ</h2>
+        <video controls poster="Gebeya-Cash-Register-System-Promo-AM-Preview.jpg">
+          <source src="Gebeya-Cash-Register-System-Promo-AM.mp4" type="video/mp4">
+        </video>
+      </section>
+    </div>
+    <div class="links">
+      <a class="secondary" href="mailto:aster.demeke@outlook.com?subject=Offert%20eller%20licens%20f%C3%B6r%20%E1%8C%88%E1%89%A0%E1%8B%AB">E-post: AsterIT</a>
+      <a class="primary" href="https://asterdeh.github.io/AsterIT/gebeya-smart-shop.html" target="_blank" rel="noopener noreferrer">Öppna ገበያ Cash Register System</a>
+    </div>
+  </main>
+</body>
+</html>

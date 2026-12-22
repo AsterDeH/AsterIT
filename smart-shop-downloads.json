@@ -17,6 +17,48 @@
       "file": "/gebeya-download/evaluation",
       "sha256": "8728E1E97DCAEB2A2597E4FB4C9272AC5E141242FE03491342320D55054F2DB8",
       "sizeBytes": 16618827
+    },
+    {
+      "platform": "windows",
+      "edition": "Standalone Evaluation",
+      "file": "downloads/Gebeya-Cash-Register-System-Standalone-Evaluation-Setup.exe",
+      "sha256": "DA4E83492AFCA70C00885A24B2C7357FEE05CA868B688960699353386975B4FB",
+      "sizeBytes": 16572131
+    },
+    {
+      "platform": "windows",
+      "edition": "Standalone Licensed",
+      "file": "downloads/Gebeya-Cash-Register-System-Standalone-Licensed-Setup.exe",
+      "sha256": "26CF483760BFD7DC7C6C45F8CC4DCA6DE0307EB98C881A434710E428A904B2F0",
+      "sizeBytes": 16572343
+    },
+    {
+      "platform": "windows",
+      "edition": "Server Evaluation",
+      "file": "downloads/Gebeya-Cash-Register-System-Server-Evaluation-Setup.exe",
+      "sha256": "00261BA39488B99FB5F92B5618B7B032F8532B3E866A3D216AC46D727768933B",
+      "sizeBytes": 28745485
+    },
+    {
+      "platform": "windows",
+      "edition": "Server Licensed",
+      "file": "downloads/Gebeya-Cash-Register-System-Server-Licensed-Setup.exe",
+      "sha256": "83C35A388A626EF171A77CF029BBE38D6A22FEE0208653AAE1413679E8441C4",
+      "sizeBytes": 28745757
+    },
+    {
+      "platform": "windows",
+      "edition": "Server Terminal Client",
+      "file": "downloads/Gebeya-Cash-Register-System-Server-Client-Setup.exe",
+      "sha256": "258844DC455C1F2902971E6E2678AC3E37DDE9CF880E4E5FA535C7293076B281",
+      "sizeBytes": 16682969
+    },
+    {
+      "platform": "windows",
+      "edition": "Server Edition Source",
+      "file": "downloads/Gebeya-Cash-Register-System-Server-Edition.zip",
+      "sha256": "35B6861AADD45E8C5762D8937B0390BCC9A47F3EF6AEB11D20F30560BF3425B9",
+      "sizeBytes": 3522090
     }
   ]
 }
