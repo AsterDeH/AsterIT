@@ -159,6 +159,81 @@
     "KlipsBuilder Concept": "የKlipsBuilder ሀሳብ",
     "AI-assisted video and marketing workflow": "AI የረዳ የቪዲዮ እና የግብይት ስራ ፍሰት",
     "Customer and follow-up management concept": "የደንበኛ እና ተከታይ አስተዳደር ሀሳብ",
+    "Profile photo": "የመገለጫ ፎቶ",
+    "BEHIND ASTERIT": "ከAsterIT ጀርባ",
+    "The founder and": "መስራቹና",
+    "working vision.": "የሥራ ራዕይ።",
+    "Technology used with": "ቴክኖሎጂ በእምነት እና",
+    "confidence and purpose.": "በዓላማ የሚጠቀመው",
+    "Turn complex digital needs into": "ውስብስብ ዲጂታል ፍላጎቶችን ወደ",
+    "clear, useful action.": "ግልጽና ተግባራዊ እርምጃ ይቀይሩ።",
+    "WHAT WE BUILD": "ምን እንገነባለን",
+    "Digital services designed for": "ዲጂታል አገልግሎቶች ለ",
+    "real organizations.": "እውነተኛ ድርጅቶች ተዘጋጅተዋል።",
+    "Our work connects strategy, implementation and support instead of leaving each stage to a separate provider.": "ስራችን ስትራቴጂን፣ ትግበራንና ድጋፍን እንደ ራሱ አገልግሎት አያላቅቅም፤ አንድ ላይ ያገናኛል።",
+    "Identity, migration, collaboration, security and everyday Microsoft 365 administration.": "ማንነት፣ ማዛወር፣ ትብብር፣ ደህንነትና ዕለታዊ Microsoft 365 አስተዳደር።",
+    "AI and automation": "AIና አውቶሜሽን",
+    "Practical adoption, prompt design, workflow automation and controlled pilots.": "ተግባራዊ አቀባበል፣ ፕሮምፕት ዲዛይን፣ የስራ አውቶሜሽንና የተቆጣጠሩ ሙከራዎች።",
+    "WEB": "ድር",
+    "Web and software": "ድርና ሶፍትዌር",
+    "Responsive websites, practical applications and maintainable digital tools.": "የሚስማማ ድረ-ገጾች፣ ተግባራዊ መተግበሪያዎችና ሊዘረጋ የሚችል ዲጂታል መሳሪያዎች።",
+    "SUP": "ድጋፍ",
+    "IT support": "የIT ድጋፍ",
+    "Device, network, Microsoft 365 and application troubleshooting with clear escalation.": "መሳሪያ፣ አውታረመረብ፣ Microsoft 365 እና መተግበሪያ ችግሮችን በግልጽ መፍታትና ማሳደግ።",
+    "From need to": "ከፍላጎት ወደ",
+    "working improvement.": "ተግባራዊ ማሻሻያ።",
+    "AsterIT Prompt Administration": "የAsterIT ፕሮምፕት አስተዳደር",
+    "Content and quotation review.": "ይዘትና የዋጋ ጥያቄ ግምገማ።",
+    "Category": "ምድብ",
+    "Title": "ርዕስ",
+    "Description": "መግለጫ",
+    "Usage": "አጠቃቀም",
+    "Prompt": "ፕሮምፕት",
+    "Save local prompt": "የአካባቢ ፕሮምፕት አስቀምጥ",
+    "MODEL STATUS": "የሞዴል ሁኔታ",
+    "QUOTATION REVIEW": "የዋጋ ጥያቄ ግምገማ",
+    "SMART SHOP ORDERS": "የገበያ ትዕዛዞች",
+    "Payment and": "ክፍያና",
+    "license review.": "የፈቃድ ግምገማ።",
+    "Admin secret": "የአስተዳዳሪ ምስጢር",
+    "Refresh orders": "ትዕዛዞችን አድስ",
+    "Your prompt": "ፕሮምፕትዎ",
+    "Run Prompt": "ፕሮምፕት አስነሳ",
+    "Improve My Prompt": "ፕሮምፕትዬን አሻሽል",
+    "Copy Result": "ውጤት ቅዳ",
+    "Save Result": "ውጤት አስቀምጥ",
+    "ORIGINAL PROMPT": "መጀመሪያ ፕሮምፕት",
+    "IMPROVED PROMPT": "የተሻሻለ ፕሮምፕት",
+    "PRACTICE EXERCISES": "የልምምድ ልምዶች",
+    "Learn by doing.": "በማለማመድ ይማሩ።",
+    "MODEL COMPARISON": "የሞዴል ንፅፅር",
+    "No external models connected": "ምንም የውጭ ሞዴል አልተገናኘም",
+    "Search prompts": "ፕሮምፕቶችን ፈልግ",
+    "All categories": "ሁሉም ምድቦች",
+    "All levels": "ሁሉም ደረጃዎች",
+    "MY PROMPTS": "የእኔ ፕሮምፕቶች",
+    "Saved for later.": "ለቀጣይ ተቀምጧል።",
+    "Start a conversation": "ውይይት ጀምር",
+    "Start with purpose.": "በዓላማ ይጀምሩ",
+    "Course Registration": "የኮርስ ምዝገባ",
+    "Register course interest": "የኮርስ ፍላጎት ይመዝግቡ",
+    "Selected course": "የተመረጠ ኮርስ",
+    "Preferred format": "የተመረጠ ቅርጸት",
+    "Preferred time": "የተመረጠ ጊዜ",
+    "Learning goals or questions": "የመማር ግቦች ወይም ጥያቄዎች",
+    "Send registration interest": "የምዝገባ ፍላጎት ላክ",
+    "Product interest": "የምርት ፍላጎት",
+    "How would you use it?": "እንዴት መጠቀም ይፈልጋሉ?",
+    "Choose a product": "ምርት ይምረጡ",
+    "New client request": "አዲስ የደንበኛ ጥያቄ",
+    "Send client request": "የደንበኛ ጥያቄ ላክ",
+    "Clear scope.": "ግልጽ ወሰን።",
+    "Clear next step.": "ግልጽ ቀጣይ እርምጃ።",
+    "Profile photo": "የመገለጫ ፎቶ",
+    "BEHIND ASTERIT": "ከAsterIT ጀርባ",
+    "The founder and": "መስራቹና",
+    "working vision.": "የሥራ ራዕይ።",
+    "Verified education and professional biography will be added when the final profile details are confirmed.": "የተረጋገጠ ትምህርትና ሙያዊ ማንነት ዝርዝር ሲረጋገጥ ይጨመራል።",
     "Portfolio": "የስራ ምሳሌዎች",
     "Resource Center": "የግብዓት ማዕከል",
     "Resources": "ሀብቶች",
@@ -620,10 +695,33 @@
     nav.innerHTML=links.map((href,index)=>'<a href="'+href+'"'+(current(href)?' aria-current="page"': '')+'>'+labels[index]+'</a>').join("");
   }
 
+  function translateAttributes(root) {
+    const attributeNames = ["placeholder", "title", "aria-label", "alt"];
+    root.querySelectorAll("*").forEach((element) => {
+      attributeNames.forEach((attribute) => {
+        if (!element.hasAttribute(attribute)) return;
+        const originalKey = "data-original-" + attribute;
+        if (!element.hasAttribute(originalKey)) {
+          element.setAttribute(originalKey, element.getAttribute(attribute) || "");
+        }
+        const original = element.getAttribute(originalKey) || "";
+        if (amharic) {
+          const direct = window.AsterITDirectAmharic || {};
+          const translated = translations[original] || direct[original];
+          if (translated) element.setAttribute(attribute, translated);
+        } else {
+          element.setAttribute(attribute, original);
+        }
+      });
+    });
+  }
+
   function applyLanguage(nextAmharic) {
     amharic = nextAmharic;
     document.documentElement.lang = amharic ? "am" : "en";
     document.body.lang = amharic ? "am" : "en";
+    document.body.classList.toggle("am", amharic);
+    translateAttributes(document);
     document.querySelectorAll("[data-en]").forEach((element) => {
       element.style.display = amharic ? "none" : "";
     });
@@ -854,8 +952,122 @@
         "Video workflow": "የቪዲዮ ስራ ፍሰት",
         "KlipsBuilder Concept": "የKlipsBuilder ሀሳብ",
         "AI-assisted video and marketing workflow": "AI የረዳ የቪዲዮ እና የግብይት ስራ ፍሰት",
-        "Customer and follow-up management concept": "የደንበኛ እና ተከታይ አስተዳደር ሀሳብ"
+        "Customer and follow-up management concept": "የደንበኛ እና ተከታይ አስተዳደር ሀሳብ",
+        "AsterIT Prompt Administration": "የAsterIT ፕሮምፕት አስተዳደር",
+        "ADMINISTRATION": "አስተዳደር",
+        "Content and": "ይዘትና",
+        "quotation review.": "የዋጋ ጥያቄ ግምገማ።",
+        "Manage local prompt examples and review local quotation drafts. This static preview is not a secure server admin system.": "የአካባቢ ፕሮምፕት ምሳሌዎችን ያስተዳድሩና የአካባቢ የዋጋ ጥያቄ ረቂቆችን ይገምግሙ። ይህ የስታቲክ ቅድመ እይታ ደህንነቱ የተጠበቀ ሰርቨር አስተዳደር አይደለም።",
+        "Add prompt": "ፕሮምፕት ጨምር",
+        "Stored locally in this browser.": "በዚህ ድረ-ገጽ አሳሽ አካባቢ ተቀምጧል።",
+        "Category": "ምድብ",
+        "Title": "ርዕስ",
+        "Difficulty": "ደረጃ",
+        "Advanced": "የላቀ",
+        "Description": "መግለጫ",
+        "Usage": "አጠቃቀም",
+        "Prompt": "ፕሮምፕት",
+        "Save local prompt": "የአካባቢ ፕሮምፕት አስቀምጥ",
+        "MODEL STATUS": "የሞዴል ሁኔታ",
+        "Local Practice": "የአካባቢ ልምምድ",
+        "Enabled. No external API key is exposed.": "ነቅቷል። የውጫዊ API ቁልፍ አልተጋለጠም።",
+        "External models": "የውጭ ሞዴሎች",
+        "OpenAI, Gemini, Claude and Copilot remain disabled until a secure server integration is configured.": "ደህንነቱ የተጠበቀ ሰርቨር ውህደት እስኪዋቀር ድረስ OpenAI፣ Gemini፣ Claude እና Copilot ይቆማሉ።",
+        "QUOTATION REVIEW": "የዋጋ ጥያቄ ግምገማ",
+        "Drafts stored": "የተቀመጡ ረቂቆች",
+        "in this browser.": "በዚህ አሳሽ ውስጥ።",
+        "SMART SHOP ORDERS": "የገበያ ትዕዛዞች",
+        "Payment and": "ክፍያና",
+        "license review.": "የፈቃድ ግምገማ።",
+        "Admin secret": "የአስተዳዳሪ ምስጢር",
+        "Refresh orders": "ትዕዛዞችን አድስ",
+        "AI Prompt Playground | AsterIT": "የAI ፕሮምፕት መጫወቻ ቦታ | AsterIT",
+        "Prompt Library": "ፕሮምፕት ቤተ-መጻሕፍት",
+        "AI PRACTICE": "የAI ልምምድ",
+        "Practice prompts.": "ፕሮምፕቶችን ልምምድ",
+        "Improve results.": "ውጤትን አሻሽል።",
+        "Open Playground": "መጫወቻ ቦታ ክፈት",
+        "Browse Library": "ቤተ-መጻሕፍት አስስ",
+        "Model": "ሞዴል",
+        "AsterIT Local Practice (enabled)": "የAsterIT አካባቢ ልምምድ (ነቅቷል)",
+        "OpenAI GPT (not connected)": "OpenAI GPT (አልተገናኘም)",
+        "Google Gemini (not connected)": "Google Gemini (አልተገናኘም)",
+        "Anthropic Claude (not connected)": "Anthropic Claude (አልተገናኘም)",
+        "Microsoft Copilot (opens provider)": "Microsoft Copilot (አቅራቢውን ይከፍታል)",
+        "Exercise": "ልምምድ",
+        "Choose an exercise": "ልምምድ ይምረጡ",
+        "Basic Prompting": "መሠረታዊ ፕሮምፕት",
+        "Role-Based Prompting": "በሚና ላይ የተመሰረተ ፕሮምፕት",
+        "Context Engineering": "የአውድ ንድፍ",
+        "Few-Shot Prompting": "ጥቂት ምሳሌ ፕሮምፕት",
+        "Structured Prompts": "የተደረደሩ ፕሮምፕቶች",
+        "Prompt Refinement": "ፕሮምፕት ማጠራቀም",
+        "Output Formatting": "ውጤት አቀራረብ",
+        "Prompt Evaluation": "ፕሮምፕት ግምገማ",
+        "Your prompt": "ፕሮምፕትዎ",
+        "Run Prompt": "ፕሮምፕት አስሂድ",
+        "Improve My Prompt": "ፕሮምፕትዬን አሻሽል",
+        "Copy Result": "ውጤት ቅዳ",
+        "Save Result": "ውጤት አስቀምጥ",
+        "MODEL OUTPUT": "የሞዴል ውጤት",
+        "AsterIT Local Practice": "የAsterIT አካባቢ ልምምድ",
+        "Practice mode": "የልምምድ ሁነታ",
+        "Write or choose a prompt, then run it to see a structured local practice result.": "ፕሮምፕት ይጻፉ ወይም ይምረጡ፣ ከዚያ የአካባቢ ልምምድ ውጤትን ለማየት ያስነሱት።",
+        "ORIGINAL PROMPT": "መጀመሪያ ፕሮምፕት",
+        "IMPROVED PROMPT": "የተሻሻለ ፕሮምፕት",
+        "PRACTICE EXERCISES": "የልምምድ ልምዶች",
+        "Learn by doing.": "በማለማመድ ይማሩ።",
+        "MODEL COMPARISON": "የሞዴል ንፅፅር",
+        "Comparison is prepared.": "ንፅፅሩ ተዘጋጅቷል።",
+        "No external models connected": "ምንም የውጭ ሞዴል አልተገናኘም",
+        "Search prompts": "ፕሮምፕቶችን ፈልግ",
+        "Category": "ምድብ",
+        "All categories": "ሁሉም ምድቦች",
+        "All levels": "ሁሉም ደረጃዎች",
+        "MY PROMPTS": "የእኔ ፕሮምፕቶች",
+        "Saved for later.": "ለቀጣይ ተቀምጧል።",
+        "Start a conversation": "ውይይት ጀምር",
+        "Start with purpose.": "በዓላማ ይጀምሩ",
+        "How would you use it?": "እንዴት መጠቀም ይፈልጋሉ?",
+        "Course Registration": "የኮርስ ምዝገባ",
+        "Register course interest": "የኮርስ ፍላጎት ይመዝግቡ",
+        "Selected course": "የተመረጠ ኮርስ",
+        "Preferred format": "የተመረጠ ቅርጸት",
+        "Preferred time": "የተመረጠ ጊዜ",
+        "Learning goals or questions": "የመማር ግቦች ወይም ጥያቄዎች",
+        "Send registration interest": "የምዝገባ ፍላጎት ላክ",
+        "Product interest": "የምርት ፍላጎት",
+        "How would you use it? *": "እንዴት መጠቀም ይፈልጋሉ? *",
+        "Choose a product": "ምርት ይምረጡ",
+        "AI Business Plan Builder": "AI የንግድ ዕቅድ ገንቢ",
+        "AI Company Profile Generator": "AI የኩባንያ መግለጫ ገንቢ",
+        "AI Presentation Builder": "AI የማቅረቢያ ገንቢ",
+        "AI Content Assistant": "AI የይዘት ረዳት",
+        "AI Support Assistant": "AI የድጋፍ ረዳት",
+        "AI Learning Assistant": "AI የመማር ረዳት",
+        "No external AI model or support backend is represented as connected in the current public site.": "በአሁኑ የሕዝብ ድረ-ገጽ የውጭ AI ሞዴል ወይም የድጋፍ አገልጋይ እንደተገናኘ አይወከልም።",
+        "Organization needs *": "የድርጅት ፍላጎቶች *",
+        "New client request": "አዲስ የደንበኛ ጥያቄ",
+        "Send client request": "የደንበኛ ጥያቄ ላክ",
+        "Clear scope.": "ግልጽ ወሰን።",
+        "Clear next step.": "ግልጽ ቀጣይ እርምጃ።",
+        "We review availability, users, timeline and support requirements before confirming a tailored quotation.": "የተገበረ ዋጋ ከማረጋገጥ በፊት ተገኝነትን፣ ተጠቃሚዎችን፣ ጊዜን እና የድጋፍ ፍላጎቶችን እንገምግማለን።",
+        "Send quotation request": "የዋጋ ጥያቄ ላክ",
+        "The quote draft was saved locally and an email draft opened.": "የዋጋ ረቂቅ በአካባቢው ተቀምጧል እና የኢሜይል ረቂቅ ተከፍቷል።",
+        "Choose format and timing": "ቅርጸትና ጊዜ ይምረጡ",
+        "Confirm schedule and next steps": "ጊዜንና ቀጣይ እርምጃዎችን ያረጋግጡ",
+        "Profile photo": "የመገለጫ ፎቶ",
+        "BEHIND ASTERIT": "ከAsterIT ጀርባ",
+        "The founder and": "መስራቹና",
+        "working vision.": "የሥራ ራዕይ።",
+        "AsterIT is an independent practice led by a founder focused on practical IT support, Microsoft 365, technical problem-solving and digital training.": "AsterIT በተግባራዊ የIT ድጋፍ፣ Microsoft 365፣ የቴክኒክ ችግር መፍታት እና ዲጂታል ስልጠና ላይ ያተኮረ መስራች ያለው ገለልተኛ አሰራር ነው።",
+        "The aim is to make technology understandable and useful: clarify the need, choose a realistic scope, implement carefully and keep support available as the work changes.": "ዓላማው ቴክኖሎጂን ለመረዳት ቀላል እና ለመጠቀም ጠቃሚ ማድረግ ነው፤ ፍላጎቱን ማብራራት፣ ተጨባጭ ወሰን መምረጥ፣ በጥንቃቄ መተግበር እና ሥራው ሲቀየር ድጋፍን ማቆየት።",
+        "Devices, applications and technical troubleshooting": "መሳሪያዎች፣ መተግበሪያዎችና የቴክኒክ ችግር መፍታት",
+        "Setup, collaboration and administration": "ማዋቀር፣ ትብብርና አስተዳደር",
+        "Practical IT and digital learning": "ተግባራዊ የITና ዲጂታል ስልጠና",
+        "Verified education and professional biography will be added when the final profile details are confirmed.": "የተረጋገጠ ትምህርትና ሙያዊ ማንነት ዝርዝር ሲረጋገጥ ይጨመራል።"
       };
+      window.AsterITDirectAmharic = directAmharic;
       document.querySelectorAll("*").forEach((element) => {
         if (element.children.length) return;
         const text = element.textContent.trim();
@@ -898,6 +1110,16 @@
 
   window.AsterITSetLanguage = applyLanguage;
 
+  let observerScheduled = false;
+  const observer = new MutationObserver((mutations) => {
+    if (!amharic || observerScheduled) return;
+    observerScheduled = true;
+    requestAnimationFrame(() => {
+      observerScheduled = false;
+      applyLanguage(true);
+    });
+  });
+
   function ensureToggle() {
     let toggle = document.querySelector(".language-toggle");
     if (!toggle) {
@@ -910,6 +1132,14 @@
         toggle.innerHTML =
           '<span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span>';
         actions.prepend(toggle);
+      } else {
+        toggle = document.createElement("button");
+        toggle.type = "button";
+        toggle.className = "language-toggle is-floating";
+        toggle.setAttribute("aria-label", "Switch language");
+        toggle.innerHTML =
+          '<span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span>';
+        document.body.prepend(toggle);
       }
     }
     if (toggle) {
@@ -922,9 +1152,11 @@
     document.addEventListener("DOMContentLoaded", () => {
       ensureToggle();
       applyLanguage(amharic);
+      observer.observe(document.body, { childList: true, subtree: true, characterData: true });
     });
   } else {
     ensureToggle();
     applyLanguage(amharic);
+    observer.observe(document.body, { childList: true, subtree: true, characterData: true });
   }
 })();

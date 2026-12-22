@@ -1,0 +1,89 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aster CRM</title>
+    <link rel="stylesheet" href="/styles.css?v=75" />
+    <link rel="stylesheet" href="/crm-app.css?v=54" />
+    <script src="language.js?v=100" defer></script>
+</head>
+  <body class="crm-body">
+    <section id="crm-auth-view" class="crm-auth">
+      <div class="crm-auth-layout">
+        <div class="crm-auth-copy">
+          <p class="crm-eyebrow">ASTER CRM · PHASE 1</p>
+          <h1>Customer work,<br><em>organized clearly.</em></h1>
+          <p>A local foundation for customers, leads, tasks and dashboard reporting. Commercial account, AI and payment features require separate configured services.</p>
+          <div class="crm-auth-features"><span>Customer records</span><span>Lead pipeline</span><span>Tasks</span><span>Reports</span></div>
+          <div class="crm-auth-copy-art"><img src="/crm-phone-preview.png" alt="Aster CRM customer workspace preview"></div>
+        </div>
+        <div class="crm-auth-card">
+          <div class="crm-auth-tabs"><button type="button" class="is-active" data-crm-auth-tab="login">Sign in</button><button type="button" data-crm-auth-tab="register">Create workspace</button></div>
+          <form id="crm-login-form" class="crm-auth-form">
+            <label>Email<input id="crm-login-email" type="email" autocomplete="email" required value="admin@astercrm.local"></label>
+            <label>Password<input id="crm-login-password" type="password" autocomplete="current-password" required value="AsterCRM123!"></label>
+            <button type="submit" class="crm-button crm-button-primary">Sign in</button>
+            <p class="crm-auth-note">Demo account: admin@astercrm.local / AsterCRM123!</p>
+          </form>
+          <form id="crm-register-form" class="crm-auth-form" hidden>
+            <label>Name<input id="crm-register-name" required></label>
+            <label>Organization<input id="crm-register-org" required></label>
+            <label>Email<input id="crm-register-email" type="email" required></label>
+            <label>Password<input id="crm-register-password" type="password" minlength="8" required></label>
+            <button type="submit" class="crm-button crm-button-primary">Create workspace</button>
+          </form>
+          <p id="crm-auth-message" class="crm-auth-message" role="status" hidden></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="crm-app-view" class="crm-app" hidden>
+      <aside class="crm-sidebar">
+        <a class="crm-brand" href="/index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><strong>Aster<span>CRM</span></strong></a>
+        <nav class="crm-nav" aria-label="Aster CRM navigation">
+          <button type="button" class="is-active" data-crm-view="dashboard"><span>01</span>Dashboard</button>
+          <button type="button" data-crm-view="customers"><span>02</span>Customers</button>
+          <button type="button" data-crm-view="contacts"><span>03</span>Contacts</button>
+          <button type="button" data-crm-view="leads"><span>04</span>Leads</button>
+          <button type="button" data-crm-view="pipeline"><span>05</span>Sales Pipeline</button>
+          <button type="button" data-crm-view="marketing" data-crm-coming-soon><span>06</span>Marketing</button>
+          <button type="button" data-crm-view="support" data-crm-coming-soon><span>07</span>Support</button>
+          <button type="button" data-crm-view="tasks"><span>08</span>Tasks & Calendar</button>
+          <button type="button" data-crm-view="quotes" data-crm-coming-soon><span>09</span>Products & Quotes</button>
+          <button type="button" data-crm-view="reports"><span>10</span>Reports & Analytics</button>
+          <button type="button" data-crm-view="ai" data-crm-coming-soon><span>11</span>AI Assistant</button>
+          <button type="button" data-crm-view="integrations" data-crm-coming-soon><span>12</span>Integrations</button>
+          <button type="button" data-crm-view="settings"><span>13</span>Settings</button>
+        </nav>
+        <div class="crm-user">
+          <div class="crm-avatar" id="crm-avatar">A</div>
+          <div><strong id="crm-user-name">User</strong><span id="crm-user-role">Company Administrator</span></div>
+          <button type="button" id="crm-logout" aria-label="Sign out">↗</button>
+        </div>
+      </aside>
+
+      <main class="crm-main">
+        <header class="crm-main-header">
+          <div><p class="crm-eyebrow" id="crm-page-eyebrow">WORKSPACE OVERVIEW</p><h1 id="crm-page-title">Dashboard</h1></div>
+          <div class="crm-header-actions">
+            <button type="button" class="crm-button" id="crm-language-toggle">EN / AM</button>
+            <button type="button" class="crm-button crm-button-primary" id="crm-add-action">Add customer</button>
+          </div>
+        </header>
+        <div id="crm-content" class="crm-content"></div>
+      </main>
+    </section>
+
+    <div id="crm-modal" class="crm-modal" hidden>
+      <div class="crm-modal-backdrop" data-crm-close-modal></div>
+      <section class="crm-modal-card" role="dialog" aria-modal="true">
+        <button type="button" class="crm-modal-close" data-crm-close-modal aria-label="Close">×</button>
+        <div id="crm-modal-content"></div>
+      </section>
+    </div>
+
+    <script src="/crm-app.js?v=59"></script>
+  </body>
+</html>
+

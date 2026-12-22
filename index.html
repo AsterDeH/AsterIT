@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -38,8 +38,10 @@
             <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> YOUR DIGITAL PARTNER IN ETHIOPIA</p>
             <h1>Technology that moves <em>your business</em> forward.</h1>
             <p class="hero-description">We bring Microsoft 365, AI, automation, web development and practical IT support together to solve real business problems.</p>
+            <p class="hero-audience"><span data-en>For small businesses, teams, schools and growing organizations that need a clearer digital path.</span><span data-am>ለአነስተኛ ንግዶች፣ ቡድኖች፣ ትምህርት ተቋማት እና እያደጉ ያሉ ድርጅቶች ቀላልና ግልጽ ዲጂታል መንገድ ለሚፈልጉ።</span></p>
             <div class="hero-actions">
               <a class="button button-primary" href="services.html">Explore services <span aria-hidden="true">↗</span></a>
+              <a class="text-link text-link-light" href="book-quote.html">Request a quote <span aria-hidden="true">↗</span></a>
               <a class="text-link text-link-light" href="portfolio.html">Explore our work <span aria-hidden="true">↓</span></a>
             </div>
             <div class="hero-proof">
@@ -149,9 +151,9 @@
         <div class="container metrics-layout">
           <div class="metrics-intro"><p class="eyebrow"><span class="eyebrow-dot"></span> A CLEARER WAY FORWARD</p><h2>Small enough to care.<br /><span>Ready to make progress.</span></h2></div>
           <div class="metrics-grid">
-            <article class="metric-card"><strong>5</strong><span>Technology services</span></article>
-            <article class="metric-card"><strong>5</strong><span>Digital products</span></article>
-            <article class="metric-card"><strong>12</strong><span>Published resources</span></article>
+            <article class="metric-card"><strong>5</strong><span><span data-en>Published service areas</span><span data-am>የታተሙ አገልግሎት ዘርፎች</span></span></article>
+            <article class="metric-card"><strong>Local</strong><span><span data-en>Digital products and demonstrations</span><span data-am>ዲጂታል ምርቶችና ማሳያዎች</span></span></article>
+            <article class="metric-card"><strong>EN / አማ</strong><span><span data-en>English and Amharic website support</span><span data-am>እንግሊዝኛና አማርኛ የድር ድጋፍ</span></span></article>
           </div>
         </div>
       </section>
@@ -174,6 +176,10 @@
             <p class="eyebrow"><span class="eyebrow-dot"></span> LET’S MAKE SOMETHING MATTER</p>
             <h2>Have a good idea?<br /><span>Let’s talk it through.</span></h2>
             <p class="contact-description">Tell us what you’re working on and we’ll help clarify the next step.</p>
+            <div class="contact-coverage">
+              <p><strong data-en>Service area:</strong><strong data-am>የአገልግሎት አካባቢ:</strong> <span data-en>Ethiopia and remote delivery.</span><span data-am>ኢትዮጵያና ርቀት አገልግሎት።</span></p>
+              <p><span data-en>Remote work is available for Microsoft 365, web and software, training, AI and guided IT support.</span><span data-am>Microsoft 365፣ ድርና ሶፍትዌር፣ ስልጠና፣ AI እና የተመራ IT ድጋፍ በርቀት ይገኛሉ።</span></p>
+            </div>
           </div>
           <form class="contact-form" id="index-contact-form" novalidate>
             <div class="form-heading"><h3>Start a conversation</h3><p>Fields marked * are required.</p></div>
@@ -196,7 +202,7 @@
     <footer class="site-footer">
       <div class="container footer-main">
         <div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a><p>Thoughtful technology.<br />Real progress.</p></div>
-        <div class="footer-nav"><div><p class="footer-label">EXPLORE</p><a href="services.html">Services</a><a href="training.html">Online IT Courses &amp; Training</a><a href="portfolio.html">Our Work</a><a href="resources.html">Resource Center</a><a href="about.html">About</a></div><div><p class="footer-label">GET STARTED</p><a href="book.html">Book consultation ↗</a><a href="book-quote.html">Request quote ↗</a><a href="mailto:aster.demeke@outlook.com">aster.demeke@outlook.com</a><a href="tel:+490739068487">+49 073 906 8487</a></div></div>
+        <div class="footer-nav"><div><p class="footer-label">EXPLORE</p><a href="services.html">Services</a><a href="training.html">Online IT Courses &amp; Training</a><a href="portfolio.html">Our Work</a><a href="resources.html">Resource Center</a><a href="about.html">About</a></div><div><p class="footer-label">GET STARTED</p><a href="book.html">Book consultation ↗</a><a href="book-quote.html">Request quote ↗</a><a href="mailto:aster.demeke@outlook.com">aster.demeke@outlook.com</a><a href="tel:+49739068487">+49 739 068 487</a></div></div>
         <a href="#home" class="back-top"><span>Back to top</span><span>↑</span></a>
       </div>
       <div class="container footer-bottom"><span>© <span id="year"></span> AsterIT</span><span>Thoughtful technology. Real progress.</span></div>
@@ -244,7 +250,9 @@
         const link = document.createElement("a");
         link.href = `mailto:aster.demeke@outlook.com?subject=${encodeURIComponent("AsterIT website enquiry")}&body=${encodeURIComponent(body)}`;
         link.click();
-        indexFormResult.textContent = "Your email draft is ready. Review it and press Send.";
+        indexFormResult.textContent = localStorage.getItem("asterit-language") === "am"
+          ? "የኢሜይል ረቂቅዎ ተዘጋጅቷል። ይገምግሙና የመላክ ቁልፍን ይጫኑ።"
+          : "Your email draft is ready. Review it and press Send.";
         indexFormResult.hidden = false;
       });
     </script>

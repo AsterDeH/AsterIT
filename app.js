@@ -1,4 +1,4 @@
-﻿const copy = {
+const copy = {
   en: {
     skip: "Skip to content", menu: "Open menu", homeAria: "AsterIT home", mainNavAria: "Main navigation", chartAria: "Upward progress chart", filterAria: "Filter portfolio projects", project1Aria: "Discuss a civic services digital project", project2Aria: "Discuss an agriculture product design project", project3Aria: "Discuss a brand identity project", assistantLauncherAria: "Open AsterIT assistant", assistantPanelAria: "AsterIT assistant", assistantCloseAria: "Close assistant", assistantSendAria: "Send message", metaDescription: "AsterIT delivers AI solutions, Microsoft Copilot consulting, AI agents, business process automation, digital transformation, and web development in Ethiopia.",     navServices: "Services", navWork: "Our work", navResources: "Resource Center", navAbout: "About", navContact: "Contact", headerCta: "Let’s talk",
     heroEyebrow: "YOUR DIGITAL PARTNER IN ETHIOPIA", heroTitle: "Technology that moves <em>your business</em> forward.", heroDescription: "We turn complex ideas into clear, useful digital experiences — built around your people, your goals, and what comes next.", heroCta: "Start a conversation", heroSecondary: "Explore our work", heroProof: "<strong>Thoughtful by design.</strong><br />Practical from day one.", dashLabel: "PROJECT OVERVIEW", dashGreeting: "Good morning, team", dashTitle: "Your next big idea.", dashProgress: "Project progress", dashStatus: "On track", dashUpdated: "Updated just now", noteDesign: "Made for people", noteLaunch: "Ready for what’s next", heroFooter: "IDEAS, BUILT WITH INTENTION",
@@ -118,7 +118,7 @@ document.querySelector("#year").textContent = new Date().getFullYear();
 const socialShareUrl = window.location.href.split("#")[0];
 document.querySelectorAll("[data-social-share]").forEach((link) => {
   const channel = link.dataset.socialShare;
-  if (channel === "whatsapp") link.href = "https://wa.me/490739068487";
+  if (channel === "whatsapp") link.href = "https://wa.me/49739068487";
 });
 
 const metricCounts = document.querySelectorAll(".metric-count");

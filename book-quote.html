@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -26,7 +26,7 @@
             <h2>Clear scope.<br /><span>Clear next step.</span></h2>
             <p class="contact-description">We review availability, users, timeline and support requirements before confirming a tailored quotation.</p>
             <p><strong>Email:</strong><br /><a href="mailto:aster.demeke@outlook.com">aster.demeke@outlook.com</a></p>
-            <p><strong>Phone:</strong><br /><a href="tel:+490739068487">+49 073 906 8487</a></p>
+            <p><strong>Phone:</strong><br /><a href="tel:+49739068487">+49 739 068 487</a></p>
           </aside>
           <form class="contact-form" id="quote-form" novalidate>
             <div class="form-heading"><h3>Request a quotation</h3><p>Fields marked * are required.</p></div>
@@ -97,7 +97,9 @@
         drafts.unshift(request);localStorage.setItem("asterit-quote-drafts",JSON.stringify(drafts));
         const body=["Name: "+request.name,"Email: "+request.email,"Organization: "+(request.organization||"-"),"Phone: "+(request.phone||"-"),"Service: "+request.service,"Estimated scope: "+request.scope,"Desired start: "+request.start,"","Description: "+request.message].join("\\n");
         location.href="mailto:aster.demeke@outlook.com?subject="+encodeURIComponent("AsterIT quotation request")+"&body="+encodeURIComponent(body);
-        result.textContent="The quote draft was saved locally and an email draft opened.";
+        result.textContent=localStorage.getItem("asterit-language")==="am"
+          ? "የዋጋ ጥያቄ ረቂቅዎ በአካባቢው ተቀምጧል፣ እና የኢሜይል ረቂቅ ተከፍቷል።"
+          : "The quote draft was saved locally and an email draft opened.";
         result.hidden=false;
       });
       const menu=document.querySelector(".menu-toggle"),nav=document.querySelector(".primary-nav");
