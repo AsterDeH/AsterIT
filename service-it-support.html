@@ -250,15 +250,9 @@
           var footerBottom = document.querySelectorAll(".footer-bottom > span");
           if (footerBottom[1]) footerBottom[1].textContent = isAmharic ? "በጥንቃቄ የተሰራ ቴክኖሎጂ። እውነተኛ እድገት።" : "Thoughtful technology. Real progress.";
 
-          localStorage.setItem("asterit-language", isAmharic ? "am" : "en");
         }
-
-        window.addEventListener("load", function () {
-          var isAmharic = localStorage.getItem("asterit-language") === "am";
-          applyServiceLanguage(isAmharic);
-        });
 
       })();
     </script>
-  <script src="language.js?v=108" defer></script></body>
+  <script src="language.js?v=113" defer></script></body>
 </html>
