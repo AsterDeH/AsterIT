@@ -1020,6 +1020,42 @@
     });
   }
 
+  function normalizeLanguageToggle(existing) {
+    if (!existing) return null;
+    let toggle = existing;
+    if (existing.tagName === "BUTTON") {
+      toggle = document.createElement("div");
+      Array.from(existing.attributes).forEach((attribute) => {
+        if (attribute.name !== "type") toggle.setAttribute(attribute.name, attribute.value);
+      });
+      toggle.className = existing.className;
+      toggle.setAttribute("role", "group");
+      existing.replaceWith(toggle);
+    } else {
+      toggle.setAttribute("role", "group");
+    }
+
+    const bound = toggle.dataset.asterLanguageBound === "true";
+    if (!toggle.querySelector('[data-language-option="am"]')) {
+      toggle.innerHTML =
+        '<button type="button" class="language-option" data-language-option="am" aria-label="Amharic">AM</button><span class="language-divider" aria-hidden="true">/</span><button type="button" class="language-option" data-language-option="sv" aria-label="Swedish">SV</button><span class="language-divider" aria-hidden="true">/</span><button type="button" class="language-option" data-language-option="en" aria-label="English">EN</button>';
+    }
+    toggle.querySelectorAll("[data-language-option]").forEach((option) => {
+      option.classList.toggle("is-active", option.dataset.languageOption === language);
+      option.setAttribute("aria-pressed", String(option.dataset.languageOption === language));
+      if (!bound) {
+        option.addEventListener("click", (event) => {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          applyLanguage(option.dataset.languageOption);
+        });
+      }
+    });
+    toggle.dataset.asterLanguageBound = "true";
+    toggle.title = "Language: AM / SV / EN";
+    return toggle;
+  }
+
   function applyLanguage(nextLanguage) {
     languageApplying = true;
     if (typeof nextLanguage === "boolean") nextLanguage = nextLanguage ? "am" : "en";
@@ -2091,14 +2127,7 @@
     });
     const followingLanguage = languageOrder[(languageOrder.indexOf(language) + 1) % languageOrder.length];
     document.querySelectorAll(".language-toggle, #language-toggle, .taxi-language").forEach((button) => {
-      if (!button.querySelector('[data-language-option="am"]')) {
-        button.innerHTML =
-          '<span class="language-option" data-language-option="am">AM</span><span class="language-divider">/</span><span class="language-option" data-language-option="sv">SV</span><span class="language-divider">/</span><span class="language-option" data-language-option="en">EN</span>';
-      }
-      button.title = "Language: AM / SV / EN";
-      button.querySelectorAll("[data-language-option]").forEach((option) => {
-        option.classList.toggle("is-active", option.dataset.languageOption === language);
-      });
+      normalizeLanguageToggle(button);
       const labels = {
         am: "Switch to Swedish",
         sv: "Switch to English",
@@ -2187,7 +2216,9 @@
   });
 
   function ensureToggle() {
-    let toggles = Array.from(document.querySelectorAll(".language-toggle, #language-toggle, .taxi-language"));
+    let toggles = Array.from(document.querySelectorAll(".language-toggle, #language-toggle, .taxi-language"))
+      .map(normalizeLanguageToggle)
+      .filter(Boolean);
     let toggle = toggles[0];
     if (!toggle) {
       const actions = document.querySelector(".header-actions");
