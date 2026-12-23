@@ -1419,6 +1419,81 @@ h6 {
   background: #dfe8f3;
 }
 
+.klips-project-picker {
+  display: grid;
+  grid-template-columns: minmax(120px, 210px) auto;
+  gap: 6px;
+  align-items: center;
+}
+.klips-project-picker select {
+  min-width: 0;
+}
+.klips-delete-project {
+  min-height: 40px;
+  border: 1px solid #e4cbc6;
+  border-radius: 7px;
+  padding: 0 9px;
+  color: #9b4d43;
+  background: #fff5f3;
+  font-size: 9px;
+  font-weight: 800;
+  cursor: pointer;
+}
+.klips-delete-project:hover,
+.klips-delete-project:focus-visible {
+  border-color: #bd8177;
+  background: #f8e7e3;
+}
+.klips-palette-field {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 11px;
+  color: #66786f;
+  font-size: 9px;
+  font-weight: 800;
+}
+.klips-color-palettes {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 5px;
+}
+.klips-color-palette {
+  position: relative;
+  height: 34px;
+  overflow: hidden;
+  border: 2px solid #fff;
+  border-radius: 7px;
+  background: linear-gradient(135deg, var(--palette-a) 0 65%, var(--palette-b) 65% 100%);
+  box-shadow: 0 0 0 1px #dfe6e3;
+  cursor: pointer;
+  transition: transform .16s ease, box-shadow .16s ease;
+}
+.klips-color-palette:hover,
+.klips-color-palette:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 0 0 2px #96bea9, 0 7px 14px rgba(27,70,53,.12);
+  outline: none;
+}
+@media (max-width:1180px) {
+  .klips-project-heading {
+    grid-template-columns: auto minmax(150px, 220px) minmax(170px, 230px);
+  }
+  .klips-project-picker {
+    grid-template-columns: minmax(110px, 170px) auto;
+  }
+}
+@media (max-width:700px) {
+  .klips-project-picker {
+    grid-template-columns: minmax(0,1fr) auto;
+  }
+  .klips-delete-project {
+    min-height: 38px;
+  }
+  .klips-color-palettes {
+    grid-template-columns: repeat(6, 34px);
+  }
+}
+
 /* Modern KlipsBuilder video studio */
 .klips-app {
   min-height: calc(100vh - 76px);

@@ -163,6 +163,21 @@
     selectProject(project.id);
   }
 
+  function deleteProject() {
+    if (!currentProject) return;
+    const title = currentProject.title || "Untitled video";
+    if (!window.confirm(`Delete "${title}"? This cannot be undone.`)) return;
+    stopPlayback();
+    const index = projects.findIndex((project) => project.id === currentProject.id);
+    if (index >= 0) projects.splice(index, 1);
+    saveProjects();
+    if (projects.length) {
+      selectProject(projects[Math.min(index, projects.length - 1)].id);
+    } else {
+      createProject(false);
+    }
+  }
+
   function selectProject(id) {
     currentProject = projects.find((project) => project.id === id) || projects[0];
     if (!currentProject) return;
@@ -210,7 +225,10 @@
           <div class="klips-project-heading">
             <p class="eyebrow"><span class="eyebrow-dot"></span> KLIPSBUILDER</p>
             <input id="project-title" type="text" value="Untitled video" aria-label="Project title" />
-            <select id="project-select" aria-label="Saved project"></select>
+            <div class="klips-project-picker">
+              <select id="project-select" aria-label="Saved project"></select>
+              <button type="button" class="klips-delete-project" id="delete-project" title="Delete project" aria-label="Delete project">Delete</button>
+            </div>
           </div>
           <div class="klips-workspace-actions">
             <span id="free-creations">5 free creations left</span>
@@ -270,6 +288,17 @@
               <label class="klips-field"><span>Format</span><select id="project-format"><option value="9:16">9:16 Vertical</option><option value="16:9">16:9 Landscape</option><option value="1:1">1:1 Square</option></select></label>
               <label class="klips-field"><span>Scene duration</span><input id="scene-duration" type="number" min="1" max="60" value="4" /></label>
               <label class="klips-field"><span>Transition</span><select id="scene-transition"><option value="fade">Fade</option><option value="slide">Slide</option><option value="zoom">Zoom</option><option value="none">None</option></select></label>
+              <div class="klips-palette-field">
+                <span>Background palette</span>
+                <div class="klips-color-palettes" aria-label="Background color presets">
+                  <button type="button" class="klips-color-palette" data-background="#101c2c" data-accent="#78ddc4" style="--palette-a:#101c2c;--palette-b:#78ddc4" title="Midnight mint" aria-label="Midnight mint palette"></button>
+                  <button type="button" class="klips-color-palette" data-background="#173c38" data-accent="#f4c777" style="--palette-a:#173c38;--palette-b:#f4c777" title="Forest gold" aria-label="Forest gold palette"></button>
+                  <button type="button" class="klips-color-palette" data-background="#3d3155" data-accent="#b6a1d7" style="--palette-a:#3d3155;--palette-b:#b6a1d7" title="Purple lilac" aria-label="Purple lilac palette"></button>
+                  <button type="button" class="klips-color-palette" data-background="#712d38" data-accent="#f2b6c0" style="--palette-a:#712d38;--palette-b:#f2b6c0" title="Berry rose" aria-label="Berry rose palette"></button>
+                  <button type="button" class="klips-color-palette" data-background="#264653" data-accent="#e9c46a" style="--palette-a:#264653;--palette-b:#e9c46a" title="Ocean ochre" aria-label="Ocean ochre palette"></button>
+                  <button type="button" class="klips-color-palette" data-background="#30343f" data-accent="#c5d8a4" style="--palette-a:#30343f;--palette-b:#c5d8a4" title="Graphite sage" aria-label="Graphite sage palette"></button>
+                </div>
+              </div>
               <label class="klips-field"><span>Background</span><input id="scene-background" type="color" value="#101c2c" /></label>
               <label class="klips-field"><span>Accent</span><input id="scene-accent" type="color" value="#78ddc4" /></label>
             </section>
@@ -325,6 +354,7 @@
     });
 
     document.querySelector("#new-project")?.addEventListener("click", () => createProject(true));
+    document.querySelector("#delete-project")?.addEventListener("click", deleteProject);
     document.querySelector("#logout-button")?.addEventListener("click", logout);
     document.querySelector("#undo-button")?.addEventListener("click", undo);
     document.querySelector("#redo-button")?.addEventListener("click", redo);
@@ -395,6 +425,18 @@
     transition?.addEventListener("change", (event) => mutateScene("transition", event.target.value));
     background?.addEventListener("change", (event) => mutateScene("background", event.target.value));
     accent?.addEventListener("change", (event) => mutateScene("accent", event.target.value));
+    document.querySelectorAll(".klips-color-palette").forEach((button) => {
+      button.addEventListener("click", () => {
+        if (!currentProject) return;
+        pushHistory();
+        Object.assign(currentProject.scenes[selectedSceneIndex], {
+          background: button.dataset.background,
+          accent: button.dataset.accent
+        });
+        saveProjects();
+        renderEditor();
+      });
+    });
     inspectorDuration?.addEventListener("input", (event) => {
       const scene = currentProject?.scenes[selectedSceneIndex];
       if (!scene) return;
