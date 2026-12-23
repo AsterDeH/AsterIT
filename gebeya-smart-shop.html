@@ -256,7 +256,7 @@
         }
       }
     </style>
-    <script src="language.js?v=100" defer></script>
+    <script src="language.js?v=106" defer></script>
 </head>
   <body>
     <header class="site-header">
@@ -297,10 +297,10 @@
               ሙሉ ፈቃድ አድርጉ። ለኢትዮጵያ ችርቻሮ መደብሮች፣ ከመስመር ውጭ ሥራ እና ግልጽ የቀን ሂሳብ ተዘጋጅቷል።
             </p>
             <div class="gebeya-badges">
-              <span class="gebeya-badge">Windows</span>
-              <span class="gebeya-badge">ከመስመር ውጭ ዝግጁ</span>
-              <span class="gebeya-badge">9 ቋንቋዎች</span>
-              <span class="gebeya-badge">አካባቢያዊ መረጃ</span>
+              <span class="gebeya-badge" id="badge-platform">Windows</span>
+              <span class="gebeya-badge" id="badge-offline">ከመስመር ውጭ ዝግጁ</span>
+              <span class="gebeya-badge" id="badge-languages">9 ቋንቋዎች</span>
+              <span class="gebeya-badge" id="badge-local">አካባቢያዊ መረጃ</span>
             </div>
             <div style="margin-top:18px">
               <a class="button button-primary" href="Gebeya-Cash-Register-System-Promo.html">
@@ -321,7 +321,7 @@
 
       <section class="work section-pad">
         <div class="container">
-          <div class="notice" style="margin-bottom:22px">
+          <div class="notice" id="smart-screen-notice" style="margin-bottom:22px">
             <strong>Windows SmartScreen-säkerhet</strong><br />
             Dessa offentliga test- och distributionspaket är för närvarande inte kodsignerade.
             Om Windows blockerar en Setup.exe väljer du <b>Mer information</b> och sedan <b>Kör ändå</b>
@@ -350,6 +350,7 @@
                 style="display:block;text-align:center;margin-top:12px"
                 href="downloads/Gebeya-Cash-Register-System-Standalone-Licensed-Setup.exe?v=131"
                 download="Gebeya-Cash-Register-System-Standalone-Licensed-Setup.exe"
+                id="standalone-licensed-link"
               >
                 Standalone Licensed ያውርዱ
               </a>
@@ -358,6 +359,7 @@
                 style="display:block;text-align:center;margin-top:12px"
                 href="downloads/Gebeya-Cash-Register-System-Standalone.zip?v=129"
                 download="Gebeya-Cash-Register-System-Standalone.zip"
+                id="standalone-zip-link"
               >
                 Standalone ZIP ከWindows SmartScreen ያውርዱ
               </a>
@@ -373,21 +375,22 @@
             </article>
 
             <article class="gebeya-download-card licensed">
-              <p class="gebeya-card-kicker">Server Edition</p>
-              <h2>Server እና Client</h2>
-              <p>የሰርቨር አገልጋይ እና ተጨማሪ መሣሪያዎችን ለማገናኘት አስተዳዳሪ እና client setup ያውርዱ።</p>
+              <p class="gebeya-card-kicker" id="server-kicker">Server Edition</p>
+              <h2 id="server-title">Server እና Client</h2>
+              <p id="server-copy">የሰርቨር አገልጋይ እና ተጨማሪ መሣሪያዎችን ለማገናኘት አስተዳዳሪ እና client setup ያውርዱ።</p>
               <a
                 class="button button-primary gebeya-button-wide"
                 href="downloads/Gebeya-Cash-Register-System-Server-Evaluation-Setup.exe?v=131"
                 download="Gebeya-Cash-Register-System-Server-Evaluation-Setup.exe"
               >
-                Server Evaluation ያውርዱ
+                <span id="server-evaluation-button">Server Evaluation ያውርዱ</span>
               </a>
               <a
                 class="text-link"
                 style="display:block;text-align:center;margin-top:10px"
                 href="downloads/Gebeya-Cash-Register-System-Server-Licensed-Setup.exe?v=131"
                 download="Gebeya-Cash-Register-System-Server-Licensed-Setup.exe"
+                id="server-licensed-link"
               >
                 Server Licensed ያውርዱ
               </a>
@@ -396,6 +399,7 @@
                 style="display:block;text-align:center;margin-top:10px"
                 href="downloads/Gebeya-Cash-Register-System-Server-Client-Setup.exe?v=129"
                 download="Gebeya-Cash-Register-System-Server-Client-Setup.exe"
+                id="server-client-link"
               >
                 Server Client Setup
               </a>
@@ -404,6 +408,7 @@
                 style="display:block;text-align:center;margin-top:8px"
                 href="downloads/Gebeya-Cash-Register-System-Server-Edition.zip?v=129"
                 download="Gebeya-Cash-Register-System-Server-Edition.zip"
+                id="server-zip-link"
               >
                 Server Edition ZIP
               </a>
@@ -550,6 +555,11 @@
           "gebeya-choice-kicker": "Choose a version",
           "gebeya-choice-title": "Evaluation or Licensed",
           "gebeya-choice-copy": "Test every normal feature for 30 days. Upgrade to the licensed version without reinstalling or losing business data.",
+          "badge-platform": "Windows",
+          "badge-offline": "Offline-ready",
+          "badge-languages": "9 languages",
+          "badge-local": "Local data",
+          "smart-screen-notice": "<strong>Windows SmartScreen security</strong><br />These public test and distribution packages are not currently code-signed. If Windows blocks Setup.exe, choose <b>More info</b> and then <b>Run anyway</b> after checking the SHA256 file. For an alternative delivery path, use the ZIP file.",
           "eval-kicker": "Standalone Windows - 30-day trial",
           "eval-title": "30-day Standalone Evaluation",
           "eval-copy": "Download the Standalone Setup.exe for Windows, install it and test the full program for 30 days. No license file is required during the trial.",
@@ -558,6 +568,8 @@
           "eval-feature-3": "One terminal per installation",
           "eval-feature-4": "No shared server database",
           "eval-button-text": "Download 30-day Standalone Evaluation",
+          "standalone-licensed-link": "Download Standalone Licensed",
+          "standalone-zip-link": "Download Standalone ZIP after Windows SmartScreen review",
           "licensed-kicker": "Licensed Windows version",
           "licensed-title": "Download after confirmation",
           "licensed-copy": "Submit the purchase details and wait for verified payment confirmation before the licensed setup is released.",
@@ -567,6 +579,13 @@
           "licensed-count-label": "License count",
           "licensed-reference-label": "Payment reference",
           "licensed-submit-text": "Confirm licensed request",
+          "server-kicker": "Server Edition",
+          "server-title": "Server and client",
+          "server-copy": "Download the admin and client setup to connect the server and additional devices.",
+          "server-evaluation-button": "Download Server Evaluation",
+          "server-licensed-link": "Download Server Licensed",
+          "server-client-link": "Download Server Client Setup",
+          "server-zip-link": "Download Server Edition ZIP",
           "guide-eyebrow": "INSTALLATION GUIDE",
           "guide-title": "Get running in four simple steps.",
           "step1-title": "Choose version",
@@ -614,6 +633,11 @@
           "gebeya-choice-kicker": "ስሪት ይምረጡ",
           "gebeya-choice-title": "ሙከራ ወይም ፈቃድ",
           "gebeya-choice-copy": "ሁሉንም መደበኛ ባህሪያት በ30 ቀን ይሞክሩ። መረጃዎን ሳያጡ ወደ ፈቃድ ስሪት ይቀይሩ።",
+          "badge-platform": "Windows",
+          "badge-offline": "ከመስመር ውጭ ዝግጁ",
+          "badge-languages": "9 ቋንቋዎች",
+          "badge-local": "አካባቢያዊ መረጃ",
+          "smart-screen-notice": "<strong>Windows SmartScreen ደህንነት</strong><br />እነዚህ የህዝብ ሙከራ እና ስርጭት ፓኬጆች አሁን በዲጂታል ፊርማ ያልተደገፉ ናቸው። Windows Setup.exeን ካገደ፣ SHA256 ፋይሉን ካረጋገጡ በኋላ <b>ተጨማሪ መረጃ</b>ን ከዚያም <b>ለማንኛውም አሂድ</b>ን ይምረጡ። ለሌላ የማውረድ መንገድ ZIP ፋይሉን ይጠቀሙ።",
           "eval-kicker": "Standalone የWindows - የ30 ቀን ሙከራ",
           "eval-title": "30-ቀን Standalone ሙከራ",
           "eval-copy": "የStandalone Setup.exe ለWindows ያውርዱ፣ ይጫኑ እና ሙሉ ፕሮግራሙን በ30 ቀን ይሞክሩ። በሙከራ ጊዜ የፈቃድ ፋይል አያስፈልግም።",
@@ -622,6 +646,8 @@
           "eval-feature-3": "በአንድ መጫኛ አንድ ተጠቃሚ",
           "eval-feature-4": "የተጋራ ሰርቨር ዳታቤዝ የለም",
           "eval-button-text": "30-ቀን Standalone ሙከራ ያውርዱ",
+          "standalone-licensed-link": "Standalone ፈቃድ ያውርዱ",
+          "standalone-zip-link": "Standalone ZIP ከWindows SmartScreen ያውርዱ",
           "licensed-kicker": "የፈቃድ የWindows ስሪት",
           "licensed-title": "ከማረጋገጫ በኋላ ያውርዱ",
           "licensed-copy": "የግዢ ዝርዝርዎን ያስገቡ እና ክፍያው ከተረጋገጠ በኋላ የፈቃድ መጫኛው ይለቀቃል።",
@@ -631,6 +657,13 @@
           "licensed-count-label": "የፈቃድ ብዛት",
           "licensed-reference-label": "የክፍያ ማጣቀሻ",
           "licensed-submit-text": "የፈቃድ ጥያቄ ያረጋግጡ",
+          "server-kicker": "Server Edition",
+          "server-title": "Server እና Client",
+          "server-copy": "ሰርቨርን እና ተጨማሪ መሳሪያዎችን ለማገናኘት አስተዳዳሪ እና client setup ያውርዱ።",
+          "server-evaluation-button": "Server ሙከራ ያውርዱ",
+          "server-licensed-link": "Server ፈቃድ ያውርዱ",
+          "server-client-link": "Server Client Setup ያውርዱ",
+          "server-zip-link": "Server Edition ZIP ያውርዱ",
           "guide-eyebrow": "የመጫኛ መመሪያ",
           "guide-title": "በአራት ቀላል ደረጃዎች ጀምር።",
           "step1-title": "ስሪት ይምረጡ",
@@ -678,7 +711,7 @@
         Object.entries(strings).forEach(([id, text]) => {
           const element = document.getElementById(id);
           if (!element) return;
-          if (id === "gebeya-h1" || id === "deployment-title") element.innerHTML = text;
+          if (id === "gebeya-h1" || id === "deployment-title" || id === "smart-screen-notice" || id === "footer-marketing") element.innerHTML = text;
           else element.textContent = text;
         });
         const navLabels = amharic
@@ -694,27 +727,17 @@
             link.textContent = amharic ? "ዋጋ ይጠይቁ" : "Request a quote";
           }
         });
-        document.documentElement.lang = amharic ? "am" : "en";
-        localStorage.setItem("asterit-language", amharic ? "am" : "en");
-        document.querySelectorAll(".language-toggle").forEach((button) => {
-          button.querySelector(".language-current").textContent = amharic ? "አማ" : "EN";
-          button.querySelector(".language-next").textContent = amharic ? "EN" : "አማ";
-        });
       }
 
-      function refreshGebeyaLanguage() {
-        setGebeyaLanguage(
-          (localStorage.getItem("asterit-language") || "en") === "am"
-        );
+      function syncGebeyaLanguage() {
+        setGebeyaLanguage(localStorage.getItem("asterit-language") === "am");
       }
 
-      refreshGebeyaLanguage();
-      document.querySelectorAll(".language-toggle").forEach((button) => {
-        button.addEventListener("click", () => {
-          setTimeout(refreshGebeyaLanguage, 0);
-        });
+      document.addEventListener("asterit-language-change", (event) => {
+        setGebeyaLanguage(Boolean(event.detail && event.detail.amharic));
       });
-      window.addEventListener("load", refreshGebeyaLanguage);
+      window.addEventListener("load", syncGebeyaLanguage);
+      syncGebeyaLanguage();
     </script>
   </body>
 </html>
