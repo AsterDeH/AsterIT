@@ -2097,7 +2097,7 @@
       if (translations[key]) element.textContent = amharic ? translations[key] : key;
     });
     const followingLanguage = languageOrder[(languageOrder.indexOf(language) + 1) % languageOrder.length];
-    document.querySelectorAll(".language-toggle").forEach((button) => {
+    document.querySelectorAll(".language-toggle, #language-toggle, .taxi-language").forEach((button) => {
       button.innerHTML =
         '<span class="language-current">AM</span><span class="language-divider">/</span><span>SV</span><span class="language-divider">/</span><span>EN</span>';
       button.title = "Switch language: AM / SV / EN";
@@ -2164,7 +2164,7 @@
     }
     localStorage.setItem("asterit-language", language);
     document.dispatchEvent(new CustomEvent("asterit-language-change", {
-      detail: { amharic }
+      detail: { amharic, language }
     }));
   }
 
@@ -2181,7 +2181,9 @@
   });
 
   function ensureToggle() {
-    let toggle = document.querySelector(".language-toggle");
+    let toggle = document.querySelector(".language-toggle") ||
+      document.querySelector("#language-toggle") ||
+      document.querySelector(".taxi-language");
     if (!toggle) {
       const actions = document.querySelector(".header-actions");
       if (actions) {
