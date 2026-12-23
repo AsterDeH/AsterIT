@@ -852,7 +852,7 @@
   const heroTitle = document.querySelector(".hero h1");
   const originalHeroTitle = heroTitle ? heroTitle.innerHTML : "";
   const originalDocumentTitle = document.title;
-  const languageOrder = ["sv", "fr", "en", "am"];
+  const languageOrder = ["am", "sv", "en"];
   const normalizeLanguage = (value) => languageOrder.includes(value)
     ? value
     : (languageOrder.includes(document.documentElement.lang) ? document.documentElement.lang : "en");
@@ -2096,16 +2096,15 @@
       const key = element.dataset.i18n;
       if (translations[key]) element.textContent = amharic ? translations[key] : key;
     });
-    const languageLabels = { sv: "SV", fr: "FR", en: "EN", am: "አማ" };
     const followingLanguage = languageOrder[(languageOrder.indexOf(language) + 1) % languageOrder.length];
-    document.querySelectorAll(".language-current").forEach((element) => element.textContent = languageLabels[language]);
-    document.querySelectorAll(".language-next").forEach((element) => element.textContent = languageLabels[followingLanguage]);
     document.querySelectorAll(".language-toggle").forEach((button) => {
+      button.innerHTML =
+        '<span class="language-current">AM</span><span class="language-divider">/</span><span>SV</span><span class="language-divider">/</span><span>EN</span>';
+      button.title = "Switch language: AM / SV / EN";
       const labels = {
-        sv: "Växla till franska",
-        fr: "Passer à l’anglais",
-        en: "Switch to Amharic",
-        am: "Switch to Swedish"
+        am: "Switch to Swedish",
+        sv: "Switch to English",
+        en: "Switch to Amharic"
       };
       button.setAttribute("aria-label", labels[language]);
     });
@@ -2191,7 +2190,7 @@
         toggle.className = "language-toggle";
         toggle.setAttribute("aria-label", "Switch language");
         toggle.innerHTML =
-          '<span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span>';
+          '<span class="language-current">AM</span><span class="language-divider">/</span><span>SV</span><span class="language-divider">/</span><span>EN</span>';
         actions.prepend(toggle);
       } else {
         toggle = document.createElement("button");
@@ -2199,16 +2198,20 @@
         toggle.className = "language-toggle is-floating";
         toggle.setAttribute("aria-label", "Switch language");
         toggle.innerHTML =
-          '<span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span>';
+          '<span class="language-current">AM</span><span class="language-divider">/</span><span>SV</span><span class="language-divider">/</span><span>EN</span>';
         document.body.prepend(toggle);
       }
     }
     if (toggle) {
       toggle.style.display = "";
-      toggle.addEventListener("click", () => {
+      if (toggle.dataset.asterLanguageBound === "true") return;
+      toggle.dataset.asterLanguageBound = "true";
+      toggle.addEventListener("click", (event) => {
+        event.preventDefault();
+        event.stopImmediatePropagation();
         const next = languageOrder[(languageOrder.indexOf(language) + 1) % languageOrder.length];
         applyLanguage(next);
-      });
+      }, true);
     }
   }
 
