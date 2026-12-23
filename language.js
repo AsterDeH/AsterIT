@@ -870,6 +870,18 @@
     "Our Work": "Våra projekt",
     "About": "Om oss",
     "Book Consultation": "Boka konsultation",
+    "Let’s discuss": "Låt oss diskutera",
+    "Let’s discuss ": "Låt oss diskutera ",
+    "your next step.": "nästa steg.",
+    "Practical expertise for real business needs.": "Praktisk kompetens för verkliga affärsbehov.",
+    "Practical expertise for": "Praktisk kompetens för",
+    "real business needs.": "verkliga affärsbehov.",
+    "AsterIT helps organizations improve digital systems, collaboration, automation, web presence and technical support.": "AsterIT hjälper organisationer att förbättra digitala system, samarbete, automation, webb-närvaro och teknisk support.",
+    "Practical learning for real digital work.": "Praktiskt lärande för verkligt digitalt arbete.",
+    "Projects, tools and clear development status.": "Projekt, verktyg och tydlig utvecklingsstatus.",
+    "Technology with purpose.": "Teknik med ett syfte.",
+    "Progress with people.": "Framsteg tillsammans med människor.",
+    "Practical resources for your next step.": "Praktiska resurser för ditt nästa steg.",
     "Request Quote": "Begär offert",
     "Request a quote": "Begär offert",
     "Explore services": "Utforska tjänster",
@@ -903,6 +915,58 @@
     "RESOURCE CENTER": "RESURSCENTER",
     "WHY ASTERIT": "VARFÖR ASTERIT",
     "LET’S MAKE SOMETHING MATTER": "LÅT OSS SKAPA NÅGOT VIKTIGT",
+    "Thoughtful technology.": "Tänksam teknik.",
+    "Real progress.": "Riktiga framsteg.",
+    "YOUR DIGITAL PARTNER IN ETHIOPIA": "DIN DIGITALA PARTNER I ETIOPIEN",
+    "Technology that moves your business forward.": "Teknik som driver din verksamhet framåt.",
+    "We bring Microsoft 365, AI, automation, web development and practical IT support together to solve real business problems.": "Vi samlar Microsoft 365, AI, automation, webbutveckling och praktisk IT-support för att lösa verkliga affärsproblem.",
+    "For small businesses, teams, schools and growing organizations that need a clearer digital path.": "För småföretag, team, skolor och växande organisationer som behöver en tydligare digital väg.",
+    "Request a quote": "Begär offert",
+    "A PARTNER FOR PROGRESS": "EN PARTNER FÖR FRAMSTEG",
+    "Technology is only valuable when people can understand it, use it, and benefit from it.": "Teknik är bara värdefull när människor kan förstå den, använda den och få nytta av den.",
+    "From your first question to a complete solution, we bring strategy, design, implementation and support together in one practical team.": "Från din första fråga till en komplett lösning samlar vi strategi, design, implementation och support i ett praktiskt team.",
+    "The right expertise.": "Rätt kompetens.",
+    "One connected team.": "Ett samordnat team.",
+    "Practical digital services for organizations that need clarity, reliability and measurable progress.": "Praktiska digitala tjänster för organisationer som behöver tydlighet, tillförlitlighet och mätbara framsteg.",
+    "Microsoft 365": "Microsoft 365",
+    "AI & automation": "AI och automation",
+    "Web development": "Webbutveckling",
+    "IT support": "IT-support",
+    "Graphic design & branding": "Grafisk design och varumärke",
+    "DIGITAL PRODUCTS": "DIGITALA PRODUKTER",
+    "Purposeful tools.": "Välanvända verktyg.",
+    "Built for real work.": "Byggda för verkligt arbete.",
+    "Explore AsterIT concepts, prototypes and products with an honest status for every project.": "Utforska AsterIT-koncept, prototyper och produkter med tydlig status för varje projekt.",
+    "Ethiopia Smart Taxi": "Ethiopia Smart Taxi",
+    "KlipsBuilder": "KlipsBuilder",
+    "ገበያ Cash Register System": "ገበያ Kassaregister",
+    "Cash Register System": "ገበያ Kassaregister",
+    "RESOURCE CENTER": "RESURSCENTER",
+    "Practical resources for": "Praktiska resurser för",
+    "your next step.": "nästa steg.",
+    "Guides, checklists, templates and working documents for Microsoft 365, AI, IT support and website projects.": "Guider, checklistor, mallar och arbetsdokument för Microsoft 365, AI, IT-support och webbprojekt.",
+    "All resources": "Alla resurser",
+    "Guides": "Guider",
+    "Checklists": "Checklistor",
+    "Templates": "Mallar",
+    "Documents": "Dokument",
+    "A CLEARER WAY FORWARD": "EN TYDLIGARE VÄG FRAMÅT",
+    "Small enough to care.": "Tillräckligt små för att bry sig.",
+    "Ready to make progress.": "Redo att skapa framsteg.",
+    "WHY ASTERIT": "VARFÖR ASTERIT",
+    "Technology is the tool.": "Teknik är verktyget.",
+    "People are the point.": "Människor är kärnan.",
+    "We listen closely, work openly and make practical technology easier to understand and use.": "Vi lyssnar noga, arbetar öppet och gör praktisk teknik lättare att förstå och använda.",
+    "LET’S MAKE SOMETHING MATTER": "LÅT OSS SKAPA NÅGOT VIKTIGT",
+    "Have a good idea?": "Har du en bra idé?",
+    "Let’s talk it through.": "Låt oss prata igenom den.",
+    "Tell us what you’re working on and we’ll help clarify the next step.": "Berätta vad du arbetar med så hjälper vi dig att tydliggöra nästa steg.",
+    "Start a conversation": "Starta ett samtal",
+    "EXPLORE": "UTFORSKA",
+    "GET STARTED": "Kom igång",
+    "Book consultation": "Boka konsultation",
+    "Book Consultation": "Boka konsultation",
+    "Back to top": "Till toppen",
     "Thoughtful technology.": "Tänksam teknik.",
     "Real progress.": "Riktiga framsteg."
   };
@@ -1132,6 +1196,52 @@
     });
     if (amharic) {
       const directAmharic = {
+        "Cash Register System": "ገበያ የገንዘብ መዝገብ ስርዓት",
+        "YOUR DIGITAL PARTNER IN ETHIOPIA": "በኢትዮጵያ የዲጂታል አጋርዎ",
+        "Technology that moves your business forward.": "ንግድዎን ወደፊት የሚያራምድ ቴክኖሎጂ።",
+        "Practical expertise for real business needs.": "ለእውነተኛ የንግድ ፍላጎቶች ተግባራዊ እውቀት።",
+        "Practical expertise for": "ተግባራዊ እውቀት ለ",
+        "real business needs.": "እውነተኛ የንግድ ፍላጎቶች።",
+        "AsterIT helps organizations improve digital systems, collaboration, automation, web presence and technical support.": "AsterIT ድርጅቶች ዲጂታል ሥርዓቶችን፣ ትብብርን፣ አውቶሜሽንን፣ የድር መገኘትን እና የIT ድጋፍን እንዲያሻሽሉ ይረዳል።",
+        "We bring Microsoft 365, AI, automation, web development and practical IT support together to solve real business problems.": "Microsoft 365፣ AI፣ አውቶሜሽን፣ የድር ልማት እና ተግባራዊ የIT ድጋፍን በአንድ ላይ በማጣመር እውነተኛ የንግድ ችግሮችን እንፈታለን።",
+        "For small businesses, teams, schools and growing organizations that need a clearer digital path.": "ግልጽ የዲጂታል መንገድ ለሚፈልጉ አነስተኛ ንግዶች፣ ቡድኖች፣ ትምህርት ቤቶች እና እያደጉ ያሉ ድርጅቶች።",
+        "Explore services": "አገልግሎቶችን ይመልከቱ",
+        "Request a quote": "ዋጋ ጥያቄ ይላኩ",
+        "Explore our work": "ስራዎቻችንን ይመልከቱ",
+        "Get to know us": "ስለ እኛ ይወቁ",
+        "A PARTNER FOR PROGRESS": "ለእድገት አጋር",
+        "Technology is only valuable when people can understand it, use it, and benefit from it.": "ቴክኖሎጂ ሰዎች ሲረዱት፣ ሲጠቀሙበት እና ጥቅሙን ሲያገኙ ብቻ ጠቃሚ ነው።",
+        "WHAT WE DO": "የምናደርገው",
+        "The right expertise.": "ትክክለኛው እውቀት።",
+        "One connected team.": "አንድ የተገናኘ ቡድን።",
+        "Practical digital services for organizations that need clarity, reliability and measurable progress.": "ግልጽነት፣ አስተማማኝነት እና ሊለካ የሚችል እድገት የሚፈልጉ ድርጅቶች ተግባራዊ ዲጂታል አገልግሎቶች።",
+        "Microsoft 365": "Microsoft 365",
+        "AI & automation": "AI እና አውቶሜሽን",
+        "Web development": "የድር ልማት",
+        "IT support": "የIT ድጋፍ",
+        "Graphic design & branding": "ግራፊክ ዲዛይን እና ብራንዲንግ",
+        "View all services": "ሁሉንም አገልግሎቶች ይመልከቱ",
+        "DIGITAL PRODUCTS": "ዲጂታል ምርቶች",
+        "Purposeful tools.": "በዓላማ የተገነቡ መሳሪያዎች።",
+        "Built for real work.": "ለእውነተኛ ሥራ የተገነቡ።",
+        "RESOURCE CENTER": "የግብዓት ማዕከል",
+        "Practical resources for": "ተግባራዊ ግብዓቶች ለ",
+        "your next step.": "ቀጣዩ እርምጃዎ።",
+        "All resources": "ሁሉም ግብዓቶች",
+        "Guides": "መመሪያዎች",
+        "Checklists": "የማረጋገጫ ዝርዝሮች",
+        "Templates": "ቅጦች",
+        "Documents": "ሰነዶች",
+        "A CLEARER WAY FORWARD": "የበለጠ ግልጽ ወደፊት የሚወስድ መንገድ",
+        "Small enough to care.": "ትንሽ ነን ስለዚህ እንንከባከባለን።",
+        "Ready to make progress.": "እድገትን ለመሥራት ዝግጁ።",
+        "WHY ASTERIT": "ለምን AsterIT",
+        "Technology is the tool.": "ቴክኖሎጂ መሳሪያ ነው።",
+        "People are the point.": "ሰዎች ዋና ነጥብ ናቸው።",
+        "LET’S MAKE SOMETHING MATTER": "ጠቃሚ ነገር እንሥራ",
+        "Have a good idea?": "ጥሩ ሀሳብ አለዎት?",
+        "Let’s talk it through.": "አንድ ላይ እንወያይ።",
+        "Start a conversation": "ውይይት ጀምር",
         "Secure collaboration.": "ደህንነቱ የተጠበቀ ትብብር።",
         "One connected workplace.": "አንድ የተገናኘ የስራ ቦታ።",
         "Useful intelligence.": "ጠቃሚ ብልህነት።",
@@ -2128,6 +2238,7 @@
         if (guaranteedMap[text]) element.textContent = guaranteedMap[text];
       });
     }
+    normalizePrimaryNavigation();
     document.querySelectorAll("[data-i18n]").forEach((element) => {
       const key = element.dataset.i18n;
       if (translations[key]) element.textContent = amharic ? translations[key] : key;
@@ -2161,6 +2272,21 @@
           ? "Teknik som driver <em>din verksamhet</em> framåt."
           : originalHeroTitle;
     }
+    if (heroTitle && /product-smart-shop-ethiopia\.html$/.test(location.pathname)) {
+      heroTitle.innerHTML = amharic
+        ? "ገበያ የገንዘብ መዝገብ ስርዓት"
+        : swedish
+          ? "ገበያ Kassaregister"
+          : "ገበያ Cash Register System";
+    }
+    const smartShopProductTitle = document.querySelector(".smartshop-product-copy h1");
+    if (smartShopProductTitle && /product-smart-shop-ethiopia\.html$/.test(location.pathname)) {
+      smartShopProductTitle.textContent = amharic
+        ? "ገበያ የገንዘብ መዝገብ ስርዓት"
+        : swedish
+          ? "ገበያ Kassaregister"
+          : "ገበያ Cash Register System";
+    }
     if (heroTitle && /service-it-support\.html$/.test(location.pathname)) {
       heroTitle.innerHTML = amharic
         ? "ችግሩን እንፍታ <em>ደረጃ በደረጃ</em>"
@@ -2173,6 +2299,24 @@
         fr: "AsterIT — Technologie réfléchie. Progrès réels.",
         en: "AsterIT — Thoughtful technology. Real progress.",
         am: "AsterIT — ሐሳባዊ ቴክኖሎጂ። ተጨባጭ እድገት።"
+      },
+      "services.html": { sv: "Tjänster | AsterIT", en: "Services | AsterIT", am: "አገልግሎቶች | AsterIT" },
+      "training.html": { sv: "IT-kurser online och utbildning | AsterIT", en: "Online IT Courses & Training | AsterIT", am: "የኦንላይን IT ኮርሶችና ስልጠና | AsterIT" },
+      "resources.html": { sv: "Resurscenter | AsterIT", en: "Resource Center | AsterIT", am: "የግብዓት ማዕከል | AsterIT" },
+      "portfolio.html": { sv: "Våra projekt | AsterIT", en: "Our Work | AsterIT", am: "ስራዎቻችን | AsterIT" },
+      "about.html": { sv: "Om AsterIT | AsterIT", en: "About AsterIT | AsterIT", am: "ስለ AsterIT | AsterIT" },
+      "book.html": { sv: "Boka konsultation | AsterIT", en: "Book Consultation | AsterIT", am: "ምክክር ይያዙ | AsterIT" },
+      "book-quote.html": { sv: "Begär offert | AsterIT", en: "Request a Quote | AsterIT", am: "ዋጋ ጥያቄ | AsterIT" },
+      "products.html": { sv: "Digitala produkter | AsterIT", en: "Digital Products | AsterIT", am: "ዲጂታል ምርቶች | AsterIT" },
+      "product-smart-shop-ethiopia.html": {
+        sv: "ገበያ Kassaregister | AsterIT",
+        en: "ገበያ Cash Register System | AsterIT",
+        am: "ገበያ የገንዘብ መዝገብ ስርዓት | AsterIT"
+      },
+      "product-aster-crm.html": {
+        sv: "Liyu CRM | AsterIT",
+        en: "Liyu CRM | AsterIT",
+        am: "Liyu CRM | AsterIT"
       },
       "gebeya-smart-shop.html": {
         sv: "ገበያ Kassaregister | Nedladdningar och licenser",
@@ -2195,6 +2339,10 @@
     };
     if (documentTitles[fileName]) {
       document.title = documentTitles[fileName][language] || documentTitles[fileName].en;
+    } else if (language === "sv") {
+      document.title = "AsterIT — Tänkbar teknik. Riktiga framsteg.";
+    } else if (language === "am") {
+      document.title = "AsterIT — ሐሳባዊ ቴክኖሎጂ። ተጨባጭ እድገት።";
     } else if (language === "en") {
       document.title = originalDocumentTitle;
     }
