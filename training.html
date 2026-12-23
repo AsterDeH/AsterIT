@@ -55,7 +55,7 @@
       </section>
     </main>
     <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>aster<span class="brand-light">IT</span></span></a><p>Thoughtful technology.<br />Real progress.</p></div></div><div class="container footer-bottom"><span>© <span id="year"></span> AsterIT</span><span>Thoughtful technology. Real progress.</span></div></footer>
-    <script src="language.js?v=108" defer></script>
+    <script src="language.js?v=113" defer></script>
     <script>
       document.querySelector("#year").textContent=new Date().getFullYear();
       const menu=document.querySelector(".menu-toggle"),nav=document.querySelector(".primary-nav");
@@ -63,16 +63,22 @@
       function setTrainingTitle(){
         const eyebrow=document.querySelector(".hero-copy .eyebrow");
         if(eyebrow){
-          if(localStorage.getItem("asterit-language")==="am"){
+          const language=localStorage.getItem("asterit-language");
+          if(language==="am"){
             eyebrow.innerHTML='<span class="eyebrow-dot"></span> የኦንላይን IT ኮርሶችና ስልጠና';
+          }else if(language==="sv"){
+            eyebrow.innerHTML='<span class="eyebrow-dot"></span> IT-KURSER PÅ INTERNET &amp; UTBILDNING';
           }else{
             eyebrow.innerHTML='<span class="eyebrow-dot"></span> ONLINE IT COURSES &amp; TRAINING';
           }
         }
         const heading=document.querySelector(".hero h1");
         if(!heading)return;
-        if(localStorage.getItem("asterit-language")==="am"){
+        const language=localStorage.getItem("asterit-language");
+        if(language==="am"){
           heading.innerHTML='<em>ለተጨባጭ ዲጂታል ሥራዎች የሚያገለግል ተግባራዊ ትምህርት።</em>';
+        }else if(language==="sv"){
+          heading.innerHTML='Praktiskt lärande för <em>verkligt digitalt arbete.</em>';
         }else{
           heading.innerHTML='Practical learning for <em>real digital work.</em>';
         }
