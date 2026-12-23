@@ -256,7 +256,7 @@
         }
       }
     </style>
-    <script src="language.js?v=108" defer></script>
+    <script src="language.js?v=113" defer></script>
 </head>
   <body>
     <header class="site-header">
@@ -734,7 +734,7 @@
       }
 
       document.addEventListener("asterit-language-change", (event) => {
-        setGebeyaLanguage(Boolean(event.detail && event.detail.amharic));
+        setGebeyaLanguage(event.detail && event.detail.language === "am");
       });
       window.addEventListener("load", syncGebeyaLanguage);
       syncGebeyaLanguage();
