@@ -58,6 +58,8 @@ img, svg { display: block; max-width: 100%; }
 .primary-nav a[aria-current="page"]::after { right: 0; }
 .header-actions { display: flex; align-items: center; gap: 22px; }
 .language-toggle { display: inline-flex; align-items: center; border: 0; background: none; padding: 8px 0; cursor: pointer; color: #667383; font-weight: 600; font-size: 12px; }
+.language-toggle .language-option,
+.language-toggle button.language-option { border: 0; background: none; padding: 2px 3px; color: inherit; font: inherit; cursor: pointer; }
 .language-toggle .language-option { padding-inline: 2px; cursor: pointer; transition: color .15s ease, text-decoration-color .15s ease; }
 .language-toggle .language-option.is-active { color: var(--mint-deep); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
 .language-current { color: var(--ink); }
