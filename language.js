@@ -1062,6 +1062,13 @@
     language = normalizeLanguage(nextLanguage);
     amharic = language === "am";
     swedish = language === "sv";
+    originalText.forEach((text, node) => {
+      if (node.isConnected) node.nodeValue = text;
+    });
+    originalElementText.forEach((text, element) => {
+      if (element.isConnected && element.children.length === 0) element.textContent = text;
+    });
+    if (heroTitle && originalHeroTitle) heroTitle.innerHTML = originalHeroTitle;
     document.documentElement.lang = language;
     document.body.lang = language;
     document.body.classList.toggle("am", amharic);
@@ -2150,7 +2157,9 @@
     if (heroTitle && originalHeroTitle.includes("Technology that moves")) {
       heroTitle.innerHTML = amharic
         ? "ንግድዎን ወደፊት የሚያራምድ <em>ቴክኖሎጂ።</em>"
-        : originalHeroTitle;
+        : swedish
+          ? "Teknik som driver <em>din verksamhet</em> framåt."
+          : originalHeroTitle;
     }
     if (heroTitle && /service-it-support\.html$/.test(location.pathname)) {
       heroTitle.innerHTML = amharic
