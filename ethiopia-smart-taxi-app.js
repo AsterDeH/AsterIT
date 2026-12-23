@@ -4,7 +4,7 @@
   const storageKey = "asterit-ethiopia-smart-taxi";
   const downloadUnlockKey = "asterit-smart-taxi-app-unlocked";
   const state = {
-    language: localStorage.getItem("asterit-tax-language") || "en",
+    language: (["am", "sv", "en"].includes(localStorage.getItem("asterit-language") || "") ? localStorage.getItem("asterit-language") : "en"),
     theme: localStorage.getItem("asterit-tax-theme") || "light",
     settings: { startFare: 25, perKm: 12, waitingPerMinute: 3 },
     trips: [],
@@ -82,8 +82,8 @@
       const key = node.dataset.i18n;
       node.textContent = text(key);
     });
-    el("language-toggle").textContent = state.language === "am" ? "አማ / EN" : "EN / አማ";
-    el("language-toggle").setAttribute("aria-label", state.language === "am" ? "Switch to English" : "ወደ አማርኛ ቀይር");
+    el("language-toggle").textContent = "AM / SV / EN";
+    el("language-toggle").setAttribute("aria-label", "Switch language: AM / SV / EN");
     renderAll();
   }
 
@@ -555,10 +555,12 @@
   applyTheme();
   resetLiveValues();
 
-  el("language-toggle").addEventListener("click", () => {
-    state.language = state.language === "am" ? "en" : "am";
-    localStorage.setItem("asterit-tax-language", state.language);
-    applyLanguage();
+  document.addEventListener("asterit-language-change", (event) => {
+    const nextLanguage = event.detail?.language;
+    if (["am", "sv", "en"].includes(nextLanguage)) {
+      state.language = nextLanguage;
+      applyLanguage();
+    }
   });
   el("theme-toggle").addEventListener("click", () => {
     state.theme = state.theme === "dark" ? "light" : "dark";
