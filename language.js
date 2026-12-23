@@ -2413,6 +2413,147 @@
           ? "ገበያ Kassaregister"
           : "ገበያ Cash Register System";
     }
+    if (/book-quote\.html$/.test(location.pathname)) {
+      const quoteText = amharic
+        ? {
+            eyebrow:"የተገበረ ዋጋ ጥያቄ",
+            title:"የዋጋ ጥያቄ ይጠይቁ",
+            lead:"የአገልግሎቱን፣ የስራውን ወሰንና የሚጠበቀውን ውጤት ይግለጹ። ግምገማ ከተደረገ በኋላ AsterIT ለእርስዎ የተገበረ ዋጋ ጥያቄ ያዘጋጃል።",
+            direct:"የቀጥታ መገናኛ",
+            scopeTitle:"ግልጽ ወሰን።",
+            scopeNext:"ግልጽ ቀጣይ እርምጃ።",
+            scopeDescription:"የተገበረ ዋጋ ከማረጋገጥ በፊት ተገኝነትን፣ ተጠቃሚዎችን፣ ጊዜን እና የድጋፍ ፍላጎቶችን እንገምግማለን።",
+            email:"ኢሜይል:",
+            phone:"ስልክ:",
+            formTitle:"የዋጋ ጥያቄ ይጠይቁ",
+            required:"በ* ምልክት የተጠቆሙ መስኮች መሞላት አለባቸው።",
+            name:"ሙሉ ስም *",
+            emailLabel:"የኢሜይል አድራሻ *",
+            organization:"ድርጅት ወይም ኩባንያ",
+            phoneLabel:"ስልክ",
+            service:"የተመረጠ አገልግሎት *",
+            chooseService:"አገልግሎት ይምረጡ",
+            scope:"የተገመተ ወሰን *",
+            chooseScope:"ወሰን ይምረጡ",
+            start:"የሚፈለገው የመጀመሪያ ጊዜ *",
+            description:"የፍላጎት መግለጫ *",
+            consent:"AsterIT ይህን መረጃ ጥያቄዬን ለመመለስ እንዲጠቀም እስማማለሁ።",
+            submit:"የዋጋ ጥያቄ ላክ",
+            privacy:"ረቂቅው በአካባቢው ይቀመጣል እና የኢሜይል ረቂቅ ይከፈታል። AsterIT ጥያቄውን ኢሜይሉን ከላኩ በኋላ ብቻ ይቀበላል።"
+          }
+        : swedish
+          ? {
+            eyebrow:"SKRÄDDARSYTT OFFERTFÖRFRÅGAN",
+            title:"Begär offert",
+            lead:"Berätta om tjänsten, omfattningen och önskat resultat. AsterIT förbereder en skräddarsydd offert efter granskning.",
+            direct:"Direktkontakt",
+            scopeTitle:"Tydlig omfattning.",
+            scopeNext:"Tydligt nästa steg.",
+            scopeDescription:"Vi granskar tillgänglighet, användare, tidslinje och supportbehov innan vi bekräftar en skräddarsydd offert.",
+            email:"E-post:",
+            phone:"Telefon:",
+            formTitle:"Begär en offert",
+            required:"Fält märkta * är obligatoriska.",
+            name:"Fullständigt namn *",
+            emailLabel:"E-postadress *",
+            organization:"Organisation eller företag",
+            phoneLabel:"Telefon",
+            service:"Vald tjänst *",
+            chooseService:"Välj en tjänst",
+            scope:"Beräknad omfattning *",
+            chooseScope:"Välj omfattning",
+            start:"Önskad starttid *",
+            description:"Beskrivning av behov *",
+            consent:"Jag godkänner att AsterIT använder denna information för att besvara min förfrågan.",
+            submit:"Skicka offertförfrågan",
+            privacy:"En lokal kopia sparas och ett e-postutkast öppnas. AsterIT tar emot förfrågan först när du skickar e-postmeddelandet."
+          }
+          : {
+            eyebrow:"TAILORED QUOTATION",
+            title:"Request Quote",
+            lead:"Tell us the service, scope and expected outcome. AsterIT prepares a tailored quotation after review.",
+            direct:"DIRECT CONTACT",
+            scopeTitle:"Clear scope.",
+            scopeNext:"Clear next step.",
+            scopeDescription:"We review availability, users, timeline and support requirements before confirming a tailored quotation.",
+            email:"Email:",
+            phone:"Phone:",
+            formTitle:"Request a quotation",
+            required:"Fields marked * are required.",
+            name:"Full name *",
+            emailLabel:"Email address *",
+            organization:"Organization or company",
+            phoneLabel:"Phone",
+            service:"Selected service *",
+            chooseService:"Choose a service",
+            scope:"Estimated scope *",
+            chooseScope:"Choose scope",
+            start:"Desired start time *",
+            description:"Description of need *",
+            consent:"I agree that AsterIT may use this information to respond to my request.",
+            submit:"Send quotation request",
+            privacy:"Submitting saves a local review copy and opens a prepared email draft. AsterIT receives the request only after you send the email."
+          };
+      const setText=(selector,text)=>{const el=document.querySelector(selector);if(el)el.textContent=text;};
+      setText(".page-hero .eyebrow",quoteText.eyebrow);
+      setText(".page-hero h1",quoteText.title);
+      setText(".page-hero .lead",quoteText.lead);
+      const aside=document.querySelector(".contact-copy");
+      if(aside){
+        const eyebrow=aside.querySelector(".eyebrow");if(eyebrow)eyebrow.textContent=quoteText.direct;
+        const h2=aside.querySelector("h2");if(h2)h2.innerHTML=quoteText.scopeTitle+"<br><span>"+quoteText.scopeNext+"</span>";
+        const desc=aside.querySelector(".contact-description");if(desc)desc.textContent=quoteText.scopeDescription;
+        const paragraphs=[...aside.querySelectorAll("p")];
+        paragraphs.forEach(p=>{
+          const text=p.textContent.trim();
+          if(text.startsWith("Email:"))p.innerHTML="<strong>"+quoteText.email+"</strong><br><a href=\"mailto:aster.demeke@outlook.com\">aster.demeke@outlook.com</a>";
+          else if(text.startsWith("Phone:"))p.innerHTML="<strong>"+quoteText.phone+"</strong><br><a href=\"tel:+49739068487\">+49 739 068 487</a>";
+        });
+      }
+      setText("#quote-form .form-heading h3",quoteText.formTitle);
+      setText("#quote-form .form-heading p",quoteText.required);
+      const labelMap={
+        name:quoteText.name,emailLabel:quoteText.emailLabel,organization:quoteText.organization,phoneLabel:quoteText.phoneLabel,service:quoteText.service,scope:quoteText.scope,start:quoteText.start,description:quoteText.description
+      };
+      document.querySelectorAll('#quote-form label[for]').forEach(label=>{
+        const forId=label.getAttribute("for");
+        if(forId==="name")label.textContent=labelMap.name;
+        else if(forId==="email")label.textContent=labelMap.emailLabel;
+        else if(forId==="organization")label.textContent=labelMap.organization;
+        else if(forId==="phone")label.textContent=labelMap.phoneLabel;
+        else if(forId==="service")label.textContent=labelMap.service;
+        else if(forId==="scope")label.textContent=labelMap.scope;
+        else if(forId==="start")label.textContent=labelMap.start;
+        else if(forId==="message")label.textContent=labelMap.description;
+      });
+      const serviceSelect=document.querySelector("#service");
+      if(serviceSelect){
+        const options={
+          am:["Välj en tjänst","Microsoft 365","AI och automation","Webbdesign och utveckling","IT-support och hanterade tjänster","Grafisk design och varumärke","Onlinekurser och utbildning i IT"],
+          sv:["Välj en tjänst","Microsoft 365","AI och automation","Webbdesign och utveckling","IT-support och förvaltade tjänster","Grafisk design och varumärke","Onlinekurser och IT-utbildning"],
+          en:["Choose a service","Microsoft 365 Solutions","AI & Automation","Web Design & Development","IT Support & Managed Services","Graphic Design & Branding","Online IT Courses & Training"]
+        }[language];
+        [...serviceSelect.options].forEach((option,index)=>{if(options[index])option.textContent=options[index];});
+      }
+      const scopeSelect=document.querySelector("#scope");
+      if(scopeSelect){
+        const options={
+          am:["Omfattning väljs","Liten engångsuppgift","Litet projekt","Medelstort projekt","Löpande stöd","Ännu inte säker"],
+          sv:["Välj omfattning","Liten engångsuppgift","Litet projekt","Medelstort projekt","Löpande stöd","Ännu inte säker"],
+          en:["Choose scope","Small one-time task","Small project","Medium project","Ongoing support","Not sure yet"]
+        }[language];
+        [...scopeSelect.options].forEach((option,index)=>{if(options[index])option.textContent=options[index];});
+      }
+      const consent=document.querySelector("#quote-form .consent");
+      if(consent){
+        const input=consent.querySelector("input");
+        consent.childNodes.forEach(node=>{if(node.nodeType===Node.TEXT_NODE)node.textContent=" "+quoteText.consent+" ";});
+        if(input)consent.prepend(input);
+      }
+      const submit=document.querySelector("#quote-form .form-submit");
+      if(submit)submit.childNodes.forEach(node=>{if(node.nodeType===Node.TEXT_NODE)node.textContent=quoteText.submit+" ";});
+      setText("#quote-form .form-privacy",quoteText.privacy);
+    }
     const smartShopProductTitle = document.querySelector(".smartshop-product-copy h1");
     if (smartShopProductTitle && /product-smart-shop-ethiopia\.html$/.test(location.pathname)) {
       smartShopProductTitle.textContent = amharic
