@@ -99,8 +99,6 @@ function translatePage(nextLanguage) {
     "aria-label",
     nextLanguage === "en" ? "Switch to Amharic" : "ወደ እንግሊዝኛ ቀይር",
   );
-  document.querySelector(".language-current").textContent = nextLanguage === "en" ? "EN" : "አማ";
-  document.querySelector(".language-next").textContent = nextLanguage === "en" ? "አማ" : "EN";
   document.title =
     nextLanguage === "en"
       ? "AsterIT — Thoughtful technology. Real progress."
