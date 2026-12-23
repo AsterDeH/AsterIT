@@ -735,7 +735,116 @@
     "Request Quote": "የዋጋ ጥያቄ",
     "Empowering growth through technology, training and innovation.": "በቴክኖሎጂ፣ ስልጠና እና ፈጠራ እድገትን እናበረታለን።",
     "The website provides service enquiries, training registration, resources and consultation.": "ድረ-ገጹ የአገልግሎት ጥያቄዎችን፣ የስልጠና ምዝገባን፣ ሀብቶችን እና ምክክርን ያቀርባል።",
-    "Future products are clearly labelled Concept, Prototype, In Development or Coming Soon.": "የመጪ ምርቶች በሀሳብ፣ ፕሮቶታይፕ፣ በልማት ላይ ወይም በቅርቡ በግልጽ ይለያያሉ።"
+    "Future products are clearly labelled Concept, Prototype, In Development or Coming Soon.": "የመጪ ምርቶች በሀሳብ፣ ፕሮቶታይፕ፣ በልማት ላይ ወይም በቅርቡ በግልጽ ይለያያሉ።",
+    "Visual identity, business presentations, profiles, brochures and digital graphics.": "የንግድ ማንነት፣ ማቅረቢያዎች፣ የኩባንያ ፕሮፋይሎች፣ ብሮሸሮች እና ዲጂታል ግራፊክስ።",
+    "Offline desktop and Android business management": "ከመስመር ውጭ የWindows ኮምፒዩተር እና የአንድሮይድ የንግድ አስተዳደር",
+    "MVP available locally": "MVP በአካባቢ ይገኛል",
+    "ገበያ CRS": "ገበያ CRS",
+    "ገበያ CASH REGISTER SYSTEM": "ገበያ የገንዘብ መዝገብ ስርዓት",
+    "Windows SmartScreen-säkerhet": "የWindows SmartScreen ደህንነት",
+    "Dessa offentliga test- och distributionspaket är för närvarande inte kodsignerade.": "እነዚህ የህዝብ ሙከራ እና ማሰራጫ ፓኬጆች አሁን በኮድ ያልተፈረሙ ናቸው።",
+    "STANDALONE የWINDOWS - የ30 ቀን ሙከራ": "STANDALONE የWINDOWS - የ30 ቀን ሙከራ",
+    "30-ቀን Standalone ሙከራ": "30-ቀን Standalone ሙከራ",
+    "የፈቃድ የWINDOWS ስሪት": "የፈቃድ የWindows ስሪት",
+    "ሰርቨርን እና ተጨማሪ መሳሪያዎችን ለማገናኘት አስተዳዳሪ እና client setup ያውርዱ።": "አስተዳዳሪ እና client setup ያውርዱ ሰርቨርንና ተጨማሪ መሳሪያዎችን ለማገናኘት።",
+    "የStandalone Setup.exe ለWindows ያውርዱ፣ ይጫኑ እና ሙሉ ፕሮግራሙን በ30 ቀን ይሞክሩ።": "ለWindows Standalone Setup.exe ያውርዱ፣ ይጫኑ እና ሙሉ ፕሮግራሙን 30 ቀን ይሞክሩ።",
+    "መጫኛውን ያሂዱ፣ የመጫኛ ፎልደርን ይምረጡ እና ገበያ Cash Register Systemን ይክፈቱ።": "መጫኛውን ያሂዱ፣ የመጫኛ ፎልደርን ይምረጡ እና ገበያ የገንዘብ መዝገብ ስርዓትን ይክፈቱ።",
+    "SYSTEM REQUIREMENTS": "የስርዓት መስፈርቶች",
+    "Verify before": "ከውጭ ጫን በፊት ያረጋግጡ",
+    "commercial release.": "ንግዳዊ ስሪትን።",
+    "Minimum Windows, memory, storage and supported architecture will be published after installation testing.": "ዝቅተኛ Windows፣ ማህደረ ትውስታ፣ ማከማቻ እና የሚደገፍ አካባቢ ከመጫን ሙከራ በኋላ ይገለጻሉ።",
+    "Minimum Android version, memory and storage will be published after device testing.": "ዝቅተኛ የAndroid ስሪት፣ ማህደረ ትውስታ እና ማከማቻ ከመሳሪያ ሙከራ በኋላ ይገለጻሉ።",
+    "RELEASE & DOWNLOAD STATUS": "የስሪት እና የማውረድ ሁኔታ",
+    "Release files prepared": "የስሪት ፋይሎች ተዘጋጅተዋል",
+    "Purchase unavailable": "ግዢ አሁን አይገኝም",
+    "Customer portal preview": "የደንበኛ ፖርታል ቅድመ-እይታ",
+    "View all services": "ሁሉንም አገልግሎቶች ይመልከቱ",
+    "Explore our work": "ስራዎቻችንን ይመልከቱ",
+    "Open full Resource Center": "ሙሉ ግብዓት ማዕከልን ይክፈቱ",
+    "Contact for Pricing": "ለዋጋ ያግኙን",
+    "Consultation Required": "ምክክር ያስፈልጋል",
+    "Request Quote": "የዋጋ ጥያቄ",
+    "Request a quotation": "የዋጋ ጥያቄ ይጠይቁ",
+    "Organization or company": "ድርጅት ወይም ኩባንያ",
+    "Selected service": "የተመረጠ አገልግሎት",
+    "Estimated scope": "የተገመተ ስፋት",
+    "Desired start time": "የተፈለገ መጀመሪያ ጊዜ",
+    "Description of need": "የፍላጎት መግለጫ",
+    "Small one-time task": "ትንሽ አንድ ጊዜ ስራ",
+    "Small project": "ትንሽ ፕሮጀክት",
+    "Medium project": "መካከለኛ ፕሮጀክት",
+    "Ongoing support": "ቀጣይነት ያለው ድጋፍ",
+    "Not sure yet": "ገና እርግጠኛ አይደለሁም",
+    "Browse prompt patterns, test prompts, improve them and practice Prompt Engineering.": "የፕሮምፕት ቅጦችን ይመልከቱ፣ ፕሮምፕቶችን ይሞክሩ፣ ያሻሽሉ እና የፕሮምፕት ንድፍ ልምምድ ያድርጉ።",
+    "AI Prompt Library & Playground": "AI ፕሮምፕት ቤተ-መጻሕፍት እና መጫወቻ ቦታ",
+    "Agree scope, responsibilities and measures.": "ስፋትን፣ ሃላፊነቶችን እና የስኬት መለኪያዎችን ይስማሙ።",
+    "ASTERIT • BUILT WITH PURPOSE •": "ASTERIT • በዓላማ የተሰራ •",
+    "Plan, configure and support Microsoft 365 for secure collaboration across Teams, SharePoint, OneDrive and Outlook.": "Teams፣ SharePoint፣ OneDrive እና Outlook ላይ ደህንነቱ የተጠበቀ ትብብር እንዲኖር Microsoft 365ን ያቅዱ፣ ያዋቅሩ እና ይደግፉ።",
+    "Setup and administration": "ማዋቀር እና አስተዳደር",
+    "Intune and device support": "Intune እና የመሳሪያ ድጋፍ",
+    "Build responsive business websites and practical web applications around clear content, accessibility and reliable operations.": "ግልጽ ይዘት፣ ተደራሽነት እና አስተማማኝ አሠራር ያላቸው ምላሽ የሚሰጡ የንግድ ድረ-ገጾችን እና ተግባራዊ የድር መተግበሪያዎችን ይገንቡ።",
+    "Web applications and maintenance": "የድር መተግበሪያዎች እና እደጃዊ ጥገና",
+    "Resolve technical issues through remote support, guided troubleshooting, helpdesk processes and ongoing IT consulting.": "የርቀት ድጋፍ፣ የተመራ መፍታት፣ የhelpdesk ሂደቶች እና ቀጣይነት ያለው የIT ምክክር በመጠቀም የቴክኒክ ችግሮችን ይፍቱ።",
+    "Device setup and troubleshooting": "የመሳሪያ ማዋቀር እና ችግር መፍታት",
+    "Create consistent visual identity and practical materials for presentations, profiles, brochures and digital channels.": "ለማቅረቢያዎች፣ ፕሮፋይሎች፣ ብሮሸሮች እና ዲጂታል ቻናሎች ወጥ የሆነ የምስል መለያ እና ተግባራዊ ቁሳቁሶችን ይፍጠሩ።",
+    "Brand materials and graphics": "የብራንድ ቁሳቁሶች እና ግራፊክስ",
+    "Presentations and company profiles": "ማቅረቢያዎች እና የኩባንያ ፕሮፋይሎች",
+    "Register interest": "ፍላጎት ይመዝግቡ",
+    "Manage work clearly.": "ስራን በግልጽ ያስተዳድሩ።",
+    "Use Outlook, Teams, OneDrive and SharePoint as one practical collaboration environment.": "Outlook፣ Teams፣ OneDrive እና SharePointን እንደ አንድ ተግባራዊ የትብብር አካባቢ ይጠቀሙ።",
+    "Microsoft Outlook Essentials": "የMicrosoft Outlook መሰረታዊ ኮርስ",
+    "Manage email, calendar, contacts and professional communication efficiently.": "ኢሜይል፣ ቀን መቁጠሪያ፣ የግንኙነት ሰዎች እና ሙያዊ ግንኙነትን በብቃት ያስተዳድሩ።",
+    "Microsoft Intune Essentials": "የMicrosoft Intune መሰረታዊ ኮርስ",
+    "Understand AI concepts, responsible use and practical business opportunities.": "የAI ፅንሰ-ሀሳቦችን፣ ተጠያቂ አጠቃቀምን እና ተግባራዊ የንግድ እድሎችን ይረዱ።",
+    "Create clear prompts, structured instructions and repeatable AI practice.": "ግልጽ ፕሮምፕቶችን፣ የተዋቀሩ መመሪያዎችን እና ሊደገሙ የሚችሉ የAI ልምምዶችን ይፍጠሩ።",
+    "Support users safely.": "ተጠቃሚዎችን በደህንነት ይደግፉ።",
+    "Protect everyday work.": "ዕለታዊ ስራዎችን ይጠብቁ።",
+    "Learn ticket handling, troubleshooting, documentation and customer communication.": "የቲኬት አስተዳደር፣ መፍታት፣ ሰነድ አያያዝ እና የደንበኛ ግንኙነትን ይማሩ።",
+    "Organize work.": "ስራን ያደራጁ።",
+    "Improve everyday workflows.": "ዕለታዊ ሂደቶችን ያሻሽሉ።",
+    "Improve file organization, collaboration, email, calendar and meeting routines.": "የፋይል ድርጅትን፣ ትብብርን፣ ኢሜይልን፣ ቀን መቁጠሪያን እና የስብሰባ ልምምዶችን ያሻሽሉ።",
+    "Read More": "ተጨማሪ ያንብቡ",
+    "Review users, identity, content, collaboration and migration before setup.": "ከማዋቀር በፊት ተጠቃሚዎችን፣ ማንነትን፣ ይዘትን፣ ትብብርን እና ማዛወርን ይገምግሙ።",
+    "Assess data, workflows, people and governance before a pilot.": "ከሙከራ በፊት ውሂብ፣ ሂደቶች፣ ሰዎች እና አስተዳደርን ይገምግሙ።",
+    "Browse prompt patterns, test prompts and refine repeatable AI instructions.": "የፕሮምፕት ቅጦችን ይመልከቱ፣ ፕሮምፕቶችን ይሞክሩ እና ሊደገሙ የሚችሉ የAI መመሪያዎችን ያሻሽሉ።",
+    "ይክፈቱ Library": "ቤተ-መጻሕፍትን ይክፈቱ",
+    "Score repetitive processes by value, readiness and implementation effort.": "ተደጋጋሚ ሂደቶችን በዋጋ፣ ዝግጁነት እና የትግበራ ጥረት ደረጃ ይስጡ።",
+    "Capture the device, error, impact and troubleshooting details needed for diagnosis.": "ለመፍታት የሚያስፈልጉ መሳሪያ፣ ስህተት፣ ተጽዕኖ እና የችግር መፍታት ዝርዝሮችን ይያዙ።",
+    "Review content, accessibility, forms, SEO and operations before launch.": "ከመጫን በፊት ይዘት፣ ተደራሽነት፣ ቅጾች፣ SEO እና አሠራርን ይገምግሙ።",
+    "ASTERPLATFORM": "ASTERPLATFORM",
+    "Bilingual site, issue management and guided troubleshooting": "ባለሁለት ቋንቋ ድረ-ገጽ፣ ጉዳይ አስተዳደር እና የተመራ መፍታት",
+    "Developed": "ተሰርቷል",
+    "MVP available locally": "MVP በአካባቢ ይገኛል",
+    "KlipsBuilder": "KlipsBuilder",
+    "ደረጃ 1 MVP": "ደረጃ 1 MVP",
+    "WhatsApp": "WhatsApp",
+    "Organization and users": "ድርጅትና ተጠቃሚዎች",
+    "Organization registration, secure login and organization-level data isolation.": "የድርጅት ምዝገባ፣ ደህንነቱ የተጠበቀ መግቢያ እና የድርጅት-ደረጃ ውሂብ ክፍል።",
+    "Reporting and export": "ሪፖርት እና መላክ",
+    "ዳሽቦርድ summaries and CSV export for customer data.": "የደንበኛ ውሂብ ለዳሽቦርድ ማጠቃለያ እና ወደ CSV መላክ።",
+    "Organization registration, secure login and organization-level data isolation.": "የድርጅት ምዝገባ፣ ደህንነቱ የተጠበቀ መግቢያ እና የድርጅት-ደረጃ ውሂብ ክፍል።",
+    "Local MVP": "አካባቢያዊ MVP",
+    "MVP available locally": "MVP በአካባቢ ይገኛል",
+    "Create professional websites with professional template designs, visual editing, media, bilingual content and local project publishing.": "ሙያዊ የሆኑ የድረ-ገጽ ቴምፕሌቶች፣ የምስል አርትዖት፣ ሚዲያ፣ ባለሁለት ቋንቋ ይዘት እና አካባቢያዊ የፕሮጀክት አሳተም ያላቸው ድረ-ገጾችን ይፍጠሩ።",
+    "Choose, customize and preview": "ይምረጡ፣ ያበጁ እና ቅድመ-እይታ ይመልከቱ",
+    "Five upgraded requested templates plus existing templates": "አምስት ተሻሽለው የተጠየቁ ቴምፕሌቶችና ነባር ቴምፕሌቶች",
+    "JPG, PNG and WebP image uploads": "JPG፣ PNG እና WebP የምስል ሰቀላዎች",
+    "Eight preset color themes and saved custom palettes": "ስምንት ቅድመ-የተዘጋጁ ቀለም የአስተዋፅዖ እና የተቀመጡ ቀለም ስብስቦች",
+    "እንግሊዝኛ and Amharic content fields": "እንግሊዝኛ እና የአማርኛ ይዘት ቦታዎች",
+    "Project and publishing tools": "የፕሮጀክት እና የአሳተም መሳሪያዎች",
+    "አካባቢያዊ preview and standalone HTML download": "አካባቢያዊ ቅድመ-እይታ እና የተለየ standalone HTML ማውረድ",
+    "Scope drafts are not binding quotations or contracts.": "የስፋት ረቂቆች አስገዳጅ የዋጋ ጥቅሶች ወይም ኮንትራቶች አይደሉም።",
+    "Product roadmap items are labelled by status and are not promised as available functionality.": "የምርት መንገድ ንጥሎች በሁኔታ ይለያያሉ፣ እንደ ተገኙ ተግባራት አይቀጠሩም።",
+    "Information": "መረጃ",
+    "Free creations": "ነጻ ፈጠራዎች",
+    "5 of 5 free creations left": "5 ከ5 ነጻ ፈጠራዎች ቀርተዋል",
+    "9:16 Vertical": "9:16 ቁመታዊ",
+    "16:9 Landscape": "16:9 አግድም",
+    "1:1 Square": "1:1 ካራ",
+    "Professional": "ሙያዊ",
+    "Educational": "ትምህርታዊ",
+    "Promotional": "ማስታወቂያዊ",
+    "Hook": "መሳሳቢያ"
   };
 
   const originalText = new Map();
@@ -743,7 +852,108 @@
   const heroTitle = document.querySelector(".hero h1");
   const originalHeroTitle = heroTitle ? heroTitle.innerHTML : "";
   const originalDocumentTitle = document.title;
-  let amharic = (localStorage.getItem("asterit-language") || "en") === "am";
+  const languageOrder = ["sv", "fr", "en", "am"];
+  const normalizeLanguage = (value) => languageOrder.includes(value)
+    ? value
+    : (languageOrder.includes(document.documentElement.lang) ? document.documentElement.lang : "en");
+  let language = normalizeLanguage(localStorage.getItem("asterit-language") || document.documentElement.lang);
+  let amharic = language === "am";
+  let swedish = language === "sv";
+  let french = language === "fr";
+
+  const swedishTranslations = {
+    "Skip to content": "Hoppa till innehåll",
+    "Open menu": "Öppna meny",
+    "Services": "Tjänster",
+    "IT Support": "IT-support",
+    "Online IT Courses": "IT-kurser online",
+    "Resource Center": "Resurscenter",
+    "Our Work": "Våra projekt",
+    "About": "Om oss",
+    "Book Consultation": "Boka konsultation",
+    "Request Quote": "Begär offert",
+    "Request a quote": "Begär offert",
+    "Explore services": "Utforska tjänster",
+    "Explore our work": "Utforska våra projekt",
+    "View all services": "Visa alla tjänster",
+    "View projects": "Visa projekt",
+    "Learn more": "Läs mer",
+    "Read guide": "Läs guide",
+    "Download": "Ladda ner",
+    "Get to know us": "Lär känna oss",
+    "Start a conversation": "Starta ett samtal",
+    "Sign in": "Logga in",
+    "Create account": "Skapa konto",
+    "Sign out": "Logga ut",
+    "Dashboard": "Översikt",
+    "Reports": "Rapporter",
+    "Customers": "Kunder",
+    "Settings": "Inställningar",
+    "Products": "Produkter",
+    "Purchases": "Inköp",
+    "Inventory": "Lager",
+    "Sales": "Försäljning",
+    "Employees": "Anställda",
+    "Branches": "Butiker",
+    "Technology that moves ": "Teknologi som driver ",
+    "your business": "din verksamhet",
+    " forward.": " framåt.",
+    "A PARTNER FOR PROGRESS": "EN PARTNER FÖR FRAMSTEG",
+    "WHAT WE DO": "VAD VI GÖR",
+    "OUR WORK": "VÅRA PROJEKT",
+    "RESOURCE CENTER": "RESURSCENTER",
+    "WHY ASTERIT": "VARFÖR ASTERIT",
+    "LET’S MAKE SOMETHING MATTER": "LÅT OSS SKAPA NÅGOT VIKTIGT",
+    "Thoughtful technology.": "Tänksam teknik.",
+    "Real progress.": "Riktiga framsteg."
+  };
+
+  const frenchTranslations = {
+    "Skip to content": "Aller au contenu",
+    "Open menu": "Ouvrir le menu",
+    "Services": "Services",
+    "IT Support": "Support informatique",
+    "Online IT Courses": "Cours informatique en ligne",
+    "Resource Center": "Centre de ressources",
+    "Our Work": "Nos projets",
+    "About": "À propos",
+    "Book Consultation": "Réserver une consultation",
+    "Request Quote": "Demander un devis",
+    "Request a quote": "Demander un devis",
+    "Explore services": "Découvrir les services",
+    "Explore our work": "Découvrir nos projets",
+    "View all services": "Voir tous les services",
+    "View projects": "Voir les projets",
+    "Learn more": "En savoir plus",
+    "Read guide": "Lire le guide",
+    "Download": "Télécharger",
+    "Get to know us": "Nous connaître",
+    "Start a conversation": "Commencer une conversation",
+    "Sign in": "Se connecter",
+    "Create account": "Créer un compte",
+    "Sign out": "Se déconnecter",
+    "Dashboard": "Tableau de bord",
+    "Reports": "Rapports",
+    "Customers": "Clients",
+    "Settings": "Paramètres",
+    "Products": "Produits",
+    "Purchases": "Achats",
+    "Inventory": "Inventaire",
+    "Sales": "Ventes",
+    "Employees": "Employés",
+    "Branches": "Boutiques",
+    "Technology that moves ": "Une technologie qui fait avancer ",
+    "your business": "votre entreprise",
+    " forward.": " .",
+    "A PARTNER FOR PROGRESS": "UN PARTENAIRE POUR PROGRESSER",
+    "WHAT WE DO": "CE QUE NOUS FAISONS",
+    "OUR WORK": "NOS PROJETS",
+    "RESOURCE CENTER": "CENTRE DE RESSOURCES",
+    "WHY ASTERIT": "POURQUOI ASTERIT",
+    "LET’S MAKE SOMETHING MATTER": "FAVORISONS CE QUI COMPTE",
+    "Thoughtful technology.": "Une technologie réfléchie.",
+    "Real progress.": "Des progrès réels."
+  };
 
   function collectTextNodes(root) {
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
@@ -765,11 +975,23 @@
       if(href==="book.html")return file==="book.html"||file.startsWith("book-");
       return false;
     };
-    const labels=amharic
-      ? ["አገልግሎቶች","IT ድጋፍ","የኦንላይን IT ኮርሶች","የግብዓት ማዕከል","ስራዎቻችን","ገበያ CRS","ስለ እኛ","ምክክር ይያዙ"]
-      : ["Services","IT Support","Online IT Courses","Resource Center","Our Work","ገበያ CRS","About","Book Consultation"];
-    const links=["services.html","service-it-support.html","training.html","resources.html","portfolio.html","gebeya-smart-shop.html","about.html","book.html"];
-    nav.innerHTML=links.map((href,index)=>'<a href="'+href+'"'+(current(href)?' aria-current="page"': '')+'>'+labels[index]+'</a>').join("");
+    const labels={
+      "services.html":{sv:"Tjänster",fr:"Services",en:"Services",am:"አገልግሎቶች"},
+      "service-it-support.html":{sv:"IT-support",fr:"Support informatique",en:"IT Support",am:"የIT ድጋፍ"},
+      "training.html":{sv:"IT-kurser online",fr:"Cours informatique en ligne",en:"Online IT Courses",am:"የኦንላይን IT ኮርሶች"},
+      "resources.html":{sv:"Resurscenter",fr:"Centre de ressources",en:"Resource Center",am:"የግብዓት ማዕከል"},
+      "portfolio.html":{sv:"Våra projekt",fr:"Nos projets",en:"Our Work",am:"ስራዎቻችን"},
+      "gebeya-smart-shop.html":{sv:"ገበያ CRS",fr:"ገበያ CRS",en:"ገበያ CRS",am:"ገበያ CRS"},
+      "about.html":{sv:"Om oss",fr:"À propos",en:"About",am:"ስለ እኛ"},
+      "book.html":{sv:"Boka konsultation",fr:"Réserver une consultation",en:"Book Consultation",am:"ምክክር ይያዙ"},
+      "book-quote.html":{sv:"Begär offert",fr:"Demander un devis",en:"Request a quote",am:"ዋጋ ይጠይቁ"}
+    };
+    nav.querySelectorAll("a").forEach((link)=>{
+      const href=(link.getAttribute("href")||"").split("?")[0];
+      if(labels[href])link.textContent=labels[href][language];
+      if(current(href))link.setAttribute("aria-current","page");
+      else link.removeAttribute("aria-current");
+    });
   }
 
   function translateAttributes(root) {
@@ -782,10 +1004,18 @@
           element.setAttribute(originalKey, element.getAttribute(attribute) || "");
         }
         const original = element.getAttribute(originalKey) || "";
-        if (amharic) {
+        const activeMap = amharic
+          ? translations
+          : swedish
+            ? swedishTranslations
+            : french
+              ? frenchTranslations
+              : null;
+        if (activeMap) {
           const direct = window.AsterITDirectAmharic || {};
-          const translated = translations[original] || direct[original];
+          const translated = activeMap[original] || (amharic ? direct[original] : null);
           if (translated) element.setAttribute(attribute, translated);
+          else element.setAttribute(attribute, original);
         } else {
           element.setAttribute(attribute, original);
         }
@@ -793,10 +1023,14 @@
     });
   }
 
-  function applyLanguage(nextAmharic) {
-    amharic = nextAmharic;
-    document.documentElement.lang = amharic ? "am" : "en";
-    document.body.lang = amharic ? "am" : "en";
+  function applyLanguage(nextLanguage) {
+    if (typeof nextLanguage === "boolean") nextLanguage = nextLanguage ? "am" : "en";
+    language = normalizeLanguage(nextLanguage);
+    amharic = language === "am";
+    swedish = language === "sv";
+    french = language === "fr";
+    document.documentElement.lang = language;
+    document.body.lang = language;
     document.body.classList.toggle("am", amharic);
     translateAttributes(document);
     document.querySelectorAll("[data-en]").forEach((element) => {
@@ -825,11 +1059,20 @@
       const trimmed = node.nodeValue.trim();
       if (!trimmed) return;
       if (!originalText.has(node)) originalText.set(node, node.nodeValue);
-      if (amharic && translations[trimmed]) {
+      const activeMap = amharic
+        ? translations
+        : swedish
+          ? swedishTranslations
+          : french
+            ? frenchTranslations
+            : null;
+      if (activeMap && activeMap[trimmed]) {
         const leading = node.nodeValue.match(/^(\s*)/)?.[1] || "";
         const trailing = node.nodeValue.match(/(\s*)$/)?.[1] || "";
-        node.nodeValue = leading + translations[trimmed] + trailing;
-      } else if (!amharic) {
+        node.nodeValue = leading + activeMap[trimmed] + trailing;
+      } else if (!activeMap) {
+        node.nodeValue = originalText.get(node);
+      } else {
         node.nodeValue = originalText.get(node);
       }
     });
@@ -838,14 +1081,179 @@
       const text = element.textContent.trim();
       if (!text) return;
       if (!originalElementText.has(element)) originalElementText.set(element, element.textContent);
-      if (amharic && translations[text]) {
-        element.textContent = translations[text];
-      } else if (!amharic) {
+      const activeMap = amharic
+        ? translations
+        : swedish
+          ? swedishTranslations
+          : french
+            ? frenchTranslations
+            : null;
+      if (activeMap && activeMap[text]) {
+        element.textContent = activeMap[text];
+      } else {
         element.textContent = originalElementText.get(element);
       }
     });
     if (amharic) {
       const directAmharic = {
+        "Secure collaboration.": "ደህንነቱ የተጠበቀ ትብብር።",
+        "One connected workplace.": "አንድ የተገናኘ የስራ ቦታ።",
+        "Useful intelligence.": "ጠቃሚ ብልህነት።",
+        "Responsible implementation.": "ተጠያቂ ትግበራ።",
+        "Consistent communication.": "ወጥ ግንኙነት።",
+        "Create visual identity and practical business materials that communicate clearly across presentations, profiles, brochures and digital channels.": "በማቅረቢያዎች፣ ፕሮፋይሎች፣ ብሮሸሮች እና ዲጂታል ቻናሎች ላይ ግልጽ የሚገልጹ የምስል መለያ እና ተግባራዊ የንግድ ቁሳቁሶችን ይፍጠሩ።",
+        "Plan and build responsive websites, customer portals and practical web applications with clear content and maintainable operations.": "ግልጽ ይዘት እና ሊታከሉ ሲችሉ የሚቆዩ ስራዎች ያላቸው ምላሽ የሚሰጡ ድረ-ገጾች፣ የደንበኛ ፖርታሎች እና ተግባራዊ የድር መተግበሪያዎችን ያቅዱና ይገንቡ።",
+        "Chat and channels": "ውይይት እና ቻናሎች",
+        "Meetings": "ስብሰባዎች",
+        "File collaboration": "የፋይል ትብብር",
+        "Teams that want clearer communication and collaboration.": "ግልጽ ግንኙነት እና ትብብር የሚፈልጉ ቡድኖች።",
+        "Professionals who want dependable, organized communication.": "አስተማማኝና የተደራጁ ግንኙነት የሚፈልጉ ሙያተኞች።",
+        "PROJECT OVERVIEW": "የፕሮጀክት አጠቃላይ እይታ",
+        "Your next big idea.": "ቀጣዩ ትልቅ ሀሳብዎ።",
+        "Project progress": "የፕሮጀክት ሂደት",
+        "Updated just now": "አሁን ተዘምኗል",
+        "Practical digital services for organizations that need clarity, reliability and measurable progress.": "ግልጽነት፣ አስተማማኝነት እና ሊለካ የሚችል እድገት የሚፈልጉ ድርጅቶች ተግባራዊ ዲጂታል አገልግሎቶች።",
+        "Copilot, AI productivity, workflow automation, agents and prompt engineering.": "Copilot፣ AI ምርታማነት፣ የስራ ሂደት አውቶሜሽን፣ ኤጀንቶች እና ፕሮምፕት ንድፍ።",
+        "Remote support, troubleshooting, device setup, help desk and IT consulting.": "የርቀት ድጋፍ፣ ችግር መፍታት፣ መሳሪያ ማዋቀር፣ help desk እና የIT ምክክር።",
+        "MVP available locally": "MVP በአካባቢ ይገኛል",
+        "Small businesses": "አነስተኛ ንግዶች",
+        "All resources": "ሁሉም ግብዓቶች",
+        "AI Starter Guide": "AI መነሻ መመሪያ",
+        "Website Launch Checklist": "የድረ-ገጽ ማስነሻ የማረጋገጫ ዝርዝር",
+        "IT Support Request": "የIT ድጋፍ ጥያቄ",
+        "Automation Opportunity Map": "የአውቶሜሽን እድል ካርታ",
+        "Digital Transformation Roadmap": "የዲጂታል ለውጥ የስራ እቅድ",
+        "A clear sequence from discovery and prioritization to delivery and improvement.": "ከግኝትና ቅድሚያ እስከ ማድረስና ማሻሻያ ግልጽ ቅደም ተከተል።",
+        "Simple controls for passwords, MFA, links, updates, backups and devices.": "ለይለፍ ቃሎች፣ MFA፣ አገናኞች፣ ዝማኔዎች፣ ምትኬዎች እና መሳሪያዎች ቀላል መቆጣጠሪያዎች።",
+        "Review content, accessibility, forms, SEO, security and operations before launch.": "ከመለቀቅ በፊት ይዘት፣ ተደራሽነት፣ ቅጾች፣ SEO፣ ደህንነት እና ስራዎችን ይገምግሙ።",
+        "Capture device, service, error, impact and troubleshooting details clearly.": "መሳሪያ፣ አገልግሎት፣ ስህተት፣ ተጽዕኖ እና ችግር መፍታት ዝርዝሮችን በግልጽ ይመዝግቡ።",
+        "Capture the device, error, impact and troubleshooting details needed for diagnosis.": "ለመፍታት የሚያስፈልጉ መሳሪያ፣ ስህተት፣ ተጽዕኖ እና የችግር መፍታት ዝርዝሮችን ይያዙ።",
+        "Read checklist": "የማረጋገጫ ዝርዝርን ያንብቡ",
+        "Read guide": "መመሪያን ያንብቡ",
+        "Read overview": "አጭር እይታን ያንብቡ",
+        "Read template": "ቅጹን ያንብቡ",
+        "EXPLORE": "ይመልከቱ",
+        "Our Work": "ስራዎቻችን",
+        "About": "ስለ እኛ",
+        "GET STARTED": "ጀምር",
+        "Back to top": "ወደ ላይ",
+        "የWINDOWS ዴስክቶፕ": "የWindows ዴስክቶፕ",
+        "ሽያጭ management": "የሽያጭ አስተዳደር",
+        "ክምችት control": "የክምችት ቁጥጥር",
+        "የደንበኛ መዝገቦች, credit balances and payment history.": "የደንበኛ መዝገቦች፣ የብድር ቀሪ ሂሳቦች እና የክፍያ ታሪክ።",
+        "የመጪ ሰርቨር and terminal planning": "የመጪ ሰርቨር እና የተርሚናል እቅድ",
+        "SYSTEM REQUIREMENTS": "የስርዓት መስፈርቶች",
+        "Verify before commercial release.": "ከንግድ ስሪት በፊት ያረጋግጡ።",
+        "Minimum Windows, memory, storage and supported architecture will be published after installation testing.": "ዝቅተኛ Windows፣ ማህደረ ትውስታ፣ ማከማቻ እና የሚደገፍ አካባቢ ከመጫን ሙከራ በኋላ ይገለጻሉ።",
+        "Minimum Android version, memory and storage will be published after device testing.": "ዝቅተኛ የAndroid ስሪት፣ ማህደረ ትውስታ እና ማከማቻ ከመሳሪያ ሙከራ በኋላ ይገለጻሉ።",
+        "አካባቢያዊ operation": "አካባቢያዊ ስራ",
+        "Activated installations are designed for offline use. Internet is not required for ordinary daily sales.": "የተነቃ መጫኛዎች ከመስመር ውጭ እንዲሰሩ ተዘጋጅተዋል። ለዕለታዊ ሽያጭ ኢንተርኔት አያስፈልግም።",
+        "RELEASE & DOWNLOAD STATUS": "የስሪት እና የማውረድ ሁኔታ",
+        "Release files prepared": "የስሪት ፋይሎች ተዘጋጅተዋል",
+        "Purchase unavailable": "ግዢ አሁን አይገኝም",
+        "Customer portal preview": "የደንበኛ ፖርታል ቅድመ-እይታ",
+        "Review course details, intended learners and practical modules.": "የኮርስ ዝርዝሮችን፣ የታሰቡ ተማሪዎችን እና ተግባራዊ ሞጁሎችን ይገምግሙ።",
+        "Confirm availability.": "ተገኝነትን ያረጋግጡ።",
+        "Select a course": "ኮርስ ይምረጡ",
+        "View course & register": "ኮርሱን ይመልከቱ እና ይመዝግቡ",
+        "View course & practice": "ኮርሱን ይመልከቱ እና ይለማመዱ",
+        "Microsoft Outlook Essentials": "Microsoft Outlook መሰረታዊ ኮርስ",
+        "Microsoft Intune Essentials": "Microsoft Intune መሰረታዊ ኮርስ",
+        "Microsoft Teams Essentials": "Microsoft Teams መሰረታዊ ኮርስ",
+        "Microsoft 365 Essentials": "Microsoft 365 መሰረታዊ ኮርስ",
+        "Prompt Engineering": "ፕሮምፕት ንድፍ",
+        "Digital Productivity": "ዲጂታል ምርታማነት",
+        "Cybersecurity Awareness": "የሳይበር ደህንነት ግንዛቤ",
+        "AI Fundamentals": "AI መሰረታዊ",
+        "Copilot Essentials": "Copilot መሰረታዊ",
+        "Professionals and teams improving everyday digital workflows.": "ዕለታዊ ዲጂታል ሂደቶችን የሚያሻሽሉ ሙያተኞች እና ቡድኖች።",
+        "Basic use of a computer and common office tools.": "የኮምፒዩተር መሰረታዊ አጠቃቀም እና የተለመዱ የቢሮ መሳሪያዎች።",
+        "1 day or 4 x 90-minute sessions": "1 ቀን ወይም 4 × 90 ደቂቃ ክፍለ ጊዜዎች",
+        "1 day or 3 x 90-minute sessions": "1 ቀን ወይም 3 × 90 ደቂቃ ክፍለ ጊዜዎች",
+        "Half day or 2 x 90-minute sessions": "ግማሽ ቀን ወይም 2 × 90 ደቂቃ ክፍለ ጊዜዎች",
+        "Confirm availability.": "ተገኝነትን ያረጋግጡ።",
+        "Select a course": "ኮርስ ይምረጡ",
+        "View course & register": "ኮርሱን ይመልከቱ እና ይመዝግቡ",
+        "View course & practice": "ኮርሱን ይመልከቱ እና ይለማመዱ",
+        "PROJECT OVERVIEW": "የፕሮጀክት አጠቃላይ እይታ",
+        "Your next big idea.": "ቀጣዩ ትልቅ ሀሳብዎ።",
+        "Project progress": "የፕሮጀክት ሂደት",
+        "Updated just now": "አሁን ተዘምኗል",
+        "On track": "በትክክል በሂደት ላይ",
+        "From your first question to a complete solution, we bring strategy, design, implementation and support together in one practical team.": "ከመጀመሪያው ጥያቄ እስከ የተሟላ መፍትሄ፣ ስትራቴጂን፣ ዲዛይንን፣ ትግበራን እና ድጋፍን በአንድ ተግባራዊ ቡድን እናጣምራለን።",
+        "Practical digital services for organizations that need clarity, reliability and measurable progress.": "ግልጽነት፣ አስተማማኝነት እና ሊለካ የሚችል እድገት የሚፈልጉ ድርጅቶች ተግባራዊ ዲጂታል አገልግሎቶች።",
+        "Copilot, AI productivity, workflow automation, agents and prompt engineering.": "Copilot፣ AI ምርታማነት፣ የስራ ሂደት አውቶሜሽን፣ ኤጀንቶች እና ፕሮምፕት ንድፍ።",
+        "Remote support, troubleshooting, device setup, help desk and IT consulting.": "የርቀት ድጋፍ፣ ችግር መፍታት፣ መሳሪያ ማዋቀር፣ help desk እና የIT ምክክር።",
+        "Your next step.": "ቀጣይ እርምጃዎ።",
+        "All resources": "ሁሉም ግብዓቶች",
+        "Read checklist": "የማረጋገጫ ዝርዝርን ያንብቡ",
+        "Read guide": "መመሪያን ያንብቡ",
+        "Read overview": "አጭር እይታን ያንብቡ",
+        "Read template": "ቅጹን ያንብቡ",
+        "Download": "ያውርዱ",
+        "AI Starter Guide": "AI መነሻ መመሪያ",
+        "Website Launch Checklist": "የድረ-ገጽ ማስነሻ ማረጋገጫ ዝርዝር",
+        "IT Support Request": "የIT ድጋፍ ጥያቄ",
+        "Automation Opportunity Map": "የአውቶሜሽን እድል ካርታ",
+        "Digital Transformation Roadmap": "የዲጂታል ለውጥ እቅድ",
+        "AI Prompt Library & Playground": "የAI ፕሮምፕት ቤተ-መጻሕፍት እና መጫወቻ ቦታ",
+        "A clear sequence from discovery and prioritization to delivery and improvement.": "ከግኝትና ቅድሚያ እስከ ማድረስና ማሻሻያ ግልጽ ቅደም ተከተል።",
+        "Your next step.": "ቀጣይ እርምጃዎ።",
+        "Your next step": "ቀጣይ እርምጃዎ",
+        "Ready to make progress.": "ለእድገት ዝግጁ።",
+        "Understand Needs": "ፍላጎቶችን መረዳት",
+        "Plan Solutions": "መፍትሄዎችን ማቀድ",
+        "Choose a service": "አገልግሎት ይምረጡ",
+        "We review your request.": "ጥያቄዎን እንገምግማለን።",
+        "We discuss your goals.": "ግቦችዎን እንወያያለን።",
+        "EXPLORE": "ይመልከቱ",
+        "Our Work": "ስራዎቻችን",
+        "About": "ስለ እኛ",
+        "GET STARTED": "ጀምር",
+        "Back to top": "ወደ ላይ",
+        "Only demonstrable work is shown as developed.": "በእውነት የተገለጸ ስራ ብቻ እንደተሰራ ይታያል።",
+        "ASTERPLATFORM": "ASTERIT መድረክ",
+        "Bilingual site, issue management and guided troubleshooting": "ባለሁለት ቋንቋ ድረ-ገጽ፣ ጉዳይ አስተዳደር እና የተመራ መፍታት",
+        "Developed": "ተሰርቷል",
+        "KlipsBuilder": "KlipsBuilder",
+        "MVP available locally": "MVP በአካባቢ ይገኛል",
+        "Visual identity, business presentations, profiles, brochures and digital graphics.": "የንግድ ማንነት፣ የንግድ ማቅረቢያዎች፣ የኩባንያ ፕሮፋይሎች፣ ብሮሸሮች እና ዲጂታል ግራፊክስ።",
+        "Offline desktop and Android business management": "ከመስመር ውጭ የWindows ኮምፒዩተር እና የአንድሮይድ የንግድ አስተዳደር",
+        "MVP available locally": "MVP በአካባቢ ይገኛል",
+        "Browse prompt patterns, test prompts, improve them and practice Prompt Engineering.": "የፕሮምፕት ቅጦችን ይመልከቱ፣ ፕሮምፕቶችን ይሞክሩ፣ ያሻሽሉ እና የፕሮምፕት ንድፍ ልምምድ ያድርጉ።",
+        "AI Prompt Library & Playground": "AI ፕሮምፕት ቤተ-መጻሕፍት እና መጫወቻ ቦታ",
+        "Agree scope, responsibilities and measures.": "ስፋትን፣ ሃላፊነቶችን እና የስኬት መለኪያዎችን ይስማሙ።",
+        "ASTERIT • BUILT WITH PURPOSE •": "ASTERIT • በዓላማ የተሰራ •",
+        "Plan, configure and support Microsoft 365 for secure collaboration across Teams, SharePoint, OneDrive and Outlook.": "Teams፣ SharePoint፣ OneDrive እና Outlook ላይ ደህንነቱ የተጠበቀ ትብብር እንዲኖር Microsoft 365ን ያቅዱ፣ ያዋቅሩ እና ይደግፉ።",
+        "Setup and administration": "ማዋቀር እና አስተዳደር",
+        "Intune and device support": "Intune እና የመሳሪያ ድጋፍ",
+        "Build responsive business websites and practical web applications around clear content, accessibility and reliable operations.": "ግልጽ ይዘት፣ ተደራሽነት እና አስተማማኝ አሠራር ያላቸው ምላሽ የሚሰጡ የንግድ ድረ-ገጾችን እና ተግባራዊ የድር መተግበሪያዎችን ይገንቡ።",
+        "Web applications and maintenance": "የድር መተግበሪያዎች እና መሠንጠር",
+        "Resolve technical issues through remote support, guided troubleshooting, helpdesk processes and ongoing IT consulting.": "የርቀት ድጋፍ፣ የተመራ መፍታት፣ የhelpdesk ሂደቶች እና ቀጣይነት ያለው የIT ምክክር በመጠቀም የቴክኒክ ችግሮችን ይፍቱ።",
+        "Device setup and troubleshooting": "የመሳሪያ ማዋቀር እና ችግር መፍታት",
+        "Create consistent visual identity and practical materials for presentations, profiles, brochures and digital channels.": "ለማቅረቢያዎች፣ ፕሮፋይሎች፣ ብሮሸሮች እና ዲጂታል ቻናሎች ወጥ የሆነ የምስል መለያ እና ተግባራዊ ቁሳቁሶችን ይፍጠሩ።",
+        "Brand materials and graphics": "የብራንድ ቁሳቁሶች እና ግራፊክስ",
+        "Presentations and company profiles": "ማቅረቢያዎች እና የኩባንያ ፕሮፋይሎች",
+        "Register interest": "ፍላጎት ይመዝግቡ",
+        "Manage work clearly.": "ስራን በግልጽ ያስተዳድሩ።",
+        "Use Outlook, Teams, OneDrive and SharePoint as one practical collaboration environment.": "Outlook፣ Teams፣ OneDrive እና SharePointን እንደ አንድ ተግባራዊ የትብብር አካባቢ ይጠቀሙ።",
+        "Microsoft Outlook Essentials": "የMicrosoft Outlook መሰረታዊ ኮርስ",
+        "Manage email, calendar, contacts and professional communication efficiently.": "ኢሜይል፣ ቀን መቁጠሪያ፣ የግንኙነት ሰዎች እና ሙያዊ ግንኙነትን በብቃት ያስተዳድሩ።",
+        "Microsoft Intune Essentials": "የMicrosoft Intune መሰረታዊ ኮርስ",
+        "Understand AI concepts, responsible use and practical business opportunities.": "የAI ፅንሰ-ሀሳቦችን፣ ተጠያቂ አጠቃቀምን እና ተግባራዊ የንግድ እድሎችን ይረዱ።",
+        "Create clear prompts, structured instructions and repeatable AI practice.": "ግልጽ ፕሮምፕቶችን፣ የተዋቀሩ መመሪያዎችን እና ሊደገሙ የሚችሉ የAI ልምምዶችን ይፍጠሩ።",
+        "Support users safely.": "ተጠቃሚዎችን በደህንነት ይደግፉ።",
+        "Protect everyday work.": "ዕለታዊ ስራዎችን ይጠብቁ።",
+        "Learn ticket handling, troubleshooting, documentation and customer communication.": "የቲኬት አስተዳደር፣ መፍታት፣ ሰነድ አያያዝ እና የደንበኛ ግንኙነትን ይማሩ።",
+        "Organize work.": "ስራን ያደራጁ።",
+        "Improve everyday workflows.": "ዕለታዊ ሂደቶችን ያሻሽሉ።",
+        "Improve file organization, collaboration, email, calendar and meeting routines.": "የፋይል ድርጅትን፣ ትብብርን፣ ኢሜይልን፣ ቀን መቁጠሪያን እና የስብሰባ ልምምዶችን ያሻሽሉ።",
+        "Read More": "ተጨማሪ ያንብቡ",
+        "Review users, identity, content, collaboration and migration before setup.": "ከማዋቀር በፊት ተጠቃሚዎችን፣ ማንነትን፣ ይዘትን፣ ትብብርን እና ማዛወርን ይገምግሙ።",
+        "Assess data, workflows, people and governance before a pilot.": "ከሙከራ በፊት ውሂብ፣ ሂደቶች፣ ሰዎች እና አስተዳደርን ይገምግሙ።",
+        "Browse prompt patterns, test prompts and refine repeatable AI instructions.": "የፕሮምፕት ቅጦችን ይመልከቱ፣ ፕሮምፕቶችን ይሞክሩ እና ሊደገሙ የሚችሉ የAI መመሪያዎችን ያሻሽሉ።",
+        "Scope drafts are not binding quotations or contracts.": "የስፋት ረቂቆች አስገዳጅ የዋጋ ጥቅሶች ወይም ኮንትራቶች አይደሉም።",
+        "Product roadmap items are labelled by status and are not promised as available functionality.": "የምርት መንገድ ንጥሎች በሁኔታ ይለያያሉ፣ እንደ ተገኙ ተግባራት አይቀጠሩም።",
         "GUIDED IT SUPPORT": "የተመራ የIT ድጋፍ",
         "Fix the problem": "ችግሩን እንፍታ",
         "step by step.": "ደረጃ በደረጃ",
@@ -1138,11 +1546,514 @@
         "The founder and": "መስራቹና",
         "working vision.": "የሥራ ራዕይ።",
         "AsterIT is an independent practice led by a founder focused on practical IT support, Microsoft 365, technical problem-solving and digital training.": "AsterIT በተግባራዊ የIT ድጋፍ፣ Microsoft 365፣ የቴክኒክ ችግር መፍታት እና ዲጂታል ስልጠና ላይ ያተኮረ መስራች ያለው ገለልተኛ አሰራር ነው።",
+        "COMING SOON": "በቅርቡ",
+        "More capability.": "ተጨማሪ ችሎታ።",
+        "Opening carefully.": "በጥንቃቄ እየተከፈተ።",
+        "This page or feature is not yet ready for public use. Continue with an available AsterIT service or contact the team for current options.": "ይህ ገጽ ወይም ባህሪ ለሕዝብ ጥቅም ገና አልተዘጋጀም። የሚገኘውን የAsterIT አገልግሎት ይቀጥሉ ወይም የአሁኑን አማራጭ ለመጠየቅ ቡድኑን ያግኙ።",
+        "Return to AsterIT": "ወደ AsterIT ተመለስ",
+        "Discuss a requirement": "ፍላጎትን ይወያዩ",
+        "ASTER CRM · PHASE 1": "ASTER CRM · ደረጃ 1",
+        "Customer work,": "የደንበኛ ሥራ",
+        "organized clearly.": "በግልጽ የተደረደረ።",
+        "A local foundation for customers, leads, tasks and dashboard reporting. Commercial account, AI and payment features require separate configured services.": "የደንበኞች፣ የሚመራሉ እድሎች፣ ተግባራትና የዳሽቦርድ ሪፖርቶች አካባቢያዊ መሰረት። የንግድ መለያ፣ AI እና ክፍያ ባህሪያት በተለየ ሁኔታ መዋቀር ያስፈልጋቸዋል።",
+        "Password": "ይለፍ ቃል",
+        "Name": "ስም",
+        "Demo account: admin@astercrm.local / AsterCRM123!": "ሙከራ መለያ: admin@astercrm.local / AsterCRM123!",
+        "ETHIOPIA": "ኢትዮጵያ",
+        "SMART TAXI": "ስማርት ታክሲ",
+        "ASTERIT LOCAL PLATFORM": "የASTERIT አካባቢያዊ መድረክ",
+        "Kontrollerar server": "ሰርቨርን በመቆጣጠር ላይ",
+        "Licensserver offline": "የፈቃድ ሰርቨር ከመስመር ውጭ",
+        "E-post": "ኢሜይል",
+        "Lokal administratörsnyckel": "የአካባቢ አስተዳዳሪ ቁልፍ",
+        "Uppdatera beställningar": "ትዕዛዞችን አድስ",
+        "Kundregister med e-post": "የደንበኛ መዝገብ ከኢሜይል ጋር",
+        "Kundnamn / företag": "የደንበኛ ስም / ድርጅት",
+        "Licenskategori": "የፈቃድ ምድብ",
+        "Standalone — 1 installation": "Standalone — 1 መጫኛ",
+        "Server — 5–10 klienter": "Server — 5–10 ተጠቃሚዎች",
+        "Server — 11–20 klienter": "Server — 11–20 ተጠቃሚዎች",
+        "Server — 21–50 klienter": "Server — 21–50 ተጠቃሚዎች",
+        "Klientantal": "የተጠቃሚ ብዛት",
+        "Valuta": "ምንዛሪ",
+        "Förslag / engångspris": "ዋጋ ጥቆማ / አንድ ጊዜ ዋጋ",
+        "ETB — engångspris": "ETB — አንድ ጊዜ ዋጋ",
+        "SEK — engångspris": "SEK — አንድ ጊዜ ዋጋ",
+        "USD — engångspris": "USD — አንድ ጊዜ ዋጋ",
+        "EUR — engångspris": "EUR — አንድ ጊዜ ዋጋ",
+        "Skapa väntande beställning": "በመጠበቅ ላይ ትዕዛዝ ፍጠር",
+        "Laddar kunder...": "ደንበኞችን በመጫን ላይ...",
+        "Laddar beställningar...": "ትዕዛዞችን በመጫን ላይ...",
+        "Failed to fetch": "መድረስ አልተሳካም",
+        "Windows SmartScreen-säkerhet": "የWindows SmartScreen ደህንነት",
+        "Dessa offentliga test- och distributionspaket är för närvarande inte kodsignerade. Om Windows blockerar en Setup.exe väljer du Mer information och sedan Kör ändå efter att ha kontrollerat filens SHA256. För en alternativ leveransväg använder du ZIP-filen.": "ይህ የሕዝብ ሙከራ እና ማሰራጫ ፓኬጅ በአሁኑ ደረጃ ኮድ ስለሌለው ያልተፈረመ ነው። Windows Setup.exeን ከከለከለ Mer information ይምረጡ ከዚያ ፋይሉን SHA256 ካረጋገጡ በኋላ Kör ändå ይምረጡ። አማራጭ ማድረስ ለማግኘት ZIP ፋይሉን ይጠቀሙ።",
+        "STANDALONE የWINDOWS - የ30 ቀን ሙከራ": "STANDALONE የWINDOWS - የ30 ቀን ሙከራ",
+        "30-ቀን Standalone ሙከራ": "30-ቀን Standalone ሙከራ",
+        "30-ቀን Standalone ሙከራ ያውርዱ": "30-ቀን Standalone ሙከራ ያውርዱ",
+        "Standalone Licensed ያውርዱ": "Standalone ፈቃድ ያውርዱ",
+        "Standalone ZIP ከWindows SmartScreen ያውርዱ": "Standalone ZIP ከWindows SmartScreen ያውርዱ",
+        "SERVER EDITION": "SERVER EDITION",
+        "Server እና Client": "Server እና Client",
+        "Server Evaluation ያውርዱ": "Server ሙከራ ያውርዱ",
+        "Server Licensed ያውርዱ": "Server ፈቃድ ያውርዱ",
+        "Server Client Setup": "Server Client Setup",
+        "Server Edition ZIP": "Server Edition ZIP",
+        "Gebeya አስተዳደር": "ገበያ አስተዳደር",
+        "AsterIT መሳሪያዎችን ለማዘጋጀት፣ ሰራተኞችን ለማሰልጠን እና መደብርዎን ለተረጋገጠ ጅምር ሊረዳ ይችላል።": "AsterIT መሳሪያዎችን ለማዘጋጀት፣ ሰራተኞችን ለማሰልጠን እና መደብርዎን በተረጋገጠ ጅምር ለማዘጋጀት ሊረዳ ይችላል።",
+        "ASTERPLATFORM ድጋፍ": "ASTERPLATFORM ድጋፍ",
+        "Low": "ዝቅተኛ",
+        "Medium": "መካከለኛ",
+        "High": "ከፍተኛ",
+        "Critical": "አስቸኳይ",
+        "All": "ሁሉም",
+        "New": "አዲስ",
+        "In progress": "በሂደት ላይ",
+        "Resolved": "ተፈትቷል",
+        "Closed": "ተዘግቷል",
+        "Priority": "ቅድሚያ",
+        "JSON ያውርዱ": "JSON ያውርዱ",
+        "JSON Export": "JSON አውጣ",
+        "Clear filters": "ማጣሪያዎችን አጽዳ",
+        "Search": "ፈልግ",
+        "Current issues": "አሁን ያሉ ችግሮች",
+        "Select a course and send your preferred format, timing and learning goals. AsterIT confirms availability and delivery details directly.": "ኮርስ ይምረጡ እና የሚመረጠውን ቅርጸት፣ ጊዜ እና የመማር ግቦች ይላኩ። AsterIT ተገኝነትን እና የማድረስ ዝርዝሮችን በቀጥታ ያረጋግጣል።",
+        "A course registration is not a confirmed seat or payment. Availability, schedule and format are agreed before registration is complete.": "የኮርስ ምዝገባ የተረጋገጠ መቀመጫ ወይም ክፍያ አይደለም። ተገኝነት፣ ጊዜ እና ቅርጸት ምዝገባ ከመጠናቀቁ በፊት ይስማማሉ።",
+        "Choose format": "ቅርጸት ይምረጡ",
+        "Online individual": "የኦንላይን ግለሰብ",
+        "Online team": "የኦንላይን ቡድን",
+        "On-site team": "የቦታ ቡድን",
+        "Submitting opens a prepared email draft. AsterIT confirms availability, schedule and next steps before registration is complete.": "መላክ የተዘጋጀ የኢሜይል ረቂቅ ይከፍታል። AsterIT ተገኝነት፣ ጊዜ እና ቀጣይ እርምጃዎችን ምዝገባ ከመጠናቀቁ በፊት ያረጋግጣል።",
+        "Tell us which AsterIT product or future concept you want to explore.": "የትኛውን የAsterIT ምርት ወይም የመጪ ሀሳብ ማጥናት እንደሚፈልጉ ይንገሩን።",
+        "We confirm current status, availability and the right demonstration or pilot plan.": "የአሁኑን ሁኔታ፣ ተገኝነትን እና ትክክለኛውን ማሳያ ወይም ሙከራ ዕቅድ እናረጋግጣለን።",
+        "Submit your request": "ጥያቄዎን ያስገቡ",
+        "Request a quote": "ዋጋ ይጠይቁ",
+        "AsterIT ይህን መረጃ ጥያቄዬን ለመመለስ እንዲጠቀም እስማማለሁ።": "AsterIT ይህን መረጃ ጥያቄዬን ለመመለስ እንዲጠቀም እስማማለሁ።",
+        "የምዝገባ ፍላጎት ላክ": "የምዝገባ ፍላጎት ላክ",
+        "የምርት ፍላጎት ላክ": "የምርት ፍላጎት ላክ",
+        "የዋጋ ጥያቄ ላክ": "የዋጋ ጥያቄ ላክ",
+        "የደንበኛ ጥያቄ ላክ": "የደንበኛ ጥያቄ ላክ",
+        "Submitting saves a local review copy and opens a prepared email draft. AsterIT receives the request only after you send the email.": "መላክ የአካባቢ ግምገማ ቅጂ ያስቀምጣል እና የተዘጋጀ የኢሜይል ረቂቅ ይከፍታል። AsterIT ጥያቄውን ኢሜይሉ ከላክ በኋላ ብቻ ይቀበላል።",
+        "Submitting opens a prepared email draft. AsterIT confirms availability, schedule and next steps before registration is complete.": "መላክ የተዘጋጀ የኢሜይል ረቂቅ ይከፍታል። AsterIT ተገኝነት፣ ጊዜ እና ቀጣይ እርምጃዎችን ምዝገባ ከመጠናቀቁ በፊት ያረጋግጣል።",
         "The aim is to make technology understandable and useful: clarify the need, choose a realistic scope, implement carefully and keep support available as the work changes.": "ዓላማው ቴክኖሎጂን ለመረዳት ቀላል እና ለመጠቀም ጠቃሚ ማድረግ ነው፤ ፍላጎቱን ማብራራት፣ ተጨባጭ ወሰን መምረጥ፣ በጥንቃቄ መተግበር እና ሥራው ሲቀየር ድጋፍን ማቆየት።",
+        "አማ/EN": "አማ/EN",
+        "EVALUATION & LICENSED": "ሙከራ እና ፈቃድ",
+        "Windows Desktop": "የWindows ዴስክቶፕ",
+        "Android": "አንድሮይድ",
+        "Offline operation": "ከመስመር ውጭ ሥራ",
+        "View platforms": "መድረኮችን ይመልከቱ",
+        "Marketing page": "የግብይት ገጽ",
+        "Evaluation & licensed": "ሙከራ እና ፈቃድ",
+        "Sales": "ሽያጭ",
+        "Inventory": "ክምችት",
+        "Local": "አካባቢያዊ",
+        "PLATFORMS": "መድረኮች",
+        "One business system.": "አንድ የንግድ ስርዓት።",
+        "Two independent platforms.": "ሁለት ገለልተኛ መድረኮች።",
+        "Windows and Android operate independently. Shared server synchronization is not enabled in the current standalone release.": "Windows እና አንድሮይድ በገለልተኝነት ይሰራሉ። የተጋራ ሰርቨር ማስመር በአሁኑ Standalone ስሪት አልነቃም።",
+        "WINDOWS DESKTOP": "የWINDOWS ዴስክቶፕ",
+        "Full workstation": "ሙሉ የስራ ቦታ",
+        "Fast sales register": "ፈጣን የሽያጭ መዝገብ",
+        "Complete inventory": "ሙሉ ክምችት",
+        "Purchases and suppliers": "ግዢዎችና አቅራቢዎች",
+        "Reports and backup": "ሪፖርቶችና መጠባበቂያ",
+        "ANDROID": "አንድሮይድ",
+        "Mobile shop operations": "የሞባይል መደብር ሥራዎች",
+        "Products and stock": "ምርቶችና ክምችት",
+        "Quick sales": "ፈጣን ሽያጭ",
+        "Customers and debts": "ደንበኞችና እዳዎች",
+        "Local backup": "አካባቢያዊ መጠባበቂያ",
+        "DEPLOYMENT TYPE": "የአጠቃቀም አይነት",
+        "Standalone or Server Edition.": "Standalone ወይም Server Edition።",
+        "Choose the right deployment.": "ትክክለኛውን አጠቃቀም ይምረጡ።",
+        "Standalone runs on one workstation. Server Edition connects approved terminals to a central database and reporting server.": "Standalone በአንድ የስራ መሳሪያ ይሰራል። Server Edition የተፈቀዱ ተርሚናሎችን ከማዕከላዊ ዳታቤዝ እና የሪፖርት ሰርቨር ጋር ያገናኛል።",
+        "1 PC or device": "1 የኮምፒዩተር መሳሪያ",
+        "Current standalone installation": "አሁኑ የStandalone መጫኛ",
+        "1 local database": "1 አካባቢያዊ ዳታቤዝ",
+        "Data stays on the installed device": "ውሂብ በተጫነው መሳሪያ ይቆያል",
+        "1 terminal": "1 ተርሚናል",
+        "One active workstation per installation": "በእያንዳንዱ መጫኛ አንድ ንቁ የስራ መሳሪያ",
+        "Server edition": "Server Edition",
+        "Future multi-terminal release": "የወደፊት ባለብዙ ተርሚናል ስሪት",
+        "SOFTWARE DEVELOPMENT PROJECT": "የሶፍትዌር ልማት ፕሮጀክት",
+        "AsterIT-developed desktop and Android business management software for Ethiopian shops, with local-first operations and a clear development status.": "AsterIT ለኢትዮጵያ መደብሮች የተሰራ የዴስክቶፕና አንድሮይድ የንግድ አስተዳደር ሶፍትዌር ነው። አካባቢያዊ ሥራን እና ግልጽ የልማት ሁኔታን ያጣምራል።",
+        "Project overview": "የፕሮጀክት አጠቃላይ እይታ",
+        "Marketing page": "የግብይት ገጽ",
+        "Discuss requirements": "ፍላጎቶችን ይወያዩ",
+        "Local operations.": "አካባቢያዊ ሥራዎች።",
+        "Clear business records.": "ግልጽ የንግድ መዝገቦች።",
+        "The current Windows and Android versions are independent standalone installations. The project aims to bring sales, inventory, purchases, customers and reports into one local shop system.": "አሁኑ የWindows እና አንድሮይድ ስሪቶች ገለልተኛ Standalone መጫኛዎች ናቸው። ዕቅዱ ሽያጭ፣ ክምችት፣ ግዢ፣ ደንበኞች እና ሪፖርቶችን በአንድ አካባቢያዊ ስርዓት ማጣመር ነው።",
+        "Desktop & Android": "ዴስክቶፕ እና አንድሮይድ",
+        "Desktop and Android business management project": "የዴስክቶፕ እና አንድሮይድ የንግድ አስተዳደር ፕሮጀክት",
+        "CURRENT DEVELOPMENT STATUS": "የአሁኑ የልማት ሁኔታ",
+        "Architecture first.": "መዋቅር በመጀመሪያ።",
+        "Release gates remain.": "የመልቀቂያ ምርመራዎች ይቀራሉ።",
+        "Local database architecture": "የአካባቢ ዳታቤዝ መዋቅር",
+        "Core modules": "ዋና ሞጁሎች",
+        "POS, products, inventory, customers and expenses": "POS፣ ምርቶች፣ ክምችት፣ ደንበኞች እና ወጪዎች",
+        "Signed release APK built and verified": "የተፈረመ የAndroid APK ተገንብቷል እና ተረጋግጧል",
+        "Installer compiled; real-device install remains verification": "መጫኛ ተዘጋጅቷል፤ በእውነተኛ መሳሪያ ጫን ገና ማረጋገጥ ያስፈልጋል",
+        "CHALLENGE & SOLUTION": "ፈተና እና መፍትሄ",
+        "Designed for the": "ለ",
+        "work happening offline.": "በመስመር ውጭ የሚከናወኑ ሥራዎች የተነደፈ።",
+        "The challenge": "ፈተናው",
+        "Small shops often need reliable sales and inventory records without constant internet access or an external subscription service.": "አነስተኛ መደብሮች ቀጣይነት ያለው ኢንተርኔት ወይም ውጫዊ የደንበኝነት አገልግሎት ሳይኖር አስተማማኝ የሽያጭ እና ክምችት መዝገቦች ያስፈልጉዋቸዋል።",
+        "Our solution": "የእኛ መፍትሄ",
+        "Key features in the current implementation": "በአሁኑ ትግበራ ያሉ ቀዳሚ ባህሪያት",
+        "First-start language and shop setup": "የመጀመሪያ ቋንቋ እና የመደብር ማዋቀር",
+        "Administrator sign-in": "የአስተዳዳሪ መግቢያ",
+        "Product registration and stock tracking": "ምርት ምዝገባ እና ክምችት ክትትል",
+        "Sales/POS with cash, digital and credit options": "POS ደንበኛ ሽያጭ፣ የጥሬ፣ ዲጂታል እና ክሬዲት አማራጮች",
+        "Inventory adjustments": "የክምችት ማስተካከያ",
+        "Customer and supplier records": "የደንበኛ እና አቅራቢ መዝገቦች",
+        "Purchase receiving and expenses": "ግዢ መቀበል እና ወጪዎች",
+        "PDF and Excel report export paths": "የPDF እና Excel ሪፖርት መላኪያ",
+        "Local backup creation": "አካባቢያዊ መጠባበቂያ መፍጠር",
+        "Standalone and server scope": "Standalone እና Server ወሰን",
+        "Standalone runs on one workstation. The separate Server Edition provides central database storage, approved terminals, heartbeat sync and centralized reporting after installation and terminal approval.": "Standalone በአንድ የስራ መሳሪያ ይሰራል። የተለየው Server Edition ከመጫን እና ተርሚናል ከመፈቀድ በኋላ ማዕከላዊ ዳታቤዝ፣ የተፈቀዱ ተርሚናሎች፣ heartbeat እና ማዕከላዊ ሪፖርት ይሰጣል።",
+        "DEVELOPED PROJECTS": "የተገነቡ ፕሮጀክቶች",
+        "Available locally.": "በአካባቢ ይገኛል።",
+        "Demonstrable now.": "አሁን ሊታይ ይችላል።",
+        "IN DEVELOPMENT": "በልማት ላይ",
+        "Building and refining.": "በመገንባት እና ማሻሻል ላይ።",
+        "Not presented as complete.": "እንደተሟላ አይቀርብም።",
+        "CONCEPTS & PROTOTYPES": "ሀሳቦች እና ፕሮቶታይፖች",
+        "Future directions.": "የመጪ አቅጣጫዎች።",
+        "Clearly labelled as such.": "በግልጽ እንደዚሁ ተለይተዋል።",
+        "Project status describes the current implementation only. No unverified clients, outcomes or usage numbers are claimed.": "የፕሮጀክት ሁኔታ የአሁኑን ትግበራ ብቻ ይገልጻል። ያልተረጋገጡ ደንበኞች፣ ውጤቶች ወይም የአጠቃቀም ቁጥሮች አይጠቀሱም።",
+        "EVALUATION & LICENSED": "ሙከራ እና ፈቃድ",
+        "Local retail software built for Ethiopian shops.": "ለኢትዮጵያ መደብሮች የተሰራ አካባቢያዊ የችርቻሮ ሶፍትዌር።",
+        "Fast POS, product registration, stock control, purchases, customers, payments and reports in one offline-ready system.": "ፈጣን POS፣ ምርት ምዝገባ፣ ክምችት ቁጥጥር፣ ግዢ፣ ደንበኞች፣ ክፍያዎች እና ሪፖርቶች በአንድ ለከመስመር ውጭ የተዘጋጀ ስርዓት።",
+        "Download Cash Register System": "የገንዘብ መዝገብ ስርዓት አውርድ",
+        "LOCAL POS": "አካባቢያዊ POS",
+        "FEATURES": "ባህሪያት",
+        "Everything for the": "ለእያንዳንዱ",
+        "daily shop workflow.": "ዕለታዊ የመደብር ሥራ ሁሉ።",
+        "Fast sales and barcode scanning": "ፈጣን ሽያጭ እና ባርኮድ መቃኘት",
+        "Cash, digital, split and customer payment workflows.": "የጥሬ፣ ዲጂታል፣ የተከፋፈለ እና የደንበኛ ክፍያ ሥራ ፍሰቶች።",
+        "Product and inventory management": "ምርት እና ክምችት አስተዳደር",
+        "Article numbers, barcodes, prices, stock and supplier links.": "የአርቲከል ቁጥሮች፣ ባርኮዶች፣ ዋጋዎች፣ ክምችት እና የአቅራቢ ትስስሮች።",
+        "Purchase imports": "የግዢ ማስገባት",
+        "CSV, Excel, PDF and photographed invoice review.": "CSV፣ Excel፣ PDF እና የተለያዩ የደረሰኝ ፎቶዎች ግምገማ።",
+        "Customer display": "የደንበኛ ማሳያ",
+        "Live purchase, total and payment status on a second screen.": "በሁለተኛ ማሳያ የጉዳይ ግዢ፣ ድምር እና የክፍያ ሁኔታ።",
+        "Reports and backup": "ሪፖርቶች እና መጠባበቂያ",
+        "Sales, expenses, inventory and local data backup.": "ሽያጭ፣ ወጪዎች፣ ክምችት እና አካባቢያዊ ውሂብ መጠባበቂያ።",
+        "Nine-language interface": "በዘጠኝ ቋንቋ በይነገጽ",
+        "English, Swedish, Amharic, Oromo, Tigrinya, Somali, Swahili, Arabic and French.": "እንግሊዝኛ፣ ስዊድንኛ፣ አማርኛ፣ ኦሮምኛ፣ ትግርኛ፣ ሶማሊኛ፣ ስዋሂሊ፣ አረብኛ እና ፈረንሳይኛ።",
+        "DEPLOYMENT": "አጠቃቀም",
+        "1 Windows PC": "1 የWindows ኮምፒዩተር",
+        "Current standalone workstation": "አሁኑ የStandalone የስራ መሳሪያ",
+        "1 local database": "1 አካባቢያዊ ዳታቤዝ",
+        "Shop data remains on the device": "የመደብር ውሂብ በመሳሪያው ይቆያል",
+        "1 active terminal": "1 ንቁ ተርሚናል",
+        "One terminal per installation": "በእያንዳንዱ መጫኛ አንድ ተርሚናል",
+        "Future server": "የመጪ ሰርቨር",
+        "Multiple terminals and central data": "ብዙ ተርሚናሎች እና ማዕከላዊ ውሂብ",
+        "Installation": "መጫኛ",
+        "Download the setup or Evaluation ZIP, run it on the intended Windows device, complete the first-start shop setup and select the interface language. Back up the local database before moving or reinstalling the system.": "Setup ወይም የEvaluation ZIP ያውርዱ፣ በታሰበው የWindows መሳሪያ ያስነሱት፣ የመጀመሪያ የመደብር ማዋቀርን ያጠናቅቁ እና የገጽ ቋንቋውን ይምረጡ። ስርዓቱን ከማንቀሳቀስ ወይም ከመጫን በፊት አካባቢያዊ ዳታቤዙን ያጠባበቁ።",
+        "View setup and versions": "መጫኛና ስሪቶችን ይመልከቱ",
+        "EVALUATION & LICENSED": "ሙከራ እና ፈቃድ",
+        "View platforms": "መድረኮችን ይመልከቱ",
+        "Marketing page": "የግብይት ገጽ",
+        "PLATFORMS": "መድረኮች",
+        "One business system.": "አንድ የንግድ ስርዓት።",
+        "Two independent platforms.": "ሁለት ገለልተኛ መድረኮች።",
+        "DEPLOYMENT TYPE": "የአጠቃቀም አይነት",
+        "Standalone or Server Edition.": "Standalone ወይም Server Edition።",
+        "Choose the right deployment.": "ትክክለኛውን አጠቃቀም ይምረጡ።",
+        "Before installing": "ከመጫን በፊት",
+        "MAIN FEATURES": "ቀዳሚ ባህሪያት",
+        "Built around": "በ",
+        "the daily shop workflow.": "ዕለታዊ የመደብር ሥራ ዙሪያ የተሰራ።",
+        "Cash, digital and credit sales, discounts, receipts and traceable sales history.": "የጥሬ፣ ዲጂታል እና ክሬዲት ሽያጭ፣ ቅናሽ፣ ደረሰኞች እና ሊከታተል የሚችል የሽያጭ ታሪክ።",
+        "Stock balances, low-stock warnings, stock adjustments and movement history.": "የክምችት ቀሪ፣ ዝቅተኛ ክምችት ማስጠንቀቂያዎች፣ ክምችት ማስተካከያ እና እንቅስቃሴ ታሪክ።",
+        "Purchase receipt, supplier records, transport cost and stock updates.": "የግዢ ደረሰኝ፣ የአቅራቢ መዝገቦች፣ የመጓጓዣ ዋጋ እና የክምችት ዝማኔ።",
+        "Rent, transport, staff, maintenance and other operating costs.": "የኪራይ፣ የመጓጓዣ፣ የሰራተኛ፣ የጥገና እና ሌሎች የአሰራር ወጪዎች።",
+        "Sales, payments, inventory, expenses and customer debt summaries.": "ሽያጭ፣ ክፍያዎች፣ ክምችት፣ ወጪዎች እና የደንበኛ እዳ ማጠቃለያዎች።",
+        "LICENSES": "ፈቃዶች",
+        "Choose for growth.": "ለእድገት ይምረጡ።",
+        "One-time local license.": "አንድ ጊዜ የአካባቢ ፈቃድ።",
+        "Final prices and commercial terms are not published until the product has been tested and approved for release.": "የመጨረሻ ዋጋዎችን እና የንግድ ውሎችን ምርቱ ከተሞከረ እና ለመልቀቅ ከጸደቀ በኋላ ብቻ ይለቀቃሉ።",
+        "BASIC": "መሠረታዊ",
+        "Small shops": "አነስተኛ መደብሮች",
+        "Local sales and inventory": "አካባቢያዊ ሽያጭና ክምችት",
+        "Basic customer records": "መሠረታዊ የደንበኛ መዝገቦች",
+        "Single local installation": "አንድ አካባቢያዊ መጫኛ",
+        "STANDARD": "መደበኛ",
+        "Growing shops": "እያደጉ መደብሮች",
+        "Core financial reports": "ዋና የፋይናንስ ሪፖርቶች",
+        "Expanded local backup tools": "የተስፋፉ የአካባቢ መጠባበቂያ መሳሪያዎች",
+        "BUSINESS": "ንግድ",
+        "Advanced reporting": "የላቀ ሪፖርት",
+        "PRODUCT ROADMAP": "የምርት እቅድ",
+        "Every product is labelled with its honest current status.": "እያንዳንዱ ምርት በአሁኑ እውነተኛ ሁኔታ ተለይቶ ይቀርባል።",
+        "Available - 5 free creations": "ይገኛል - 5 ነጻ ፈጠራዎች",
+        "MVP available locally": "MVP በአካባቢ ይገኛል",
+        "Evaluation & licensed": "ሙከራ እና ፈቃድ",
+        "View Product →": "ምርት ይመልከቱ →",
+        "Phase 1 MVP": "ደረጃ 1 MVP",
+        "Database-backed customer, lead, task and reporting foundation.": "በዳታቤዝ የተደገፈ የደንበኛ፣ የሚመራሉ እድሎች፣ ተግባር እና ሪፖርት መሰረት።",
+        "View Aster CRM →": "Aster CRM ይመልከቱ →",
+        "AsterIT AI Website Builder": "AsterIT AI ድረ-ገጽ ገንቢ",
+        "Ten templates, visual editing, bilingual content and browser-local project publishing.": "10 ቴምፕሌቶች፣ የእይታ እርማት፣ የሁለት ቋንቋ ይዘት እና በአሳሽ የአካባቢ ፕሮጀክት ህትመት።",
+        "Open Builder →": "ገንቢውን ይክፈቱ →",
+        "Future concept for guided business-plan drafting.": "የተመራ የንግድ ዕቅድ ጽሁፍ የመጪ ሀሳብ።",
+        "Future concept for drafting structured company profiles.": "የተደረደሩ የኩባንያ መግለጫዎችን የመስራት የመጪ ሀሳብ።",
+        "Potential future service for assisted presentation planning.": "በእገዛ የማቅረቢያ ዕቅድ የሚሰጥ የመጪ አገልግሎት።",
+        "Potential future service for responsible content drafting.": "ተጠያቂ የይዘት ጽሁፍ ለማዘጋጀት የመጪ አገልግሎት።",
+        "Planned assistant for FAQs, service discovery and guided support.": "ለFAQ፣ አገልግሎት ፍለጋ እና የተመራ ድጋፍ የታቀደ ረዳት።",
+        "Planned assistant for explaining course content and answering student questions.": "የኮርስ ይዘት ለማብራራት እና የተማሪ ጥያቄዎችን ለመመለስ የታቀደ ረዳት።",
+        "EVALUATION & LICENSED": "ሙከራ እና ፈቃድ",
+        "Windows Desktop": "የWindows ዴስክቶፕ",
+        "Android": "አንድሮይድ",
+        "Offline operation": "ከመስመር ውጭ ሥራ",
+        "View platforms": "መድረኮችን ይመልከቱ",
+        "Marketing page": "የግብይት ገጽ",
+        "Local retail software built for Ethiopian shops.": "ለኢትዮጵያ መደብሮች የተሰራ አካባቢያዊ የችርቻሮ ሶፍትዌር።",
+        "Fast POS, product registration, stock control, purchases, customers, payments and reports in one offline-ready system.": "ፈጣን POS፣ ምርት ምዝገባ፣ ክምችት ቁጥጥር፣ ግዢዎች፣ ደንበኞች፣ ክፍያዎች እና ሪፖርቶች በአንድ ለከመስመር ውጭ የተዘጋጀ ስርዓት።",
+        "Download Cash Register System": "የገንዘብ መዝገብ ስርዓት አውርድ",
+        "LOCAL POS": "አካባቢያዊ POS",
+        "FEATURES": "ባህሪያት",
+        "Fast sales and barcode scanning": "ፈጣን ሽያጭ እና ባርኮድ መቃኘት",
+        "Cash, digital, split and customer payment workflows.": "የጥሬ፣ ዲጂታል፣ የተከፋፈለ እና የደንበኛ ክፍያ ሥራ ፍሰቶች።",
+        "Product and inventory management": "ምርት እና ክምችት አስተዳደር",
+        "Article numbers, barcodes, prices, stock and supplier links.": "የአርቲከል ቁጥሮች፣ ባርኮዶች፣ ዋጋዎች፣ ክምችት እና የአቅራቢ ትስስሮች።",
+        "Purchase imports": "የግዢ ማስገባት",
+        "CSV, Excel, PDF and photographed invoice review.": "CSV፣ Excel፣ PDF እና የተነሳ ደረሰኝ ፎቶዎች ግምገማ።",
+        "Customer display": "የደንበኛ ማሳያ",
+        "Live purchase, total and payment status on a second screen.": "በሁለተኛ ማሳያ የጉዳይ ግዢ፣ ድምር እና የክፍያ ሁኔታ።",
+        "Sales, expenses, inventory and local data backup.": "ሽያጭ፣ ወጪዎች፣ ክምችት እና አካባቢያዊ ውሂብ መጠባበቂያ።",
+        "Nine-language interface": "በዘጠኝ ቋንቋ በይነገጽ",
+        "English, Swedish, Amharic, Oromo, Tigrinya, Somali, Swahili, Arabic and French.": "እንግሊዝኛ፣ ስዊድንኛ፣ አማርኛ፣ ኦሮምኛ፣ ትግርኛ፣ ሶማሊኛ፣ ስዋሂሊ፣ አረብኛ እና ፈረንሳይኛ።",
+        "DEPLOYMENT": "አጠቃቀም",
+        "1 Windows PC": "1 የWindows ኮምፒዩተር",
+        "Current standalone workstation": "አሁኑ የStandalone የስራ መሳሪያ",
+        "1 local database": "1 አካባቢያዊ ዳታቤዝ",
+        "Shop data remains on the device": "የመደብር ውሂብ በመሳሪያው ይቆያል",
+        "1 active terminal": "1 ንቁ ተርሚናል",
+        "One terminal per installation": "በእያንዳንዱ መጫኛ አንድ ተርሚናል",
+        "Future server": "የመጪ ሰርቨር",
+        "Multiple terminals and central data": "ብዙ ተርሚናሎች እና ማዕከላዊ ውሂብ",
+        "Installation": "መጫኛ",
+        "Download the setup or Evaluation ZIP, run it on the intended Windows device, complete the first-start shop setup and select the interface language.": "Setup ወይም Evaluation ZIP ያውርዱ፣ በታሰበው የWindows መሳሪያ ያስነሱት፣ የመጀመሪያ የመደብር ማዋቀርን ያጠናቅቁ እና የገጽ ቋንቋውን ይምረጡ።",
+        "View setup and versions": "መጫኛና ስሪቶችን ይመልከቱ",
+        "ONLINE TRAINING": "የኦንላይን ስልጠና",
+        "Register for this course": "ለዚህ ኮርስ ይመዝግቡ",
+        "Back to home": "ወደ መነሻ ተመለስ",
+        "What you will learn": "ምን እንደሚማሩ",
+        "Who it is for": "ለማን የተዘጋጀ",
+        "Audience": "ተመልካች ቡድን",
+        "Prerequisites": "ቅድመ መስፈርቶች",
+        "Course level": "የኮርስ ደረጃ",
+        "Course duration": "የኮርስ ቆይታ",
+        "Modules": "ሞጁሎች",
+        "Learning objectives": "የትምህርት ግቦች",
+        "Practical exercises": "ተግባራዊ ልምምዶች",
+        "Artificial Intelligence": "ሰው ሰራሽ አስተውሎት",
+        "Core AI concepts": "ዋና የAI ፅንሰ-ሀሳቦች",
+        "Safe and responsible use": "ደህንነቱ የተጠበቀ እና ኃላፊነት ያለው አጠቃቀም",
+        "Useful business opportunities": "ጠቃሚ የንግድ እድሎች",
+        "Human review and quality": "የሰው ግምገማ እና ጥራት",
+        "Microsoft Intune Essentials": "Microsoft Intune መሰረታዊ",
+        "Microsoft Teams Essentials": "Microsoft Teams መሰረታዊ",
+        "Microsoft Outlook Essentials": "Microsoft Outlook መሰረታዊ",
+        "Microsoft 365 Essentials": "Microsoft 365 መሰረታዊ",
+        "Copilot Essentials": "Copilot መሰረታዊ",
+        "Cybersecurity Awareness": "የሳይበር ደህንነት ግንዛቤ",
+        "Digital Productivity": "ዲጂታል ምርታማነት",
+        "Prompt Engineering": "ፕሮምፕት ንድፍ",
+        "EVALUATION & LICENSED": "ሙከራ እና ፈቃድ",
+        "View platforms": "መድረኮችን ይመልከቱ",
+        "Marketing page": "የግብይት ገጽ",
+        "DEPLOYMENT TYPE": "የአጠቃቀም አይነት",
+        "Standalone or Server Edition.": "Standalone ወይም Server Edition።",
+        "Choose the right deployment.": "ትክክለኛውን አጠቃቀም ይምረጡ።",
+        "Before installing": "ከመጫን በፊት",
+        "Install on the main Windows PC or Android device that will operate the shop.": "መደብሩን የሚያካሂድ ዋናውን የWindows ኮምፒዩተር ወይም አንድሮይድ መሳሪያ ይጫኑ።",
+        "Keep a local backup before moving the system to another device.": "ስርዓቱን ወደ ሌላ መሳሪያ ከማንቀሳቀስ በፊት አካባቢያዊ መጠባበቂያ ያድርጉ።",
+        "Do not copy the SQLite database across several computers while the server edition is not implemented.": "Server Edition ገና ሳይተገበር የSQLite ዳታቤዙን በበርካታ ኮምፒዩተሮች ላይ አይቅዱ።",
+        "MAIN FEATURES": "ቀዳሚ ባህሪያት",
+        "Built around": "በ",
+        "the daily shop workflow.": "ዕለታዊ የመደብር ሥራ ዙሪያ የተሰራ።",
+        "Cash, digital and credit sales, discounts, receipts and traceable sales history.": "የጥሬ፣ ዲጂታል እና ክሬዲት ሽያጭ፣ ቅናሽ፣ ደረሰኞች እና ሊከታተል የሚችል የሽያጭ ታሪክ።",
+        "Stock balances, low-stock warnings, stock adjustments and movement history.": "የክምችት ቀሪ፣ ዝቅተኛ ክምችት ማስጠንቀቂያዎች፣ ክምችት ማስተካከያ እና እንቅስቃሴ ታሪክ።",
+        "Purchase receipt, supplier records, transport cost and stock updates.": "የግዢ ደረሰኝ፣ የአቅራቢ መዝገቦች፣ የመጓጓዣ ዋጋ እና የክምችት ዝማኔ።",
+        "Customer and supplier records": "የደንበኛ እና አቅራቢ መዝገቦች",
+        "Rent, transport, staff, maintenance and other operating costs.": "የኪራይ፣ የመጓጓዣ፣ የሰራተኛ፣ የጥገና እና ሌሎች የአሰራር ወጪዎች።",
+        "Sales, payments, inventory, expenses and customer debt summaries.": "ሽያጭ፣ ክፍያዎች፣ ክምችት፣ ወጪዎች እና የደንበኛ እዳ ማጠቃለያዎች።",
+        "LICENSES": "ፈቃዶች",
+        "Choose for growth.": "ለእድገት ይምረጡ።",
+        "One-time local license.": "አንድ ጊዜ የአካባቢ ፈቃድ።",
+        "Final prices and commercial terms are not published until the product has been tested and approved for release.": "የመጨረሻ ዋጋዎችን እና የንግድ ውሎችን ምርቱ ከተሞከረ እና ለመልቀቅ ከጸደቀ በኋላ ብቻ ይለቀቃሉ።",
+        "BASIC": "መሠረታዊ",
+        "Small shops": "አነስተኛ መደብሮች",
+        "Local sales and inventory": "አካባቢያዊ ሽያጭና ክምችት",
+        "Basic customer records": "መሠረታዊ የደንበኛ መዝገቦች",
+        "STANDARD": "መደበኛ",
+        "Growing shops": "እያደጉ መደብሮች",
+        "Core financial reports": "ዋና የፋይናንስ ሪፖርቶች",
+        "Expanded local backup tools": "የተስፋፉ የአካባቢ መጠባበቂያ መሳሪያዎች",
+        "BUSINESS": "ንግድ",
+        "Advanced reporting": "የላቀ ሪፖርት",
+        "ONLINE TRAINING": "የኦንላይን ስልጠና",
+        "Register for this course": "ለዚህ ኮርስ ይመዝገቡ",
+        "Back to home": "ወደ መነሻ ተመለስ",
+        "What you will learn": "ምን እንደሚማሩ",
+        "Who it is for": "ለማን የተዘጋጀ",
+        "Audience": "ተመልካች ቡድን",
+        "Prerequisites": "ቅድመ መስፈርቶች",
+        "Course level": "የኮርስ ደረጃ",
+        "Course duration": "የኮርስ ቆይታ",
+        "Modules": "ሞጁሎች",
+        "Learning objectives": "የትምህርት ግቦች",
+        "Practical exercises": "ተግባራዊ ልምምዶች",
+        "DEVELOPED PROJECTS": "የተገነቡ ፕሮጀክቶች",
+        "Available locally.": "በአካባቢ ይገኛል።",
+        "Demonstrable now.": "አሁን ሊታይ ይችላል።",
+        "IN DEVELOPMENT": "በልማት ላይ",
+        "Building and refining.": "በመገንባት እና ማሻሻል ላይ።",
+        "Not presented as complete.": "እንደተሟላ አይቀርብም።",
+        "CONCEPTS & PROTOTYPES": "ሀሳቦች እና ፕሮቶታይፖች",
+        "Future directions.": "የመጪ አቅጣጫዎች።",
+        "Clearly labelled as such.": "በግልጽ እንዲህ የተሰየሙ።",
+        "Project status describes the current implementation only. No unverified clients, outcomes or usage numbers are claimed.": "የፕሮጀክት ሁኔታ የአሁኑን ትግበራ ብቻ ይገልጻል። ያልተረጋገጡ ደንበኞች፣ ውጤቶች ወይም የአጠቃቀም ቁጥሮች አይጠቀሱም።",
+        "Microsoft Teams መሰረታዊ": "Microsoft Teams መሰረታዊ",
+        "Microsoft Outlook መሰረታዊ": "Microsoft Outlook መሰረታዊ",
+        "Microsoft Intune መሰረታዊ": "Microsoft Intune መሰረታዊ",
+        "Copilot መሰረታዊ": "Copilot መሰረታዊ",
+        "IT Support Fundamentals": "የIT ድጋፍ መሰረታዊ",
+        "Ticket handling": "የቲኬት አስተዳደር",
+        "Troubleshooting methods": "የችግር መፍታት ዘዴዎች",
+        "Customer communication": "የደንበኛ ግንኙነት",
+        "Escalation and documentation": "ማሳደግ እና ሰነዳዊ መዝገብ",
+        "Aspiring support staff and teams that want consistent service processes.": "የተከታታይ የአገልግሎት ሂደቶችን ለሚፈልጉ አዲስ የድጋፍ ሰራተኞች እና ቡድኖች።",
+        "Phishing awareness": "የፊሺንግ ግንዛቤ",
+        "Safe remote work": "ደህንነቱ የተጠበቀ ርቀት ሥራ",
+        "መሳሪያ and data protection": "መሳሪያ እና የውሂብ ጥበቃ",
+        "Individuals and teams that need practical everyday security habits.": "ተግባራዊ ዕለታዊ የደህንነት ባህሪዎችን የሚፈልጉ ግለሰቦች እና ቡድኖች።",
+        "Digital file organization": "ዲጂታል ፋይል አደረጃጀት",
+        "Online collaboration": "የኦንላይን ትብብር",
+        "Email and calendar workflows": "ኢሜይል እና ቀን መቁጠሪያ ሥራ ፍሰቶች",
+        "Meeting and task routines": "የስብሰባ እና ተግባር ሥርዓቶች",
+        "Email organization": "የኢሜይል አደረጃጀት",
+        "Calendar management": "የቀን መቁጠሪያ አስተዳደር",
+        "Professional communication": "ሙያዊ ግንኙነት",
+        "Microsoft Outlook ሰረታዊ": "Microsoft Outlook መሰረታዊ",
+        "AI Fundamentals": "AI መሰረታዊ",
+        "Prompt Engineering": "ፕሮምፕት ንድፍ",
         "Devices, applications and technical troubleshooting": "መሳሪያዎች፣ መተግበሪያዎችና የቴክኒክ ችግር መፍታት",
         "Setup, collaboration and administration": "ማዋቀር፣ ትብብርና አስተዳደር",
         "Practical IT and digital learning": "ተግባራዊ የITና ዲጂታል ስልጠና",
-        "Verified education and professional biography will be added when the final profile details are confirmed.": "የተረጋገጠ ትምህርትና ሙያዊ ማንነት ዝርዝር ሲረጋገጥ ይጨመራል።"
+        "Verified education and professional biography will be added when the final profile details are confirmed.": "የተረጋገጠ ትምህርትና ሙያዊ ማንነት ዝርዝር ሲረጋገጥ ይጨመራል።",
+        "Svenska": "ስዊድንኛ",
+        "English": "እንግሊዝኛ",
+        "E-post: AsterIT": "ኢሜይል: AsterIT",
+        "Öppna ገበያ Cash Register System": "ገበያ Cash Register System ክፈቱ",
+        "Book Consultation": "ምክክር ይያዙ",
+        "Book Consultation ↗": "ምክክር ይያዙ ↗",
+        "ABOUT ASTERIT": "ስለ AsterIT",
+        "COMING SOON": "በቅርቡ",
+        "More capability.": "ተጨማሪ ችሎታ።",
+        "Opening carefully.": "በጥንቃቄ እየተከፈተ።",
+        "This page or feature is not yet ready for public use. Continue with an available AsterIT service or contact the team for current options.": "ይህ ገጽ ወይም ባህሪ ለሕዝብ ጥቅም ገና አልተዘጋጀም። የሚገኘውን የAsterIT አገልግሎት ይቀጥሉ ወይም የአሁኑን አማራጭ ለመጠየቅ ቡድኑን ያግኙ።",
+        "Return to AsterIT": "ወደ AsterIT ተመለስ",
+        "Discuss a requirement": "ፍላጎትን ይወያዩ",
+        "ASTER CRM · PHASE 1": "ASTER CRM · ደረጃ 1",
+        "Customer work,": "የደንበኛ ሥራ",
+        "organized clearly.": "በግልጽ የተደረደረ።",
+        "A local foundation for customers, leads, tasks and dashboard reporting. Commercial account, AI and payment features require separate configured services.": "የደንበኞች፣ የሚመራሉ እድሎች፣ ተግባራትና የዳሽቦርድ ሪፖርቶች አካባቢያዊ መሰረት። የንግድ መለያ፣ AI እና ክፍያ ባህሪያት በተለየ ሁኔታ መዋቀር ያስፈልጋቸዋል።",
+        "Customer records": "የደንበኛ መዝገቦች",
+        "Lead pipeline": "የእድል ፍሰት",
+        "Tasks": "ተግባራት",
+        "Reports": "ሪፖርቶች",
+        "Create workspace": "የሥራ ቦታ ፍጠር",
+        "Dashboard": "ዳሽቦርድ",
+        "Customers": "ደንበኞች",
+        "Contacts": "ግንኙነቶች",
+        "Leads": "ሚመራሉ እድሎች",
+        "Sales Pipeline": "የሽያጭ ፍሰት",
+        "Marketing": "ግብይት",
+        "Support": "ድጋፍ",
+        "Tasks & Calendar": "ተግባራት እና ቀን መቁጠሪያ",
+        "Products & Quotes": "ምርቶች እና ዋጋ",
+        "Reports & Analytics": "ሪፖርቶች እና ትንተና",
+        "Integrations": "ውህደቶች",
+        "Settings": "ቅንብሮች",
+        "User": "ተጠቃሚ",
+        "Company Administrator": "የኩባንያ አስተዳዳሪ",
+        "WORKSPACE OVERVIEW": "የሥራ ቦታ አጠቃላይ እይታ",
+        "Add customer": "ደንበኛ ጨምር",
+        "ETHIOPIA": "ኢትዮጵያ",
+        "SMART TAXI": "ስማርት ታክሲ",
+        "Offline ready": "ከመስመር ውጭ ዝግጁ",
+        "Taximeter": "ታክሲ መለኪያ",
+        "Trips": "ጉዞዎች",
+        "Payments": "ክፍያዎች",
+        "Tax settings": "የግብር ቅንብሮች",
+        "CURRENT FARE": "አሁን ያለ ክፍያ",
+        "Ready": "ዝግጁ",
+        "Distance": "ርቀት",
+        "Time": "ጊዜ",
+        "Waiting": "መጠበቅ",
+        "Start place": "መነሻ ቦታ",
+        "Destination": "መድረሻ",
+        "Agreed fixed price": "የተስማማበት አንድ ዋጋ",
+        "Use meter": "መለኪያ ተጠቀም",
+        "START TRIP": "ጉዞ ጀምር",
+        "END TRIP": "ጉዞ ጨርስ",
+        "SHOW FARE": "ክፍያ አሳይ",
+        "RECORD PAYMENT": "ክፍያ መዝግብ",
+        "CREATE RECEIPT": "ደረሰኝ ፍጠር",
+        "GPS ready. Outdoor location gives the best result.": "GPS ዝግጁ ነው። ከውጭ ቦታ የተሻለ ውጤት ይሰጣል።",
+        "ROUTE MAP": "የመንገድ ካርታ",
+        "Waiting for GPS": "GPSን በመጠበቅ ላይ",
+        "Start waiting": "መጠበቅ ጀምር",
+        "Estimated time": "የተገመተ ጊዜ",
+        "Estimated fare": "የተገመተ ክፍያ",
+        "TRIP HISTORY": "የጉዞ ታሪክ",
+        "Your trips": "የእርስዎ ጉዞዎች",
+        "Export": "ወደ ውጭ ላክ",
+        "PAYMENT OVERVIEW": "የክፍያ አጠቃላይ እይታ",
+        "DOWNLOAD READY APP": "የሚወረድ መተግበሪያ",
+        "Add expense": "ወጪ ጨምር",
+        "TODAY'S REVENUE": "የዛሬ ገቢ",
+        "Unpaid trips": "ያልተከፈሉ ጉዞዎች",
+        "DRIVER OVERVIEW": "የነጂ አጠቃላይ እይታ",
+        "Today": "ዛሬ",
+        "This week": "የዚህ ሳምንት",
+        "This month": "የዚህ ወር",
+        "Expenses": "ወጪዎች",
+        "Fuel, parking, service, repairs and other vehicle costs.": "ነዳጅ፣ ማቆሚያ፣ አገልግሎት፣ ጥገና እና ሌሎች የተሽከርካሪ ወጪዎች።",
+        "PAYMENT": "ክፍያ",
+        "Payment method": "የክፍያ ዘዴ",
+        "Payment reference": "የክፍያ ማጣቀሻ",
+        "SAVE PAYMENT": "ክፍያ አስቀምጥ",
+        "EXPENSE": "ወጪ",
+        "Category": "ምድብ",
+        "Fuel": "ነዳጅ",
+        "Parking": "ማቆሚያ",
+        "Repair": "ጥገና",
+        "Other": "ሌላ",
+        "Amount": "መጠን",
+        "Note": "ማስታወሻ",
+        "SAVE EXPENSE": "ወጪ አስቀምጥ",
+        "TAX SETTINGS": "የግብር ቅንብሮች",
+        "Start fare": "መነሻ ክፍያ",
+        "Price per km": "በኪሎ ሜትር ክፍያ",
+        "Waiting per minute": "በደቂቃ መጠበቅ",
+        "SAVE SETTINGS": "ቅንብሮችን አስቀምጥ",
+        "ASTERIT AI WEBSITE BUILDER": "የASTERIT AI ድረ-ገጽ ገንቢ",
+        "Create a professional website": "ሙያዊ ድረ-ገጽ ይፍጠሩ",
+        "without code.": "ያለ ኮድ።",
+        "TEMPLATE GALLERY": "የቴምፕሌት ማሳያ",
+        "MY WEBSITES": "የእኔ ድረ-ገጾች",
+        "Saved projects": "የተቀመጡ ፕሮጀክቶች",
+        "Create website": "ድረ-ገጽ ፍጠር",
+        "Saved locally": "በአካባቢ ተቀምጧል",
+        "Tablet": "ታብሌት",
+        "Choose a category and follow guided checks to find the next step.": "ምድብ ይምረጡ እና ቀጣይ እርምጃውን ለማግኘት የተመራ ምርመራዎችን ይከተሉ።",
+        "Choose the affected": "የተጎዳውን",
+        "area.": "አካባቢ ይምረጡ።"
       };
       window.AsterITDirectAmharic = directAmharic;
       document.querySelectorAll("*").forEach((element) => {
@@ -1164,14 +2075,39 @@
         }
       });
     }
+    if (amharic) {
+      const guaranteedMap = window.AsterITDirectAmharic || {};
+      collectTextNodes(document.body).forEach((node) => {
+        const trimmed = node.nodeValue.trim();
+        if (!trimmed) return;
+        if (guaranteedMap[trimmed]) {
+          const leading = node.nodeValue.match(/^(\s*)/)?.[1] || "";
+          const trailing = node.nodeValue.match(/(\s*)$/)?.[1] || "";
+          node.nodeValue = leading + guaranteedMap[trimmed] + trailing;
+        }
+      });
+      document.querySelectorAll("*").forEach((element) => {
+        if (element.children.length) return;
+        const text = element.textContent.trim();
+        if (guaranteedMap[text]) element.textContent = guaranteedMap[text];
+      });
+    }
     document.querySelectorAll("[data-i18n]").forEach((element) => {
       const key = element.dataset.i18n;
       if (translations[key]) element.textContent = amharic ? translations[key] : key;
     });
-    document.querySelectorAll(".language-current").forEach((element) => element.textContent = amharic ? "አማ" : "EN");
-    document.querySelectorAll(".language-next").forEach((element) => element.textContent = amharic ? "EN" : "አማ");
+    const languageLabels = { sv: "SV", fr: "FR", en: "EN", am: "አማ" };
+    const followingLanguage = languageOrder[(languageOrder.indexOf(language) + 1) % languageOrder.length];
+    document.querySelectorAll(".language-current").forEach((element) => element.textContent = languageLabels[language]);
+    document.querySelectorAll(".language-next").forEach((element) => element.textContent = languageLabels[followingLanguage]);
     document.querySelectorAll(".language-toggle").forEach((button) => {
-      button.setAttribute("aria-label", amharic ? "Switch to English" : "ወደ አማርኛ ቀይር");
+      const labels = {
+        sv: "Växla till franska",
+        fr: "Passer à l’anglais",
+        en: "Switch to Amharic",
+        am: "Switch to Swedish"
+      };
+      button.setAttribute("aria-label", labels[language]);
     });
     document.querySelectorAll("input, textarea, select").forEach((field) => {
       field.setCustomValidity("");
@@ -1195,18 +2131,53 @@
         ? "ችግሩን እንፍታ <em>ደረጃ በደረጃ</em>"
         : "Fix the problem <em>step by step.</em>";
     }
-    localStorage.setItem("asterit-language", amharic ? "am" : "en");
+    const fileName = decodeURIComponent(location.pathname.split("/").pop() || "index.html");
+    const documentTitles = {
+      "index.html": {
+        sv: "AsterIT — Tänkbar teknik. Riktiga framsteg.",
+        fr: "AsterIT — Technologie réfléchie. Progrès réels.",
+        en: "AsterIT — Thoughtful technology. Real progress.",
+        am: "AsterIT — ሐሳባዊ ቴክኖሎጂ። ተጨባጭ እድገት።"
+      },
+      "gebeya-smart-shop.html": {
+        sv: "ገበያ Kassaregister | Nedladdningar och licenser",
+        fr: "ገበያ Caisse enregistreuse | Téléchargements et licences",
+        en: "ገበያ Cash Register System | Downloads and licenses",
+        am: "ገበያ የገንዘብ መዝገብ ስርዓት | የማውረድ እና የፈቃድ ገጽ"
+      },
+      "Gebeya-Cash-Register-System-Promo.html": {
+        sv: "ገበያ Kassaregister - reklamfilm",
+        fr: "ገበያ Caisse enregistreuse - présentation publicitaire",
+        en: "ገበያ Cash Register System - reklampresentation",
+        am: "ገበያ የገንዘብ መዝገብ ስርዓት - የማስታወቂያ ቪዲዮ"
+      },
+      "service-it-support.html": {
+        sv: "IT-support och hanterade tjänster | AsterIT",
+        fr: "Support informatique et services gérés | AsterIT",
+        en: "IT Support & Managed Services | AsterIT",
+        am: "የIT ድጋፍና የተዳደረ አገልግሎት | AsterIT"
+      }
+    };
+    if (documentTitles[fileName]) {
+      document.title = documentTitles[fileName][language] || documentTitles[fileName].en;
+    } else if (language === "en") {
+      document.title = originalDocumentTitle;
+    }
+    localStorage.setItem("asterit-language", language);
+    document.dispatchEvent(new CustomEvent("asterit-language-change", {
+      detail: { amharic }
+    }));
   }
 
   window.AsterITSetLanguage = applyLanguage;
 
   let observerScheduled = false;
   const observer = new MutationObserver((mutations) => {
-    if (!amharic || observerScheduled) return;
+    if (observerScheduled) return;
     observerScheduled = true;
     requestAnimationFrame(() => {
       observerScheduled = false;
-      applyLanguage(true);
+      applyLanguage(language);
     });
   });
 
@@ -1234,19 +2205,79 @@
     }
     if (toggle) {
       toggle.style.display = "";
-      toggle.addEventListener("click", () => applyLanguage(!amharic));
+      toggle.addEventListener("click", () => {
+        const next = languageOrder[(languageOrder.indexOf(language) + 1) % languageOrder.length];
+        applyLanguage(next);
+      });
     }
   }
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", () => {
       ensureToggle();
-      applyLanguage(amharic);
+      applyLanguage(language);
       observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+      bindAsterNavigation();
     });
   } else {
     ensureToggle();
-    applyLanguage(amharic);
+    applyLanguage(language);
     observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+    bindAsterNavigation();
+  }
+
+  const prefetchedPages = new Set();
+
+  function prefetchAsterPage(url) {
+    if (!url || prefetchedPages.has(url)) return;
+    prefetchedPages.add(url);
+    fetch(url, { credentials: "same-origin", cache: "force-cache" }).catch(() => {});
+  }
+
+  function bindAsterNavigation() {
+    const toggle = document.querySelector(".menu-toggle");
+    const nav = document.querySelector(".primary-nav");
+    if (!toggle || !nav) return;
+    if (toggle.dataset.asterNavigationBound === "true") return;
+    toggle.dataset.asterNavigationBound = "true";
+
+    document.addEventListener("click", (event) => {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+
+      const toggleTarget = target.closest(".menu-toggle");
+      if (toggleTarget === toggle) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        const open = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!open));
+        nav.classList.toggle("is-open", !open);
+        return;
+      }
+
+      const navLink = target.closest(".primary-nav a");
+      if (navLink && nav.contains(navLink)) {
+        toggle.setAttribute("aria-expanded", "false");
+        nav.classList.remove("is-open");
+      }
+    }, true);
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 760) {
+        toggle.setAttribute("aria-expanded", "false");
+        nav.classList.remove("is-open");
+      }
+    });
+
+    document.addEventListener("pointerover", (event) => {
+      const target = event.target;
+      if (!(target instanceof Element)) return;
+      const link = target.closest('a[href]');
+      if (!link || link.hasAttribute("download") || link.href.startsWith("mailto:") || link.href.startsWith("tel:")) return;
+      const url = new URL(link.href, window.location.href);
+      if (url.origin !== window.location.origin) return;
+      if (!url.pathname.toLowerCase().endsWith(".html")) return;
+      prefetchAsterPage(url.href);
+    }, { passive: true });
   }
 })();
