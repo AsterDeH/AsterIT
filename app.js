@@ -109,9 +109,6 @@ function translatePage(nextLanguage) {
     copy[nextLanguage].metaDescription;
 }
 
-languageButton.addEventListener("click", () => {
-  translatePage(language === "en" ? "am" : "en");
-});
 
 document.querySelector("#year").textContent = new Date().getFullYear();
 
