@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -32,7 +32,7 @@
         </nav>
         <div class="header-actions">
           <button class="language-toggle" type="button" aria-label="Switch language">
-            <span class="language-current">EN</span><span class="language-divider">/</span><span class="language-next">አማ</span>
+            <span class="language-current">AM</span><span class="language-divider">/</span><span>SV</span><span class="language-divider">/</span><span>EN</span>
           </button>
         </div>
       </div>
@@ -250,11 +250,6 @@
           var footerBottom = document.querySelectorAll(".footer-bottom > span");
           if (footerBottom[1]) footerBottom[1].textContent = isAmharic ? "በጥንቃቄ የተሰራ ቴክኖሎጂ። እውነተኛ እድገት።" : "Thoughtful technology. Real progress.";
 
-          var languageCurrent = document.querySelector(".language-current");
-          var languageNext = document.querySelector(".language-next");
-          if (languageCurrent) languageCurrent.textContent = isAmharic ? "አማ" : "EN";
-          if (languageNext) languageNext.textContent = isAmharic ? "EN" : "አማ";
-
           localStorage.setItem("asterit-language", isAmharic ? "am" : "en");
         }
 
@@ -263,13 +258,7 @@
           applyServiceLanguage(isAmharic);
         });
 
-        document.querySelectorAll(".language-toggle").forEach(function (button) {
-          button.addEventListener("click", function () {
-            var isAmharic = localStorage.getItem("asterit-language") === "am";
-            applyServiceLanguage(!isAmharic);
-          });
-        });
       })();
     </script>
-  <script src="language.js?v=language-audit" defer></script></body>
+  <script src="language.js?v=106" defer></script></body>
 </html>
