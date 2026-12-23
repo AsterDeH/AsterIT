@@ -859,7 +859,6 @@
   let language = normalizeLanguage(localStorage.getItem("asterit-language") || document.documentElement.lang);
   let amharic = language === "am";
   let swedish = language === "sv";
-  let french = language === "fr";
 
   const swedishTranslations = {
     "Skip to content": "Hoppa till innehåll",
@@ -1008,9 +1007,7 @@
           ? translations
           : swedish
             ? swedishTranslations
-            : french
-              ? frenchTranslations
-              : null;
+            : null;
         if (activeMap) {
           const direct = window.AsterITDirectAmharic || {};
           const translated = activeMap[original] || (amharic ? direct[original] : null);
@@ -1024,11 +1021,11 @@
   }
 
   function applyLanguage(nextLanguage) {
+    languageApplying = true;
     if (typeof nextLanguage === "boolean") nextLanguage = nextLanguage ? "am" : "en";
     language = normalizeLanguage(nextLanguage);
     amharic = language === "am";
     swedish = language === "sv";
-    french = language === "fr";
     document.documentElement.lang = language;
     document.body.lang = language;
     document.body.classList.toggle("am", amharic);
@@ -1063,9 +1060,7 @@
         ? translations
         : swedish
           ? swedishTranslations
-          : french
-            ? frenchTranslations
-            : null;
+          : null;
       if (activeMap && activeMap[trimmed]) {
         const leading = node.nodeValue.match(/^(\s*)/)?.[1] || "";
         const trailing = node.nodeValue.match(/(\s*)$/)?.[1] || "";
@@ -1085,9 +1080,7 @@
         ? translations
         : swedish
           ? swedishTranslations
-          : french
-            ? frenchTranslations
-            : null;
+          : null;
       if (activeMap && activeMap[text]) {
         element.textContent = activeMap[text];
       } else {
@@ -2098,9 +2091,14 @@
     });
     const followingLanguage = languageOrder[(languageOrder.indexOf(language) + 1) % languageOrder.length];
     document.querySelectorAll(".language-toggle, #language-toggle, .taxi-language").forEach((button) => {
-      button.innerHTML =
-        '<span class="language-current">AM</span><span class="language-divider">/</span><span>SV</span><span class="language-divider">/</span><span>EN</span>';
-      button.title = "Switch language: AM / SV / EN";
+      if (!button.querySelector('[data-language-option="am"]')) {
+        button.innerHTML =
+          '<span class="language-option" data-language-option="am">AM</span><span class="language-divider">/</span><span class="language-option" data-language-option="sv">SV</span><span class="language-divider">/</span><span class="language-option" data-language-option="en">EN</span>';
+      }
+      button.title = "Language: AM / SV / EN";
+      button.querySelectorAll("[data-language-option]").forEach((option) => {
+        option.classList.toggle("is-active", option.dataset.languageOption === language);
+      });
       const labels = {
         am: "Switch to Swedish",
         sv: "Switch to English",
@@ -2166,24 +2164,31 @@
     document.dispatchEvent(new CustomEvent("asterit-language-change", {
       detail: { amharic, language }
     }));
+    languageApplying = false;
   }
 
   window.AsterITSetLanguage = applyLanguage;
 
   let observerScheduled = false;
+  let languageApplying = false;
   const observer = new MutationObserver((mutations) => {
+    if (languageApplying) return;
+    const onlyLanguageUiMutations = mutations.every((mutation) =>
+      mutation.target instanceof Element &&
+      Boolean(mutation.target.closest(".language-toggle, #language-toggle, .taxi-language"))
+    );
+    if (onlyLanguageUiMutations) return;
     if (observerScheduled) return;
     observerScheduled = true;
     requestAnimationFrame(() => {
       observerScheduled = false;
-      applyLanguage(language);
+      window.setTimeout(() => applyLanguage(language), 120);
     });
   });
 
   function ensureToggle() {
-    let toggle = document.querySelector(".language-toggle") ||
-      document.querySelector("#language-toggle") ||
-      document.querySelector(".taxi-language");
+    let toggles = Array.from(document.querySelectorAll(".language-toggle, #language-toggle, .taxi-language"));
+    let toggle = toggles[0];
     if (!toggle) {
       const actions = document.querySelector(".header-actions");
       if (actions) {
@@ -2191,43 +2196,40 @@
         toggle.type = "button";
         toggle.className = "language-toggle";
         toggle.setAttribute("aria-label", "Switch language");
-        toggle.innerHTML =
-          '<span class="language-current">AM</span><span class="language-divider">/</span><span>SV</span><span class="language-divider">/</span><span>EN</span>';
         actions.prepend(toggle);
       } else {
         toggle = document.createElement("button");
         toggle.type = "button";
         toggle.className = "language-toggle is-floating";
         toggle.setAttribute("aria-label", "Switch language");
-        toggle.innerHTML =
-          '<span class="language-current">AM</span><span class="language-divider">/</span><span>SV</span><span class="language-divider">/</span><span>EN</span>';
         document.body.prepend(toggle);
       }
+      toggles = [toggle];
     }
-    if (toggle) {
+    toggles.forEach((toggle) => {
       toggle.style.display = "";
       if (toggle.dataset.asterLanguageBound === "true") return;
       toggle.dataset.asterLanguageBound = "true";
       toggle.addEventListener("click", (event) => {
         event.preventDefault();
         event.stopImmediatePropagation();
-        const next = languageOrder[(languageOrder.indexOf(language) + 1) % languageOrder.length];
-        applyLanguage(next);
+        const option = event.target.closest("[data-language-option]");
+        if (option) {
+          applyLanguage(option.dataset.languageOption);
+        }
       }, true);
-    }
+    });
   }
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", () => {
       ensureToggle();
       applyLanguage(language);
-      observer.observe(document.body, { childList: true, subtree: true, characterData: true });
       bindAsterNavigation();
     });
   } else {
     ensureToggle();
     applyLanguage(language);
-    observer.observe(document.body, { childList: true, subtree: true, characterData: true });
     bindAsterNavigation();
   }
 
