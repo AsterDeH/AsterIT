@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="sv" id="htmlRoot">
 <head>
 <meta charset="UTF-8">
@@ -32,16 +32,15 @@ body.light{
 html{scroll-behavior:smooth}
 body{font-family:var(--body);background:var(--bg);color:var(--ink);min-height:100vh;transition:background var(--tr),color var(--tr);-webkit-text-size-adjust:100%}
 .top-controls{position:fixed;top:.75rem;right:.75rem;z-index:1000;display:flex;align-items:center;gap:.5rem;}
-.asterit-header{position:fixed;top:0;left:0;right:0;z-index:998;height:76px;display:flex;align-items:center;padding:0 300px 0 24px;border-bottom:1px solid #E4E9EC;background:rgba(255,255,255,.97);box-shadow:0 2px 16px rgba(16,28,44,.04);backdrop-filter:blur(14px);transition:background var(--tr)}
-body.light .asterit-header{background:rgba(255,255,255,.97)}
-.asterit-brand{display:inline-flex;align-items:center;text-decoration:none;flex-shrink:0}
-.asterit-brand img{display:block;width:180px;height:44px;object-fit:contain}
-.asterit-nav{display:flex;align-items:center;gap:12px;margin-left:auto}
-.asterit-nav a{position:relative;padding:.55rem 0;border-radius:0;color:#586575;font-family:var(--body);font-size:13px;font-weight:400;text-decoration:none;white-space:nowrap}
-.asterit-nav a::after{position:absolute;content:"";height:2px;left:0;right:100%;bottom:-7px;background:#167A69;transition:right .2s ease}
-.asterit-nav a:hover,.asterit-nav a.is-active{color:#101C2C}
-.asterit-nav a:hover::after,.asterit-nav a.is-active::after{right:0}
-.header-book{display:inline-flex;align-items:center;justify-content:center;min-height:38px;margin-left:18px;padding:0 14px;border-radius:5px;background:#101C2C;color:#fff;font-size:13px;font-weight:400;text-decoration:none;white-space:nowrap}
+.asterit-header{position:fixed;top:0;left:0;right:0;z-index:998;height:64px;display:flex;align-items:center;padding:0 12.5rem 0 1.25rem;border-bottom:1px solid var(--border);background:rgba(13,27,42,.96);backdrop-filter:blur(14px);transition:background var(--tr)}
+body.light .asterit-header{background:rgba(240,245,251,.96)}
+.asterit-brand{display:inline-flex;align-items:center;gap:.55rem;color:var(--ink);font-family:var(--heading);font-size:1rem;font-weight:800;text-decoration:none}
+.asterit-brand-mark{width:28px;height:28px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px;padding:5px;border-radius:8px;background:rgba(20,184,166,.14)}
+.asterit-brand-mark i{display:block;border-radius:3px;background:var(--teal)}
+.asterit-brand-mark i:nth-child(2){background:var(--blue)}
+.asterit-nav{display:flex;align-items:center;gap:.2rem;margin-left:auto}
+.asterit-nav a{padding:.55rem .65rem;border-radius:7px;color:var(--ink2);font-size:.72rem;font-weight:700;text-decoration:none;white-space:nowrap}
+.asterit-nav a:hover,.asterit-nav a.is-active{background:var(--bg3);color:var(--ink)}
 .asterit-footer{border-top:1px solid var(--border);background:var(--bg2);padding:1.25rem 1rem;text-align:center;color:var(--ink2);font-size:.72rem}
 .asterit-footer a{color:var(--ink);font-weight:700;text-decoration:none}
 .amharic-view{max-width:1100px;margin:0 auto;padding:2rem 1rem 4rem}
@@ -58,14 +57,14 @@ body.light .asterit-header{background:rgba(255,255,255,.97)}
 .theme-toggle .tt{position:absolute;top:calc(100% + .5rem);right:0;background:var(--bg3);color:var(--ink);font-size:.7rem;font-weight:600;padding:.28rem .65rem;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s;border:1px solid var(--border2);font-family:var(--body);}
 .theme-toggle:hover .tt{opacity:1}
 .lang-switcher{display:flex;gap:.2rem;background:var(--bg2);border:1px solid var(--border2);border-radius:999px;padding:.22rem .28rem;box-shadow:0 3px 12px var(--shadow);transition:background var(--tr),border-color var(--tr);}
-.lang-btn{display:flex;align-items:center;gap:.18rem;padding:.22rem .45rem;border-radius:999px;font-size:13px;font-weight:400;border:none;cursor:pointer;background:transparent;color:var(--ink2);transition:all .2s;font-family:var(--body);}
+.lang-btn{display:flex;align-items:center;gap:.18rem;padding:.22rem .45rem;border-radius:999px;font-size:.65rem;font-weight:700;border:none;cursor:pointer;background:transparent;color:var(--ink2);transition:all .2s;font-family:var(--body);}
 .lang-btn:hover{background:var(--bg3);color:var(--ink)}
 .lang-btn.active{background:var(--blue);color:#fff;box-shadow:0 2px 8px rgba(59,130,246,0.4)}
 .lang-flag{font-size:.78rem}
 .lang-text{display:inline}
 .hero{background:linear-gradient(160deg,var(--bg2),var(--bg3));border-bottom:1px solid var(--border2);padding:4.5rem 1rem 2rem;text-align:center;position:relative;overflow:hidden;}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 50% at 50% 0%,rgba(59,130,246,0.1),transparent);pointer-events:none}
-.hero-badge{display:inline-flex;align-items:center;gap:.4rem;background:rgba(59,130,246,0.14);border:1px solid rgba(59,130,246,.3);border-radius:999px;padding:.28rem .85rem;font-size:11px;font-weight:400;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:1rem;}
+.hero-badge{display:inline-flex;align-items:center;gap:.4rem;background:rgba(59,130,246,0.14);border:1px solid rgba(59,130,246,.3);border-radius:999px;padding:.28rem .85rem;font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:1rem;}
 .hero h1{font-family:var(--heading);font-size:clamp(1.6rem,5vw,3.2rem);font-weight:800;line-height:1.1;margin-bottom:.5rem}
 .hero h1 em{font-style:normal;background:linear-gradient(135deg,var(--blue),var(--teal));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .hero-sub{font-size:.9rem;color:var(--ink2);max-width:520px;margin:0 auto 1.5rem;line-height:1.5}
@@ -93,8 +92,6 @@ body.light .asterit-header{background:rgba(255,255,255,.97)}
 body.light .sticky-nav{background:rgba(240,245,251,.94)}
 .nav-btn{display:flex;align-items:center;gap:.3rem;padding:.28rem .65rem;border-radius:7px;font-size:.72rem;font-weight:600;border:1px solid var(--border);background:transparent;color:var(--ink2);cursor:pointer;text-decoration:none;transition:all .2s;white-space:nowrap;flex-shrink:0;touch-action:manipulation;}
 .nav-btn:hover{background:var(--bg3);color:var(--ink)}
-.nav-btn{font-size:12px;font-weight:400}
-.cat-pill{font-size:12px;font-weight:400}
 .main{max-width:1100px;margin:0 auto;padding:2rem 1rem 5rem}
 .cat-section{margin-bottom:3rem;scroll-margin-top:68px}
 .cat-header{display:flex;align-items:center;gap:.75rem;margin-bottom:1.1rem;padding-bottom:.75rem;border-bottom:2px solid var(--border2);flex-wrap:wrap;}
@@ -140,36 +137,12 @@ body.light .sticky-nav{background:rgba(240,245,251,.94)}
 .cat-windows .cat-icon{background:rgba(245,158,11,0.14);color:var(--amber)}.cat-windows .cat-header h2{color:var(--amber)}.cat-windows .subcat-card.open{border-color:rgba(245,158,11,0.3)}.cat-windows .subcat-card.open .subcat-head{background:rgba(245,158,11,0.08)}.pill-windows{background:rgba(245,158,11,0.14);border-color:rgba(245,158,11,0.3);color:var(--amber)}.nav-btn.act-windows{background:rgba(245,158,11,0.14);border-color:rgba(245,158,11,0.4);color:var(--amber)}
 .cat-network .cat-icon{background:rgba(34,197,94,0.14);color:var(--green)}.cat-network .cat-header h2{color:var(--green)}.cat-network .subcat-card.open{border-color:rgba(34,197,94,0.3)}.cat-network .subcat-card.open .subcat-head{background:rgba(34,197,94,0.08)}.pill-network{background:rgba(34,197,94,0.14);border-color:rgba(34,197,94,0.3);color:var(--green)}.nav-btn.act-network{background:rgba(34,197,94,0.14);border-color:rgba(34,197,94,0.4);color:var(--green)}
 .cat-printer .cat-icon{background:rgba(239,68,68,0.14);color:var(--red)}.cat-printer .cat-header h2{color:var(--red)}.cat-printer .subcat-card.open{border-color:rgba(239,68,68,0.3)}.cat-printer .subcat-card.open .subcat-head{background:rgba(239,68,68,0.08)}.pill-printer{background:rgba(239,68,68,0.14);border-color:rgba(239,68,68,0.3);color:var(--red)}.nav-btn.act-printer{background:rgba(239,68,68,0.14);border-color:rgba(239,68,68,0.4);color:var(--red)}
-/* AsterIT light content area below the dark header and hero */
-body{background:#F5F7F6!important}
-.sticky-nav{background:rgba(255,255,255,.96)!important;border-bottom:1px solid #DDE7E2!important}
-body.light .sticky-nav{background:rgba(255,255,255,.96)!important}
-.nav-btn{border-color:#DFE7E3!important;background:#FFFFFF!important;color:#536174!important}
-.nav-btn:hover{background:#EDF6F1;color:#101C2C}
-#searchInput{background:#FFFFFF!important;border-color:#DFE7E3!important;color:#101C2C!important}
-#searchInput::placeholder{color:#7B8E84}
-.main{background:#F5F7F6!important;color:#101C2C!important}
-.cat-header{border-bottom:2px solid #DDE7E2}
-.cat-badge,.subcat-count{background:#EDF3EF;color:#66786F;border-color:#DDE7E2}
-.subcat-card,.problem-card{background:#FFFFFF!important;border-color:#DFE7E3!important;box-shadow:0 6px 18px rgba(16,28,44,.06)!important}
-.subcat-card:hover,.problem-card:hover{box-shadow:0 10px 24px rgba(16,28,44,.10)}
-.subcat-head{color:#101C2C}
-.subcat-name,.problem-title{color:#101C2C}
-.subcat-chevron,.prob-chevron{color:#7B8E84}
-.subcat-body-inner{border-top:1px solid #EDF1EF}
-.problem-body-inner{border-top:1px solid #EDF1EF}
-.solutions-label{color:#167A69}
-.solutions-list li{color:#536174}
-.solutions-list li::before{background:#EAF6EF;color:#167A69}
-#searchCount,#noResults{color:#7B8E84}
 /* ── MOBILE RESPONSIVE ── */
 @media(max-width:768px){
   .top-controls{top:.6rem;right:.6rem;gap:.4rem}
   .theme-toggle{width:2.1rem;height:2.1rem;font-size:.85rem}
   .hero{padding:7rem .85rem 1.75rem}
-  .asterit-header{height:68px;padding:0 7.5rem 0 16px}
-  .asterit-brand img{width:150px;height:36px}
-  .header-book{display:none}
+  .asterit-header{padding-right:7.5rem}
   .asterit-nav a{display:none}
   .hero h1{font-size:clamp(1.45rem,5vw,2rem)}
   .hero-sub{font-size:.85rem}
@@ -244,43 +217,6 @@ body{
   padding-left:env(safe-area-inset-left, 0);
   padding-right:env(safe-area-inset-right, 0);
 }
-
-/* Unified main-header typography */
-.asterit-nav a,
-.header-book,
-.lang-btn,
-.lang-btn .lang-text,
-.lang-btn .lang-flag,
-.top-controls button,
-.top-controls a {
-  font-family: var(--body) !important;
-  font-size: 13px !important;
-  font-weight: 400 !important;
-}
-.nav-btn,
-.cat-pill {
-  font-family: var(--body) !important;
-  font-size: 12px !important;
-  font-weight: 400 !important;
-}
-.hero-badge {
-  font-size: 13px !important;
-  font-weight: 400 !important;
-}
-body p,
-body li,
-body dd {
-  font-size:18px !important;
-  line-height:1.65 !important;
-}
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  zoom:1.2;
-}
 @media(max-width:480px){
   .top-controls{
     top:max(.5rem, env(safe-area-inset-top, .5rem));
@@ -310,18 +246,15 @@ window.showSwishQR = function(elId, url, number) {
 <body>
 <header class="asterit-header">
   <a class="asterit-brand" href="index.html" aria-label="AsterIT homepage">
-    <img src="asterit-logo.png" alt="AsterIT">
+    <span class="asterit-brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span>asterIT</span>
   </a>
   <nav class="asterit-nav" aria-label="AsterIT navigation">
     <a href="services.html">Services</a>
     <a class="is-active" href="service-it-support.html">IT Support</a>
     <a href="training.html">Training</a>
     <a href="resources.html">Resources</a>
-    <a href="portfolio.html">Our Work</a>
-    <a href="gebeya-smart-shop.html">ገበያ CRS</a>
-    <a href="about.html">About</a>
   </nav>
-  <a class="header-book" href="book.html">Book Consultation ↗</a>
 </header>
 <!-- TOP CONTROLS -->
 <div class="top-controls">
@@ -694,146 +627,6 @@ const i18n = {
 };
 let currentLang = 'en';
 
-const contentTranslations = {
-  subcat: {
-    "Anslutning och installation": {"en":"Connection and installation","fr":"Connexion et installation","am":"ግንኙነት እና መጫን"},
-    "Batteri och laddning": {"en":"Battery and charging","fr":"Batterie et recharge","am":"ባትሪ እና መሙላት"},
-    "Bild och skärm": {"en":"Display and screen","fr":"Affichage et écran","am":"ምስል እና ማያ"},
-    "Drivrutiner och enheter": {"en":"Drivers and devices","fr":"Pilotes et appareils","am":"አድራሻዎች እና መሳሪያዎች"},
-    "Inloggning och MFA": {"en":"Sign-in and MFA","fr":"Connexion et MFA","am":"መግቢያ እና MFA"},
-    "Internet och webbläsare": {"en":"Internet and browser","fr":"Internet et navigateur","am":"ኢንተርኔት እና አሳሽ"},
-    "Kamera och videomöten": {"en":"Camera and video meetings","fr":"Caméra et visioconférences","am":"ካሜራ እና ቪዲዮ ስብሰባ"},
-    "Ljud och mikrofon": {"en":"Sound and microphone","fr":"Son et microphone","am":"ድምጽ እና ማይክሮፎን"},
-    "Microsoft Teams": {"en":"Microsoft Teams","fr":"Microsoft Teams","am":"Microsoft Teams"},
-    "Nätverkskonfiguration": {"en":"Network configuration","fr":"Configuration réseau","am":"አውታረ መረብ ቅንብር"},
-    "OneDrive": {"en":"OneDrive","fr":"OneDrive","am":"OneDrive"},
-    "Outlook och e-post": {"en":"Outlook and email","fr":"Outlook et messagerie","am":"Outlook እና ኢሜይል"},
-    "Skrivardrivrutiner": {"en":"Printer drivers","fr":"Pilotes d'imprimante","am":"የአታሚ አድራሻዎች"},
-    "Start och prestanda": {"en":"Startup and performance","fr":"Démarrage et performances","am":"ማስጀመር እና አፈጻጸም"},
-    "Säkerhet och behörigheter": {"en":"Security and permissions","fr":"Sécurité et autorisations","am":"ደህንነት እና ፍቃዶች"},
-    "Säkerhet och konto": {"en":"Security and account","fr":"Sécurité et compte","am":"ደህንነት እና መለያ"},
-    "Uppdateringar och inställningar": {"en":"Updates and settings","fr":"Mises à jour et paramètres","am":"ዝማኔዎች እና ቅንብሮች"},
-    "Utskriftskvalitet": {"en":"Print quality","fr":"Qualité d'impression","am":"የህትመት ጥራት"},
-    "Wifi-anslutning": {"en":"Wi-Fi connection","fr":"Connexion Wi-Fi","am":"የWi-Fi ግንኙነት"}
-  },
-  problem: {
-    "Aktivitetsfältet fungerar inte":{"en":"Taskbar does not work","fr":"La barre des tâches ne fonctionne pas","am":"የሥራ አሞሌው አይሰራም"},
-    "Batteriet laddas inte":{"en":"Battery does not charge","fr":"La batterie ne charge pas","am":"ባትሪው አይሞላም"},
-    "Batteriet tar slut snabbt":{"en":"Battery drains quickly","fr":"La batterie se vide rapidement","am":"ባትሪው በፍጥነት ይሟጠራል"},
-    "Bluetooth fungerar inte":{"en":"Bluetooth does not work","fr":"Le Bluetooth ne fonctionne pas","am":"Bluetooth አይሰራም"},
-    "Blåskärm (BSOD)":{"en":"Blue screen (BSOD)","fr":"Écran bleu (BSOD)","am":"ሰማያዊ ስክሪን (BSOD)"},
-    "Datorn blir mycket varm":{"en":"Computer becomes very hot","fr":"L'ordinateur devient très chaud","am":"ኮምፒዩተሩ እጅግ ይሞቃል"},
-    "Datorn fryser/hänger sig":{"en":"Computer freezes","fr":"L'ordinateur se bloque","am":"ኮምፒዩተሩ ይቆማል"},
-    "Datorn startar inte":{"en":"Computer does not start","fr":"L'ordinateur ne démarre pas","am":"ኮምፒዩተሩ አይጀምርም"},
-    "Datorn startar långsamt":{"en":"Computer starts slowly","fr":"L'ordinateur démarre lentement","am":"ኮምፒዩተሩ በዝግታ ይጀምራል"},
-    "Datorn stänger av sig":{"en":"Computer shuts down by itself","fr":"L'ordinateur s'éteint tout seul","am":"ኮምፒዩተሩ በራሱ ይጠፋል"},
-    "Datorn är långsam":{"en":"Computer is slow","fr":"L'ordinateur est lent","am":"ኮምፒዩተሩ ዝግታ ነው"},
-    "Drivrutin saknas eller fungerar inte":{"en":"Driver missing or not working","fr":"Pilote absent ou défaillant","am":"አድራሻ የለም ወይም አይሰራም"},
-    "Dålig utskriftskvalitet":{"en":"Poor print quality","fr":"Mauvaise qualité d'impression","am":"የህትመት ጥራት ደካማ ነው"},
-    "Extern skärm fungerar inte":{"en":"External monitor does not work","fr":"L'écran externe ne fonctionne pas","am":"ውጫዊ ማያ አይሰራም"},
-    "Fel färger skrivs ut":{"en":"Wrong colors print","fr":"Mauvaises couleurs à l'impression","am":"ትክክል ያልሆኑ ቀለሞች ይታተሙ"},
-    "Filer saknas i OneDrive":{"en":"Files missing in OneDrive","fr":"Fichiers manquants dans OneDrive","am":"ፋይሎች በOneDrive ውስጥ የሉም"},
-    "Glömt lösenord":{"en":"Forgotten password","fr":"Mot de passe oublié","am":"የይለፍ ቃል ረስቻለሁ"},
-    "Ingen bild på skärmen":{"en":"No picture on the screen","fr":"Aucune image à l'écran","am":"ማያ ላይ ምስል የለም"},
-    "Inget ljud":{"en":"No sound","fr":"Pas de son","am":"ድምጽ የለም"},
-    "IP-adresskonflikter":{"en":"IP address conflicts","fr":"Conflits d'adresse IP","am":"የIP አድራሻ ግጭት"},
-    "Kamera fungerar inte i Teams":{"en":"Camera does not work in Teams","fr":"La caméra ne fonctionne pas dans Teams","am":"ካሜራ በTeams አይሰራም"},
-    "Kan inte ansluta till Wifi":{"en":"Cannot connect to Wi-Fi","fr":"Impossible de se connecter au Wi-Fi","am":"ከWi-Fi ጋር መገናኘት አይቻልም"},
-    "Kan inte installera program":{"en":"Cannot install applications","fr":"Impossible d'installer des applications","am":"ፕሮግራም መጫን አይቻልም"},
-    "Kan inte logga in":{"en":"Cannot sign in","fr":"Impossible de se connecter","am":"መግባት አይቻልም"},
-    "Kan inte logga in på Office 365":{"en":"Cannot sign in to Office 365","fr":"Impossible de se connecter à Office 365","am":"በOffice 365 መግባት አይቻልም"},
-    "Kan inte nå delade mappar":{"en":"Cannot access shared folders","fr":"Impossible d'accéder aux dossiers partagés","am":"የተጋሩ ፎልደሮችን መድረስ አይቻልም"},
-    "Kan inte skicka eller ta emot e-post":{"en":"Cannot send or receive email","fr":"Impossible d'envoyer ou recevoir des e-mails","am":"ኢሜይል መላክ ወይም መቀበል አይቻልም"},
-    "Kan inte skriva ut":{"en":"Cannot print","fr":"Impossible d'imprimer","am":"ማተም አይቻልም"},
-    "Ljusstyrkan fungerar inte":{"en":"Brightness control does not work","fr":"Le réglage de luminosité ne fonctionne pas","am":"የብርሃን መቆጣጠሪያ አይሰራም"},
-    "MFA-kod fungerar inte":{"en":"MFA code does not work","fr":"Le code MFA ne fonctionne pas","am":"የMFA ኮድ አይሰራም"},
-    "Mikrofon fungerar inte":{"en":"Microphone does not work","fr":"Le microphone ne fonctionne pas","am":"ማይክሮፎን አይሰራም"},
-    "Mikrofon fungerar inte i Teams":{"en":"Microphone does not work in Teams","fr":"Le microphone ne fonctionne pas dans Teams","am":"በTeams ላይ ማይክሮፎን አይሰራም"},
-    "Nätverkskort fungerar inte":{"en":"Network adapter does not work","fr":"La carte réseau ne fonctionne pas","am":"አውታረ መረብ ካርድ አይሰራም"},
-    "Nätverksskrivare fungerar inte":{"en":"Network printer does not work","fr":"L'imprimante réseau ne fonctionne pas","am":"አውታረ መረብ አታሚ አይሰራም"},
-    "OneDrive synkroniserar inte":{"en":"OneDrive does not sync","fr":"OneDrive ne se synchronise pas","am":"OneDrive አይስማማም"},
-    "Outlook kraschar":{"en":"Outlook crashes","fr":"Outlook plante","am":"Outlook ይሰናከላል"},
-    "Outlook startar inte":{"en":"Outlook does not start","fr":"Outlook ne démarre pas","am":"Outlook አይጀምርም"},
-    "Papper fastnar":{"en":"Paper jam","fr":"Bourrage papier","am":"ወረቀት ይጠማጠማል"},
-    "Problem med flera skärmar":{"en":"Multiple monitor problems","fr":"Problèmes avec plusieurs écrans","am":"የበርካታ ማያዎች ችግር"},
-    "Problem med kamera i Teams":{"en":"Camera problems in Teams","fr":"Problèmes de caméra dans Teams","am":"በTeams ውስጥ የካሜራ ችግር"},
-    "Skrivardrivrutin saknas":{"en":"Printer driver missing","fr":"Pilote d'imprimante absent","am":"የአታሚ አድራሻ የለም"},
-    "Skrivaren hittas inte":{"en":"Printer not found","fr":"Imprimante introuvable","am":"አታሚው አይታይም"},
-    "Skrivaren offline":{"en":"Printer offline","fr":"Imprimante hors ligne","am":"አታሚው ከመስመር ውጭ ነው"},
-    "Skärmen flimrar":{"en":"Screen flickers","fr":"L'écran scintille","am":"ማያው ይነዝራል"},
-    "Start-menyn fungerar inte":{"en":"Start menu does not work","fr":"Le menu Démarrer ne fonctionne pas","am":"የመጀመሪያ ምናሌ አይሰራም"},
-    "Svart skärm":{"en":"Black screen","fr":"Écran noir","am":"ጥቁር ማያ"},
-    "Teams startar inte":{"en":"Teams does not start","fr":"Teams ne démarre pas","am":"Teams አይጀምርም"},
-    "UAC-prompt visas hela tiden":{"en":"UAC prompt appears constantly","fr":"Invite UAC affichée constamment","am":"የUAC ጥያቄ በማንኛውም ጊዜ ይታያል"},
-    "USB-enhet känns inte igen":{"en":"USB device not recognized","fr":"Périphérique USB non reconnu","am":"የUSB መሳሪያ አይታወቅም"},
-    "Utskriftskön fastnar":{"en":"Print queue stuck","fr":"File d'attente d'impression bloquée","am":"የህትመት ወረፋ ይቆማል"},
-    "VPN fungerar inte":{"en":"VPN does not work","fr":"Le VPN ne fonctionne pas","am":"VPN አይሰራም"},
-    "Webbkameran fungerar inte":{"en":"Web camera does not work","fr":"La caméra Web ne fonctionne pas","am":"የድር ካሜራ አይሰራም"},
-    "Webbläsaren kraschar":{"en":"Browser crashes","fr":"Le navigateur plante","am":"አሳሹ ይሰናከላል"},
-    "Webbsidor laddas inte":{"en":"Web pages do not load","fr":"Les pages Web ne se chargent pas","am":"ድረ ገጾች አይከፈቱም"},
-    "Wifi kopplar från och till":{"en":"Wi-Fi disconnects repeatedly","fr":"Le Wi-Fi se déconnecte souvent","am":"Wi-Fi በተደጋጋሚ ይቋረጣል"},
-    "Wifi är långsamt":{"en":"Wi-Fi is slow","fr":"Le Wi-Fi est lent","am":"Wi-Fi ዝግታ ነው"},
-    "Windows Defender blockerar program":{"en":"Windows Defender blocks programs","fr":"Windows Defender bloque des programmes","am":"Windows Defender ፕሮግራም ያግዳል"},
-    "Windows startar inte":{"en":"Windows does not start","fr":"Windows ne démarre pas","am":"Windows አይጀምርም"},
-    "Windows Update fungerar inte":{"en":"Windows Update does not work","fr":"Windows Update ne fonctionne pas","am":"Windows Update አይሰራም"}
-  }
-};
-
-function translateGuidedContent(lang) {
-  const navTranslations = {
-    am: ["አገልግሎቶች","የIT ድጋፍ","ስልጠናዎች","ግብዓቶች","ስራዎቻችን","ገበያ CRS","ስለኛ"],
-    sv: ["Tjänster","IT-support","Utbildning","Resurser","Vårt arbete","ገበያ CRS","Om oss"],
-    fr: ["Services","Support IT","Formation","Ressources","Notre travail","ገበያ CRS","À propos"],
-    en: ["Services","IT Support","Training","Resources","Our Work","ገበያ CRS","About"]
-  };
-  document.querySelectorAll('.asterit-nav a').forEach((el, index) => {
-    if (!el.dataset.originalText) el.dataset.originalText = el.textContent.trim();
-    el.textContent = navTranslations[lang]?.[index] || el.dataset.originalText;
-  });
-
-  const headerBook = document.querySelector('.header-book');
-  if (headerBook) {
-    if (!headerBook.dataset.originalText) headerBook.dataset.originalText = headerBook.textContent.trim();
-    const headerBookText = {am:"ምክክር ይያዙ",sv:"Boka konsultation",fr:"Réserver une consultation",en:"Book Consultation"};
-    headerBook.textContent = headerBookText[lang] + ' ↗';
-  }
-
-  document.querySelectorAll('.subcat-name').forEach((el) => {
-    if (!el.dataset.originalText) el.dataset.originalText = el.textContent.trim();
-    const translated = contentTranslations.subcat[el.dataset.originalText];
-    el.textContent = translated ? (translated[lang] || el.dataset.originalText) : el.dataset.originalText;
-  });
-
-  document.querySelectorAll('.problem-title').forEach((el) => {
-    if (!el.dataset.originalText) el.dataset.originalText = el.textContent.trim();
-    const translated = contentTranslations.problem[el.dataset.originalText];
-    el.textContent = translated ? (translated[lang] || el.dataset.originalText) : el.dataset.originalText;
-  });
-
-  document.querySelectorAll('.subcat-count, .cat-badge').forEach((el) => {
-    if (!el.dataset.originalText) el.dataset.originalText = el.textContent.trim();
-    if (lang === 'am') {
-      el.textContent = el.dataset.originalText
-        .replace(/problem(er)?/gi, 'ችግሮች')
-        .replace(/kategorier/gi, 'ምድቦች')
-        .replace(/underkategorier/gi, 'ንዑስ ምድቦች');
-    } else {
-      el.textContent = el.dataset.originalText;
-    }
-  });
-
-  const footer = document.querySelector('.asterit-footer');
-  if (footer) {
-    if (!footer.dataset.originalText) footer.dataset.originalText = 'AsterIT · Thoughtful technology. Real progress.';
-    footer.innerHTML = lang === 'am'
-      ? '<a href="index.html">AsterIT</a> · ጠቃሚ ቴክኖሎጂ። ተጨባጭ እድገት።'
-      : '<a href="index.html">AsterIT</a> · Thoughtful technology. Real progress.';
-  }
-
-  document.documentElement.lang = lang;
-  if (typeof safeSet === "function") safeSet('asterit-language', lang);
-}
-
 function setLang(lang) {
   currentLang = lang;
   document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
@@ -855,7 +648,23 @@ function setLang(lang) {
   document.querySelectorAll('.solutions-label').forEach(el => {
     el.innerHTML = '<i class="fas fa-lightbulb"></i> ' + t.solLabel;
   });
-  translateGuidedContent(lang);
+  const main=document.querySelector('main');
+  let amharicView=document.getElementById('amharic-view');
+  if(lang==='am'){
+    if(!amharicView){
+      amharicView=document.createElement('section');
+      amharicView.id='amharic-view';
+      amharicView.className='amharic-view';
+      amharicView.innerHTML='<h2>የተመራ የIT ድጋፍ</h2><p>ችግሩ ያለበትን ክፍል ይምረጡ። ቀጣይ ደረጃዎችን በአማርኛ ይከተሉ።</p><div class="amharic-grid"><a class="amharic-card" href="issue-app.html"><strong>ላፕቶፕ</strong><span>ማስጀመር፣ አፈጻጸም፣ የገጽ ማያ እና ድምጽ ችግሮች</span></a><a class="amharic-card" href="issue-app.html"><strong>ዴስክቶፕ</strong><span>አፈጻጸም፣ ቁርጠማ፣ የሃርድዌር እና የውጫዊ መሳሪያ ችግሮች</span></a><a class="amharic-card" href="issue-app.html"><strong>Microsoft 365</strong><span>መግቢያ፣ ኢሜይል፣ Teams፣ OneDrive እና SharePoint</span></a><a class="amharic-card" href="issue-app.html"><strong>Windows 11</strong><span>ዝማኔ፣ የስርዓት ማስጀመር እና ማስተዳደር</span></a><a class="amharic-card" href="issue-app.html"><strong>አውታረመረብና WiFi</strong><span>ግንኙነት፣ ኢንተርኔት፣ ሮተር እና ስህተት መፍትሄ</span></a><a class="amharic-card" href="issue-app.html"><strong>አታሚ</strong><span>ግንኙነት፣ እትም፣ ተንቀሳቃሽ እና የአታሚ መለያ ችግሮች</span></a></div>';
+      const footer=document.querySelector('.asterit-footer');
+      if(footer)footer.before(amharicView);else document.body.appendChild(amharicView);
+    }
+    amharicView.hidden=false;
+    if(main)main.style.display='none';
+  }else{
+    if(amharicView)amharicView.hidden=true;
+    if(main)main.style.display='';
+  }
   document.documentElement.lang = lang;
   if(typeof safeSet==="function")safeSet('asterit-language',lang);
 }
@@ -1058,5 +867,5 @@ document.addEventListener('touchend', function(e) {
 </script>
 
 
-<script src="language.js?v=language-audit" defer></script></body>
+<script src="language.js?v=106" defer></script></body>
 </html>
