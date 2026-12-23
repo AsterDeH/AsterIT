@@ -361,7 +361,7 @@
     "On track": "በመርሃ ግብሩ ላይ",
     "Updated just now": "አሁን ተዘምኗል",
     "A PARTNER FOR PROGRESS": "ለእድገት አጋር",
-    "Technology is only valuable when people can understand it, use it, and benefit from it.": "ጥሩ ቴክኖሎጂ በቀላሉ መተግበር የሚችልና ጥቅሙም ጎልቶ የሚታይ መሆን አለበት።",
+    "Technology is only valuable when people can understand it, use it, and benefit from it.": "ቴክኖሎጂ እውነተኛ ጠቀሜታ የሚኖረው ሰዎች ሊረዱት፣ ሊጠቀሙበትና ከእሱ ተጠቃሚ ሊሆኑ ሲችሉ ብቻ ነው።",
     "From your first question to a complete solution, we bring strategy, design, implementation and support together in one practical team.": "ከመጀመሪያው ጥያቄ እስከ የተሟላ መፍትሄ፣ ስትራቴጂን፣ ዲዛይንን፣ ትግበራን እና ድጋፍን በአንድ ተግባራዊ ቡድን እናጣምራለን።",
     "Get to know us": "ስለ እኛ ይወቁ",
     "WHAT WE DO": "የምናደርገው",
@@ -881,6 +881,36 @@
     "Projects, tools and clear development status.": "Projekt, verktyg och tydlig utvecklingsstatus.",
     "Technology with purpose.": "Teknik med ett syfte.",
     "Progress with people.": "Framsteg tillsammans med människor.",
+    "AsterIT is an independent digital practice currently being built from Ethiopia, combining practical technology, training and support for real business needs.": "AsterIT är en oberoende digital verksamhet som byggs i Etiopien och kombinerar praktisk teknik, utbildning och support för verkliga affärsbehov.",
+    "Building in public.": "Byggs öppet.",
+    "The founder and": "Grundaren och",
+    "working vision.": "arbetsvisionen.",
+    "An independent practice.": "En oberoende verksamhet.",
+    "AI and automation": "AI och automation",
+    "Web and software": "Webb och mjukvara",
+    "IT support": "IT-support",
+    "AsterIT is in an early development phase. The platform, training materials and digital tools are being developed and clearly labelled as locally available, in development or conceptual.": "AsterIT befinner sig i ett tidigt utvecklingsskede. Plattformen, utbildningsmaterialet och digitala verktyg märks tydligt som lokalt tillgängliga, under utveckling eller koncept.",
+    "Technology used with confidence and purpose.": "Teknik som används med trygghet och syfte.",
+    "Organizations and individuals should be able to understand technology, use it responsibly and apply it to practical goals.": "Organisationer och individer ska kunna förstå teknik, använda den ansvarsfullt och tillämpa den på praktiska mål.",
+    "Turn complex digital needs into clear, useful action.": "Förvandla komplexa digitala behov till tydliga och användbara åtgärder.",
+    "AsterIT helps people identify the right service, prepare realistic scope, implement practical solutions and keep support clear as needs change.": "AsterIT hjälper människor att välja rätt tjänst, förbereda en realistisk omfattning, implementera praktiska lösningar och hålla stödet tydligt när behoven förändras.",
+    "Digital services designed for real organizations.": "Digitala tjänster utformade för verkliga organisationer.",
+    "Our work connects strategy, implementation and support instead of leaving each stage to a separate provider.": "Vårt arbete kopplar samman strategi, implementation och support i stället för att lämna varje steg till olika leverantörer.",
+    "Identity, migration, collaboration, security and everyday Microsoft 365 administration.": "Identitet, migrering, samarbete, säkerhet och daglig administration av Microsoft 365.",
+    "AI and automation": "AI och automation",
+    "Practical adoption, prompt design, workflow automation and controlled pilots.": "Praktiskt införande, promptdesign, arbetsflödesautomation och kontrollerade pilotprojekt.",
+    "Web and software": "Webb och mjukvara",
+    "Responsive websites, practical applications and maintainable digital tools.": "Responsiva webbplatser, praktiska applikationer och lättunderhållna digitala verktyg.",
+    "Device, network, Microsoft 365 and application troubleshooting with clear escalation.": "Felsökning av enheter, nätverk, Microsoft 365 och applikationer med tydlig eskalering.",
+    "From need to working improvement.": "Från behov till fungerande förbättring.",
+    "confidence and purpose.": "förtroende och syfte.",
+    "clear, useful action.": "tydlig, användbar handling.",
+    "real organizations.": "verkliga organisationer.",
+    "working improvement.": "fungerande förbättring.",
+    "Understand Needs": "Förstå behov",
+    "Plan Solutions": "Planera lösningar",
+    "Implement": "Implementera",
+    "Support & Improve": "Stöd och förbättra",
     "Practical resources for your next step.": "Praktiska resurser för ditt nästa steg.",
     "Request Quote": "Begär offert",
     "Request a quote": "Begär offert",
@@ -927,6 +957,27 @@
     "From your first question to a complete solution, we bring strategy, design, implementation and support together in one practical team.": "Från din första fråga till en komplett lösning samlar vi strategi, design, implementation och support i ett praktiskt team.",
     "The right expertise.": "Rätt kompetens.",
     "One connected team.": "Ett samordnat team.",
+    "Good morning, team": "God morgon, team",
+    "Built for real work": "Byggt för verkligt arbete",
+    "Setup and migration": "Installering och migrering",
+    "Responsive websites": "Responsiva webbplatser",
+    "Explore our products": "Utforska våra produkter",
+    "Resource Center": "Resurscenter",
+    "Guides": "Guider",
+    "Checklists": "Checklistor",
+    "Templates": "Mallar",
+    "Documents": "Dokument",
+    "What happens next?": "Vad händer härnäst?",
+    "Email address": "E-postadress",
+    "What can we help with?": "Vad kan vi hjälpa dig med?",
+    "We contact you by email.": "Vi kontaktar dig via e-post.",
+    "We prepare a tailored proposal": "Vi förbereder ett skräddarsytt förslag",
+    "Implement & Improve": "Implementera och förbättra",
+    "Start with the real problem and context": "Börja med det verkliga problemet och sammanhanget",
+    "A little about your project": "Lite om ditt projekt",
+    "Fields marked * are required": "Fält märkta * är obligatoriska.",
+    "Full name": "Fullständigt namn",
+    "Your name": "Ditt namn",
     "Practical digital services for organizations that need clarity, reliability and measurable progress.": "Praktiska digitala tjänster för organisationer som behöver tydlighet, tillförlitlighet och mätbara framsteg.",
     "Microsoft 365": "Microsoft 365",
     "AI & automation": "AI och automation",
@@ -946,6 +997,23 @@
     "your next step.": "nästa steg.",
     "Guides, checklists, templates and working documents for Microsoft 365, AI, IT support and website projects.": "Guider, checklistor, mallar och arbetsdokument för Microsoft 365, AI, IT-support och webbprojekt.",
     "All resources": "Alla resurser",
+    "Local": "Lokalt",
+    "Published service areas": "Publicerade tjänsteområden",
+    "Digital products and demonstrations": "Digitala produkter och demonstrationer",
+    "English and Amharic website support": "Flerspråkigt webbplatsstöd",
+    "A CLEARER WAY FORWARD": "EN TYDLIGARE VÄG FRAMÅT",
+    "Small enough to care.": "Tillräckligt små för att bry sig.",
+    "Ready to make progress.": "Redo att skapa framsteg.",
+    "MVP available locally": "MVP tillgängligt lokalt",
+    "Evaluation & licensed": "Utvärdering och licensierad",
+    "AI Starter Guide": "AI-startguide",
+    "Microsoft 365 Readiness": "Microsoft 365-redovisningsberedskap",
+    "Cybersecurity Awareness": "Medvetenhet om cybersäkerhet",
+    "Website Launch Checklist": "Checklista för webbplatslansering",
+    "IT Support Request": "Begäran om IT-support",
+    "Automation Opportunity Map": "Karta över automatiseringsmöjligheter",
+    "Digital Project Brief": "Brief för digitalt projekt",
+    "Digital Transformation Roadmap": "Färdplan för digital transformation",
     "Guides": "Guider",
     "Checklists": "Checklistor",
     "Templates": "Mallar",
@@ -1111,7 +1179,11 @@
         option.addEventListener("click", (event) => {
           event.preventDefault();
           event.stopImmediatePropagation();
-          applyLanguage(option.dataset.languageOption);
+          const selectedLanguage = option.dataset.languageOption;
+          localStorage.setItem("asterit-language", selectedLanguage);
+          document.documentElement.lang = selectedLanguage;
+          document.body.classList.add("language-switching");
+          window.setTimeout(() => window.location.reload(), 20);
         });
       }
     });
@@ -1196,6 +1268,68 @@
     });
     if (amharic) {
       const directAmharic = {
+        "Published service areas": "የታተሙ አገልግሎት ዘርፎች",
+        "Digital products and demonstrations": "ዲጂታል ምርቶች እና ማሳያዎች",
+        "English and Amharic website support": "በእንግሊዝኛ እና አማርኛ የድር ድጋፍ",
+        "A CLEARER WAY FORWARD": "የበለጠ ግልጽ ወደፊት የሚወስድ መንገድ",
+        "Small enough to care.": "ጥሞና የሚያስፈልገው ትንሽ ቡድን።",
+        "Ready to make progress.": "እድገትን ለመሥራት ዝግጁ።",
+        "MVP available locally": "MVP በአካባቢ ይገኛል",
+        "Evaluation & licensed": "የሙከራ እና የፈቃድ ስሪት",
+        "Technology is only valuable when people can understand it, use it, and benefit from it.": "ቴክኖሎጂ እውነተኛ ጠቀሜታ የሚኖረው ሰዎች ሊረዱት፣ ሊጠቀሙበትና ከእሱ ተጠቃሚ ሊሆኑ ሲችሉ ብቻ ነው።",
+        "Good morning, team": "እንደምን አደራችሁ",
+        "One connected team": "በአንድነት የሚሠራ ቡድን",
+        "Built for real work": "ለተግባራዊ ሥራ የተዘጋጀ",
+        "Setup and migration": "ማዋቀርና ማዛወር",
+        "Responsive websites": "ከተለያዩ ማያ ገጾች ጋር የሚስማሙ ድረ-ገጾች",
+        "Explore our products": "ምርቶቻችንን ይመልከቱ",
+        "Resource Center": "የመረጃና የመማሪያ ማዕከል",
+        "Guides": "መመሪያዎች",
+        "Checklists": "የማረጋገጫ ዝርዝሮች",
+        "Templates": "ዝግጁ ቅጾች",
+        "Documents": "ሰነዶች",
+        "What happens next?": "ቀጥሎ ምን ይከናወናል?",
+        "Email address": "የኢሜይል አድራሻ",
+        "What can we help with?": "በምን ልንረዳዎት እንችላለን?",
+        "We contact you by email.": "በኢሜይል እናገኝዎታለን።",
+        "We prepare a tailored proposal": "ለፍላጎትዎ የተስማማ የአገልግሎት ሀሳብ እናዘጋጃለን።",
+        "Implement & Improve": "መተግበርና ማሻሻል",
+        "Start with the real problem and context": "በመጀመሪያ እውነተኛውን ችግርና ሁኔታውን መረዳት።",
+        "A little about your project": "ስለ ፕሮጀክትዎ አጭር መግለጫ",
+        "Fields marked * are required": "በ * ምልክት የተጠቆሙ መስኮች መሞላት አለባቸው።",
+        "Full name": "ሙሉ ስም",
+        "Your name": "የእርስዎ ስም",
+        "The founder and": "የAsterIT መስራችና",
+        "working vision.": "የሥራ ራዕይ።",
+        "An independent practice.": "ገለልተኛ አሰራር።",
+        "Building in public.": "በግልጽ እየተገነባ።",
+        "AI and automation": "AI እና አውቶሜሽን",
+        "Web and software": "ድር እና ሶፍትዌር",
+        "IT support": "የIT ድጋፍ",
+        "AsterIT is an independent digital practice currently being built from Ethiopia, combining practical technology, training and support for real business needs.": "AsterIT ከኢትዮጵያ በንቃት እየተገነባ ያለ ገለልተኛ ዲጂታል አሰራር ነው። ተግባራዊ ቴክኖሎጂ፣ ስልጠና እና ድጋፍን ለእውነተኛ የንግድ ፍላጎቶች ያጣምራል።",
+        "Building in public.": "በግልጽ እየተገነባ።",
+        "AsterIT is in an early development phase. The platform, training materials and digital tools are being developed and clearly labelled as locally available, in development or conceptual.": "AsterIT በመጀመሪያ የልማት ደረጃ ላይ ነው። መድረኩ፣ የስልጠና ቁሳቁሶች እና ዲጂታል መሳሪያዎች በአካባቢ የሚገኙ፣ በልማት ላይ ወይም ሀሳባዊ ተብለው በግልጽ ይለያያሉ።",
+        "Technology used with confidence and purpose.": "ቴክኖሎጂ በእምነት እና በዓላማ የሚጠቀመው።",
+        "Organizations and individuals should be able to understand technology, use it responsibly and apply it to practical goals.": "ድርጅቶች እና ግለሰቦች ቴክኖሎጂን መረዳት፣ በኃላፊነት መጠቀም እና ተግባራዊ ግቦች ላይ መተግበር አለባቸው።",
+        "Turn complex digital needs into clear, useful action.": "ውስብስብ ዲጂታል ፍላጎቶችን ወደ ግልጽ እና ጠቃሚ እርምጃ ይቀይሩ።",
+        "AsterIT helps people identify the right service, prepare realistic scope, implement practical solutions and keep support clear as needs change.": "AsterIT ሰዎች ትክክለኛውን አገልግሎት እንዲለዩ፣ ተጨባጭ ወሰን እንዲያዘጋጁ፣ ተግባራዊ መፍትሄዎችን እንዲተገብሩ እና ፍላጎቶች ሲቀየሩ ድጋፉ ግልጽ እንዲሆን ይረዳል።",
+        "Digital services designed for real organizations.": "ለእውነተኛ ድርጅቶች የተነደፉ ዲጂታል አገልግሎቶች።",
+        "Our work connects strategy, implementation and support instead of leaving each stage to a separate provider.": "ሥራችን ስትራቴጂ፣ ትግበራ እና ድጋፍን አንድ ላይ ያገናኛል።",
+        "Identity, migration, collaboration, security and everyday Microsoft 365 administration.": "ማንነት፣ ማዛወር፣ ትብብር፣ ደህንነት እና ዕለታዊ Microsoft 365 አስተዳደር።",
+        "AI and automation": "AI እና አውቶሜሽን",
+        "Practical adoption, prompt design, workflow automation and controlled pilots.": "ተግባራዊ አቀባበል፣ ፕሮምፕት ዲዛይን፣ የስራ ሂደት አውቶሜሽን እና ቁጥጥር ያላቸው ሙከራዎች።",
+        "Web and software": "ድር እና ሶፍትዌር",
+        "Responsive websites, practical applications and maintainable digital tools.": "ምላሽ የሚሰጡ ድረ-ገጾች፣ ተግባራዊ መተግበሪያዎች እና ሊታከሉ የሚችሉ ዲጂታል መሳሪያዎች።",
+        "Device, network, Microsoft 365 and application troubleshooting with clear escalation.": "መሳሪያ፣ አውታረመረብ፣ Microsoft 365 እና መተግበሪያ ችግሮችን በግልጽ ማሳደግ።",
+        "From need to working improvement.": "ከፍላጎት ወደ ተግባራዊ ማሻሻያ።",
+        "confidence and purpose.": "እምነት እና ዓላማ።",
+        "clear, useful action.": "ግልጽ እና ጠቃሚ እርምጃ።",
+        "real organizations.": "እውነተኛ ድርጅቶች።",
+        "working improvement.": "ተግባራዊ ማሻሻያ።",
+        "Understand Needs": "ፍላጎቶችን መረዳት",
+        "Plan Solutions": "መፍትሄዎችን ማቀድ",
+        "Implement": "መተግበር",
+        "Support & Improve": "ድጋፍ እና ማሻሻል",
         "Cash Register System": "ገበያ የገንዘብ መዝገብ ስርዓት",
         "YOUR DIGITAL PARTNER IN ETHIOPIA": "በኢትዮጵያ የዲጂታል አጋርዎ",
         "Technology that moves your business forward.": "ንግድዎን ወደፊት የሚያራምድ ቴክኖሎጂ።",
@@ -2287,6 +2421,69 @@
           ? "ገበያ Kassaregister"
           : "ገበያ Cash Register System";
     }
+    if (/index\.html$/.test(location.pathname)) {
+      const metricCards = document.querySelectorAll(".metric-card");
+      if (metricCards.length >= 3) {
+        const firstText = metricCards[0]?.querySelector("span");
+        const secondText = metricCards[1]?.querySelector("span");
+        const thirdText = metricCards[2]?.querySelector("span");
+        const secondStrong = metricCards[1]?.querySelector("strong");
+        const thirdStrong = metricCards[2]?.querySelector("strong");
+        if (firstText) firstText.textContent = amharic ? "የታተሙ አገልግሎት ዘርፎች" : swedish ? "Publicerade tjänsteområden" : "Published service areas";
+        if (secondStrong) secondStrong.textContent = amharic ? "አካባቢያዊ" : swedish ? "Lokalt" : "Local";
+        if (secondText) secondText.textContent = amharic ? "ዲጂታል ምርቶችና ማሳያዎች" : swedish ? "Digitala produkter och demonstrationer" : "Digital products and demonstrations";
+        if (thirdStrong) thirdStrong.textContent = amharic ? "3 ቋንቋዎች" : swedish ? "3 språk" : "3 Languages";
+        if (thirdText) thirdText.textContent = amharic ? "የድር ጣቢያ ቋንቋዎች" : swedish ? "Webbplatsspråk" : "Website languages";
+      }
+    }
+    if (/about\.html$/.test(location.pathname)) {
+      document.querySelectorAll("h1,h2,h3").forEach((heading) => {
+        const text = heading.textContent.replace(/\s+/g, " ").trim();
+        if (text.includes("The founder") || text.includes("Grundaren") || text.includes("መስራች")) {
+          heading.textContent = amharic
+            ? "የAsterIT መስራችና የሥራ ራዕይ።"
+            : swedish
+              ? "Grundaren och arbetsvisionen."
+              : "The founder and working vision.";
+        } else if (text.includes("An independent practice") || text.includes("En oberoende") || text.includes("ገለልተኛ አሰራር")) {
+          heading.textContent = amharic
+            ? "ገለልተኛ አሰራር።\nበግልጽ እየተገነባ።"
+            : swedish
+              ? "En oberoende verksamhet.\nByggs öppet."
+              : "An independent practice.\nBuilding in public.";
+        } else if (text.includes("AI and automation") || text.includes("AI och automation") || text.includes("AI እና አውቶሜሽን")) {
+          heading.textContent = amharic ? "AI እና አውቶሜሽን" : swedish ? "AI och automation" : "AI and automation";
+        } else if (text.includes("Web and software") || text.includes("Webb och mjukvara") || text.includes("ድር እና ሶፍትዌር")) {
+          heading.textContent = amharic ? "ድር እና ሶፍትዌር" : swedish ? "Webb och mjukvara" : "Web and software";
+        } else if (text.includes("IT support") || text.includes("IT-support") || text.includes("የIT ድጋፍ")) {
+          heading.textContent = amharic ? "የIT ድጋፍ" : swedish ? "IT-support" : "IT support";
+        } else if (text.includes("Technology used") || text.includes("ቴክኖሎጂ በእምነት")) {
+          heading.textContent = amharic
+            ? "ቴክኖሎጂ በእምነት እና ዓላማ የሚጠቀመው።"
+            : swedish
+              ? "Teknik som används med trygghet och syfte."
+              : "Technology used with confidence and purpose.";
+        } else if (text.includes("Turn complex") || text.includes("ውስብስብ ዲጂታል") || text.includes("ግልጽ እና ጠቃሚ")) {
+          heading.textContent = amharic
+            ? "ውስብስብ ዲጂታል ፍላጎቶችን ወደ ግልጽ እና ጠቃሚ እርምጃ።"
+            : swedish
+              ? "Förvandla komplexa digitala behov till tydlig och användbar handling."
+              : "Turn complex digital needs into clear, useful action.";
+        } else if (text.includes("Digital services designed") || text.includes("ዲጂታል አገልግሎቶች")) {
+          heading.textContent = amharic
+            ? "ለእውነተኛ ድርጅቶች የተነደፉ ዲጂታል አገልግሎቶች።"
+            : swedish
+              ? "Digitala tjänster utformade för verkliga organisationer."
+              : "Digital services designed for real organizations.";
+        } else if (text.includes("From need") || text.includes("ከፍላጎት")) {
+          heading.textContent = amharic
+            ? "ከፍላጎት ወደ ተግባራዊ ማሻሻያ።"
+            : swedish
+              ? "Från behov till fungerande förbättring."
+              : "From need to working improvement.";
+        }
+      });
+    }
     if (heroTitle && /service-it-support\.html$/.test(location.pathname)) {
       heroTitle.innerHTML = amharic
         ? "ችግሩን እንፍታ <em>ደረጃ በደረጃ</em>"
@@ -2353,7 +2550,11 @@
     languageApplying = false;
   }
 
-  window.AsterITSetLanguage = applyLanguage;
+  window.AsterITSetLanguage = (nextLanguage) => {
+    const selectedLanguage = normalizeLanguage(nextLanguage);
+    localStorage.setItem("asterit-language", selectedLanguage);
+    applyLanguage(selectedLanguage);
+  };
 
   let observerScheduled = false;
   let languageApplying = false;
@@ -2420,6 +2621,9 @@
     applyLanguage(language);
     bindAsterNavigation();
   }
+  window.addEventListener("load", () => {
+    applyLanguage(language);
+  }, { once: true });
 
   const prefetchedPages = new Set();
 
